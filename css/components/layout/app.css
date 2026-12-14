@@ -1,0 +1,79 @@
+/* ==========================================================================
+   components/layout/app.css — contenitore <main id="app"> e transizione di pagina
+   js: core/router.js (crea aoc-tree / aoc-day / aoc-locked dentro #app)
+   ========================================================================== */
+aoc-tree,
+aoc-day,
+aoc-locked,
+aoc-nav,
+aoc-foot,
+aoc-form,
+aoc-status,
+aoc-countdown,
+aoc-natale,
+aoc-links,
+aoc-bg,
+aoc-music,
+aoc-ui {
+  display: block;
+}
+aoc-status {
+  display: inline-block;
+}
+
+main {
+  position: relative;
+  z-index: var(--z-main);
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: calc(var(--top) + var(--safe-t)) max(14px, var(--safe-l))
+    calc(48px + var(--safe-b)) max(14px, var(--safe-r));
+}
+@media (min-width: 700px) {
+  main {
+    max-width: 960px;
+    padding-top: calc(var(--top) + 14px + var(--safe-t));
+  }
+}
+@media (min-width: 1000px) {
+  main {
+    max-width: 1180px;
+  }
+}
+@media (max-width: 380px) {
+  main {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+/* ogni blocco della pagina sale dolcemente, uno dopo l'altro */
+aoc-tree > *,
+aoc-day > *,
+aoc-locked > * {
+  animation: rise 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+aoc-tree > :nth-child(2),
+aoc-day > :nth-child(2),
+aoc-locked > :nth-child(2) {
+  animation-delay: 70ms;
+}
+aoc-tree > :nth-child(3),
+aoc-day > :nth-child(3),
+aoc-locked > :nth-child(3) {
+  animation-delay: 140ms;
+}
+aoc-day > :nth-child(4) {
+  animation-delay: 210ms;
+}
+aoc-day > :nth-child(5) {
+  animation-delay: 280ms;
+}
+/* barre: solo dissolvenza (la barra in alto è sticky) */
+aoc-day > aoc-nav,
+aoc-locked > aoc-nav,
+aoc-day > aoc-foot,
+aoc-locked > aoc-foot {
+  animation: fade-in 0.4s both;
+}

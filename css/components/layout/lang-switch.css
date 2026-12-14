@@ -1,0 +1,74 @@
+/* ==========================================================================
+   components/layout/lang-switch.css — barra strumenti: lingua IT/EN, musica 🎵, neve ❄
+   js: components/layout/lang-switch.js
+   ========================================================================== */
+aoc-lang {
+  display: block;
+}
+.lang {
+  position: absolute; /* scorre via con la pagina: la barra dei giorni resta da sola in alto */
+  top: calc(32px + var(--safe-t));
+  right: max(12px, var(--safe-r));
+  z-index: var(--z-toolbar);
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: color-mix(in srgb, var(--pine-950) 70%, transparent);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 28px -14px #000;
+}
+.lang button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 40px;
+  min-height: 38px;
+  padding: 4px 10px;
+  color: var(--mut);
+  font: 700 0.8rem/1 var(--font);
+  border: 1px solid transparent;
+  border-radius: 12px;
+  background: transparent;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    box-shadow 0.2s;
+}
+.lang button:hover {
+  background: #ffffff14;
+  color: var(--tx);
+}
+.lang button.on {
+  color: #2b1d00;
+  background: var(--gold);
+  box-shadow: 0 0 14px #f6c45366;
+}
+.lang .snowbtn,
+.lang .musicbtn {
+  font-size: 15px;
+}
+.lang .snowbtn.on {
+  color: #06222e;
+  background: var(--ice);
+  box-shadow: 0 0 14px #9be7ff88;
+}
+.flag {
+  flex: 0 0 auto;
+  width: 20px;
+  height: 14px;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px #0006;
+}
+@media (max-width: 380px) {
+  .lang button {
+    min-width: 36px;
+    padding: 4px 7px;
+  }
+  .lang button[data-l] span {
+    display: none; /* solo la bandiera */
+  }
+}

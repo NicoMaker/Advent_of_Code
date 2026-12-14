@@ -1,7 +1,7 @@
 /* Registro dei giorni, stato e animazioni */
 const D = [];
 
-// riempito da js/days/dayNN/texts.js
+// riempito da js/days/<gruppo>/N/texts.js
 const DAYTEXT = {};
 
 /* ogni file di un giorno (texts, solver, view) aggiunge i suoi pezzi alla stessa voce */

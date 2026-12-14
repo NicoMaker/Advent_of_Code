@@ -1,0 +1,117 @@
+/* ==========================================================================
+   core/button.css — .btn (azione principale), .back (secondario), .x (rimuovi)
+   ========================================================================== */
+.btn,
+.back {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font: 600 0.95rem/1.2 var(--font);
+  text-decoration: none;
+  transition:
+    transform 0.15s,
+    box-shadow 0.2s,
+    background 0.2s,
+    border-color 0.2s;
+}
+
+/* principale: pallina di Natale rossa */
+.btn {
+  color: #fff;
+  border: 1px solid #ffd16688;
+  background: linear-gradient(180deg, var(--red-400), #b61a2a);
+  box-shadow:
+    0 8px 20px -8px var(--red-500),
+    inset 0 1px 0 #ffffff55;
+  text-shadow: 0 1px 2px #0006;
+}
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    #fff6 50%,
+    transparent 65%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.6s;
+  pointer-events: none;
+}
+.btn:hover::after {
+  transform: translateX(120%);
+}
+
+/* secondario: vetro verde pino */
+.back {
+  color: var(--tx);
+  border: 1px solid #52b78855;
+  background: color-mix(in srgb, var(--pine-500) 30%, transparent);
+}
+
+.btn:hover:not(:disabled),
+.back:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+.btn:hover:not(:disabled) {
+  box-shadow:
+    0 12px 26px -8px var(--red-500),
+    inset 0 1px 0 #ffffff55;
+}
+.back:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--pine-500) 55%, transparent);
+  box-shadow: 0 10px 24px -10px #2fbf71aa;
+}
+.btn:active:not(:disabled),
+.back:active:not(:disabled) {
+  transform: scale(0.95);
+}
+.btn:disabled,
+.back:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* variante verde: "aggiungi" */
+.btn.add {
+  align-self: flex-start;
+  margin-top: var(--sp-2);
+  background: linear-gradient(180deg, var(--pine-400), var(--pine-500));
+  border-color: #b9ffd288;
+  box-shadow:
+    0 8px 20px -8px #2fbf71,
+    inset 0 1px 0 #ffffff55;
+}
+
+/* ✕ rotondo per togliere una riga */
+.x {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #fff;
+  background: #ffffff14;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.x:hover {
+  background: var(--red-500);
+  transform: rotate(90deg);
+}
+.x.sm {
+  width: 36px;
+  height: 36px;
+  font-size: 12px;
+}

@@ -1,0 +1,125 @@
+/* ==========================================================================
+   components/home/scene.css — personaggi attorno all'albero: Babbo Natale che saluta, Rudolph, pupazzo…
+   js: components/home/tree.js
+   ========================================================================== */
+.side {
+  position: absolute;
+  z-index: 3;
+  font-size: clamp(26px, 8vw, 40px);
+  pointer-events: none;
+}
+@media (min-width: 700px) {
+  .side {
+    font-size: 44px;
+  }
+}
+.side.l1 {
+  left: calc(3% + clamp(48px, 12vw, 80px));
+  bottom: 2px;
+  animation: hop 2.6s infinite;
+}
+.side.r1 {
+  right: calc(3% + clamp(46px, 11vw, 76px));
+  bottom: 2px;
+  animation: hop 2.9s infinite 0.5s;
+}
+.side.l2 {
+  left: 2px;
+  top: 34%;
+  transform-origin: 50% 0;
+  animation: swing-side 2s ease-in-out infinite alternate;
+}
+.side.r2 {
+  right: 2px;
+  top: 40%;
+  transform-origin: 50% 0;
+  animation: swing-side 2.4s ease-in-out infinite alternate;
+}
+.side.l3 {
+  left: 4px;
+  top: 62%;
+  animation: spin 6s linear infinite;
+}
+.side.r3 {
+  right: 4px;
+  top: 22%;
+  animation: spin 8s linear infinite reverse;
+}
+@keyframes swing-side {
+  from {
+    transform: rotate(-12deg);
+  }
+  to {
+    transform: rotate(12deg);
+  }
+}
+
+/* Babbo Natale con il fumetto "Ho ho ho!" */
+.santa-w {
+  position: absolute;
+  left: 3%;
+  bottom: -6px;
+  z-index: 4;
+  font-size: clamp(42px, 11vw, 70px);
+  line-height: 1;
+  cursor: default;
+  transform-origin: 50% 100%;
+  animation: wave 2.4s ease-in-out infinite;
+}
+.santa-w em {
+  position: absolute;
+  left: 55%;
+  bottom: 92%;
+  padding: 3px 10px;
+  color: #3b2a00;
+  font: 700 13px var(--font);
+  font-style: normal;
+  white-space: nowrap;
+  border-radius: 12px;
+  background: var(--gold);
+  opacity: 0;
+  animation: say 6s ease-in-out infinite;
+}
+@keyframes wave {
+  50% {
+    transform: rotate(-7deg) translateY(-3px);
+  }
+}
+@keyframes say {
+  0%,
+  55% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  62%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Rudolph dal naso rosso (anche nella slitta, vedi effects/sky.css) */
+.rudolph {
+  position: absolute;
+  right: 3%;
+  bottom: -6px;
+  z-index: 4;
+  font-size: clamp(40px, 10vw, 64px);
+  line-height: 1;
+  animation: hop 2.4s ease-in-out infinite 0.3s;
+}
+.rudolph b,
+.ru b {
+  position: absolute;
+  left: 4%;
+  top: 44%;
+  width: 0.22em;
+  height: 0.22em;
+  border-radius: 50%;
+  background: #ff2a2a;
+  box-shadow: 0 0 0.5em 0.15em #ff2a2acc;
+  animation: blink 0.8s ease-in-out infinite alternate;
+}

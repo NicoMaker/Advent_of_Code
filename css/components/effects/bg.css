@@ -1,0 +1,68 @@
+/* ==========================================================================
+   components/effects/bg.css — sfondo animato: aurora e Babbo Natale sfumato
+   js: components/effects/bg.js
+   ========================================================================== */
+aoc-bg {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-sky);
+  overflow: hidden;
+  pointer-events: none;
+}
+/* macchie di luce che si muovono lente */
+aoc-bg::before {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background:
+    radial-gradient(40% 40% at 20% 30%, #e6394622, transparent 70%),
+    radial-gradient(35% 35% at 80% 20%, #ffd16620, transparent 70%),
+    radial-gradient(45% 45% at 60% 80%, #2a9d8f2a, transparent 70%);
+  animation: aurora-blobs 18s ease-in-out infinite alternate;
+}
+/* aurora boreale */
+aoc-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: conic-gradient(
+    from 200deg at 50% -20%,
+    transparent 0 30%,
+    #2dd4a233 38%,
+    #7c5cff22 46%,
+    #f6c45322 54%,
+    transparent 62% 100%
+  );
+  filter: blur(40px);
+  mix-blend-mode: screen;
+  animation: aurora 22s ease-in-out infinite alternate;
+}
+@keyframes aurora-blobs {
+  to {
+    transform: translate3d(4%, -3%, 0) rotate(8deg) scale(1.1);
+  }
+}
+@keyframes aurora {
+  to {
+    transform: translateX(6%) skewX(-6deg) scale(1.08);
+    opacity: 0.7;
+  }
+}
+
+.bgsanta {
+  position: absolute;
+  right: -6vmin;
+  bottom: -4vmin;
+  font-size: 62vmin;
+  line-height: 1;
+  opacity: 0.05;
+  filter: blur(1px);
+  user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  aoc-bg::before,
+  aoc-bg::after {
+    animation: none;
+  }
+}

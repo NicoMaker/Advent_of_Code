@@ -1,0 +1,18 @@
+/* ==========================================================================
+   components/effects/snow.css — neve: due tele animate (dietro e davanti alle schede)
+   js: components/effects/snow.js
+   ========================================================================== */
+.snow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.snow.snow-back {
+  z-index: var(--z-sky);
+}
+.snow.snow-front {
+  z-index: var(--z-snow-front);
+  filter: blur(2.5px);
+}

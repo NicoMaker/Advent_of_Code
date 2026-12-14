@@ -1,0 +1,37 @@
+/* ==========================================================================
+   components/form/groups.css — modulo a gruppi (giorno 1: una renna con tanti carichi)
+   js: components/form/groups.js
+   ========================================================================== */
+.frow.grp {
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-items: stretch;
+  gap: var(--sp-3);
+}
+.gtop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: var(--sp-2);
+  align-items: center;
+  align-content: start;
+}
+.item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  animation: rise 0.35s both;
+}
+.item input {
+  min-width: 0;
+}
+.additem {
+  align-self: flex-start;
+  min-height: 40px;
+  padding: 8px 16px;
+  font-size: 0.85rem;
+}

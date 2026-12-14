@@ -1,0 +1,92 @@
+/* ==========================================================================
+   components/layout/locked.css — giorno "non ancora aperto" / "in sviluppo"
+   js: components/layout/locked.js
+   ========================================================================== */
+.locked-page {
+  text-align: center;
+  padding-top: calc(var(--sp-5) + 6px);
+}
+.locked-page .dn {
+  margin: var(--sp-2) 0 var(--sp-3);
+  color: var(--mut);
+  font: 600 0.8rem var(--font);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.locked-page p {
+  font-size: 1.1rem;
+}
+.locked-page .links {
+  justify-content: center;
+}
+
+/* Babbo Natale che dondola */
+.santa {
+  font-size: 84px;
+  line-height: 1;
+  animation: bob 1.6s ease-in-out infinite alternate;
+}
+.santa.big {
+  font-size: 120px;
+  animation:
+    bob 1.6s ease-in-out infinite alternate,
+    fade-in 0.6s both;
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .santa.big {
+    font-size: 70px;
+  }
+}
+
+/* "lavori in corso" */
+.build {
+  max-width: 340px;
+  height: 16px;
+  margin: var(--sp-5) auto var(--sp-3);
+  border: 2px solid #ffd16688;
+  border-radius: 99px;
+  background: repeating-linear-gradient(
+    135deg,
+    #ffd166 0 12px,
+    #2a2000 12px 24px
+  );
+  background-size: 34px 34px;
+  box-shadow: 0 0 18px #ffd16655;
+  animation: stripes 1s linear infinite;
+}
+@keyframes stripes {
+  to {
+    background-position: 34px 0;
+  }
+}
+.gears {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 6px;
+  font-size: 34px;
+}
+
+.jump {
+  justify-content: center;
+  margin-top: var(--sp-5);
+}
+
+/* alone dorato dietro a Babbo Natale */
+.locked-page .santa {
+  position: relative;
+  display: inline-block;
+  filter: drop-shadow(0 10px 24px #ffd16655);
+}
+.locked-page .santa::before {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #ffd16630, transparent 70%);
+}
+.locked-page h2 {
+  margin-top: var(--sp-2);
+  font-size: clamp(28px, 7vw, 40px);
+}

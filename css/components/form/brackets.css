@@ -1,0 +1,64 @@
+/* ==========================================================================
+   components/form/brackets.css — campo parentesi (giorno 7): una tessera per simbolo
+   js: components/form/fields.js (brField)
+   ========================================================================== */
+.brf {
+  flex: 1 1 100%;
+}
+.tiles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-height: 52px;
+  padding: var(--sp-2);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-sm);
+  background: #ffffff0e;
+}
+.tile {
+  width: 38px;
+  height: 44px;
+  color: #fff;
+  font: 700 20px var(--font-mono);
+  border: 1px solid #ffffff55;
+  border-radius: 10px;
+  animation: pop-in 0.3s cubic-bezier(0.2, 1.6, 0.4, 1);
+  transition: transform 0.15s;
+}
+.tile.op {
+  background: linear-gradient(160deg, #2a9d8f, #12504a);
+}
+.tile.cl {
+  background: linear-gradient(160deg, var(--red-400), #8d1b27);
+}
+.tile:hover {
+  transform: translateY(-3px) rotate(-3deg);
+}
+
+/* tastiera di parentesi */
+.brs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+.bb {
+  width: 46px;
+  height: 46px;
+  color: var(--gold);
+  font: 700 18px var(--font-mono);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: #ffffff14;
+  transition:
+    transform 0.15s,
+    background 0.2s;
+}
+.bb:hover {
+  background: #ffffff24;
+  transform: translateY(-2px);
+}
+.bb:active {
+  transform: scale(0.92);
+}

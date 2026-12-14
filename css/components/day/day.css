@@ -1,0 +1,70 @@
+/* ==========================================================================
+   components/day/day.css — pagina di un giorno: presentazione · 1 dati · 2 risultato · 3 disegno
+   js: components/day/day.js
+   Telefono/tablet: una colonna. Schermo grande: dati a sinistra, risultato + disegno a destra.
+   ========================================================================== */
+aoc-day {
+  display: block;
+}
+aoc-day > .card:first-of-type {
+  margin-top: var(--sp-2);
+}
+.day-intro p:not(.note) {
+  max-width: 70ch;
+}
+.statement-open {
+  margin-top: var(--sp-3);
+}
+.day-data .bar {
+  justify-content: flex-start;
+}
+.day-data details {
+  margin-top: var(--sp-3);
+}
+.day-data details .btn {
+  margin-top: var(--sp-2);
+}
+
+.day-result {
+  margin: var(--sp-5) 0 var(--sp-2);
+}
+
+.day-viz .viz {
+  max-width: 100%;
+}
+
+@media (min-width: 1000px) {
+  aoc-day {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-rows: auto auto auto 1fr auto;
+    grid-template-areas:
+      "nav nav"
+      "intro intro"
+      "data result"
+      "data viz"
+      "foot foot";
+    column-gap: var(--sp-5);
+    align-items: start;
+  }
+  aoc-day > aoc-nav {
+    grid-area: nav;
+  }
+  aoc-day > .day-intro {
+    grid-area: intro;
+  }
+  aoc-day > .day-data {
+    grid-area: data;
+  }
+  aoc-day > .day-result {
+    grid-area: result;
+    margin-top: var(--sp-4);
+  }
+  aoc-day > .day-viz {
+    grid-area: viz;
+    margin-top: 0;
+  }
+  aoc-day > aoc-foot {
+    grid-area: foot;
+  }
+}

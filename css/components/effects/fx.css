@@ -1,0 +1,18 @@
+/* ==========================================================================
+   components/effects/fx.css — scintille e coriandoli al tocco di un bottone
+   js: components/effects/fx.js
+   ========================================================================== */
+.fx {
+  position: fixed;
+  z-index: var(--z-fx);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  animation: fxo 0.9s cubic-bezier(0.2, 0.8, 0.3, 1) forwards;
+}
+@keyframes fxo {
+  to {
+    transform: translate(calc(-50% + var(--x)), calc(-50% + var(--y)))
+      rotate(var(--r)) scale(0.4);
+    opacity: 0;
+  }
+}

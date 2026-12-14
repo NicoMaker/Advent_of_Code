@@ -1,4 +1,4 @@
-/* Testi dell’interfaccia (it/en) comuni a tutta l’app. I testi specifici di un giorno stanno in days/dayNN/texts.js */
+/* Testi dell’interfaccia (it/en) comuni a tutta l’app. I testi specifici di un giorno stanno in days/<gruppo>/N/texts.js */
 const UI = {
   it: {
     title: "Advent of Code",

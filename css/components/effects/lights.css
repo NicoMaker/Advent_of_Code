@@ -1,0 +1,32 @@
+/* ==========================================================================
+   components/effects/lights.css — filo di lucine lampeggianti in cima alla pagina
+   js: components/home/decor.js (aoc-lights)
+   ========================================================================== */
+aoc-lights {
+  position: fixed;
+  top: calc(3px + var(--safe-t));
+  left: 0;
+  right: 0;
+  z-index: var(--z-lights);
+  display: flex;
+  justify-content: space-around;
+  height: 22px;
+  pointer-events: none;
+}
+aoc-lights::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #0008;
+}
+aoc-lights i {
+  width: 9px;
+  height: 12px;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+  background: var(--c);
+  box-shadow: 0 0 10px 3px var(--c);
+  animation: blink 1.3s ease-in-out infinite alternate;
+}

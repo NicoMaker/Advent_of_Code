@@ -1,12 +1,50 @@
-@import url("./components/base.css");
-@import url("./components/components.css");
-@import url("./components/tree.css");
-@import url("./components/page.css");
-@import url("./components/responsive.css");
-@import url("./components/holiday.css");
-@import url("./components/forms.css");
-@import url("./components/effects.css");
-@import url("./components/explainer.css");
-@import url("./components/modern.css");
-@import url("./components/polish.css");
-@import url("./components/redesign.css");
+/* ==========================================================================
+   Advent of Code 2026 — foglio di stile principale.
+   Qui si importano solo i file; ogni file ha UNA responsabilità.
+   La struttura rispecchia js/: css/core ↔ js/core, css/components/<gruppo> ↔ js/components/<gruppo>.
+   ========================================================================== */
+
+/* 1 · core: token, base, elementi riusabili */
+@import url("./core/tokens.css");
+@import url("./core/reset.css");
+@import url("./core/typography.css");
+@import url("./core/animations.css");
+@import url("./core/button.css");
+@import url("./core/card.css");
+@import url("./core/form.css");
+@import url("./core/result.css");
+@import url("./core/chart.css");
+
+/* 2 · layout: struttura della pagina, barre, stato, link */
+@import url("./components/layout/app.css");
+@import url("./components/layout/lang-switch.css");
+@import url("./components/layout/nav.css");
+@import url("./components/layout/foot.css");
+@import url("./components/layout/status.css");
+@import url("./components/layout/links.css");
+@import url("./components/layout/locked.css");
+
+/* 3 · form: moduli guidati per inserire i dati */
+@import url("./components/form/grid.css");
+@import url("./components/form/groups.css");
+@import url("./components/form/brackets.css");
+
+/* 4 · home: l'albero con i 25 giorni */
+@import url("./components/home/hero.css");
+@import url("./components/home/tree.css");
+@import url("./components/home/ornament.css");
+@import url("./components/home/decor.css");
+@import url("./components/home/scene.css");
+@import url("./components/home/legend.css");
+
+/* 5 · day: pagina di un giorno */
+@import url("./components/day/day.css");
+@import url("./components/day/statement.css");
+
+/* 6 · effects: atmosfera (cielo, neve, luci, aurora, scintille) */
+@import url("./components/effects/bg.css");
+@import url("./components/effects/sky.css");
+@import url("./components/effects/snow.css");
+@import url("./components/effects/lights.css");
+@import url("./components/effects/progress.css");
+@import url("./components/effects/fx.css");

@@ -1,0 +1,87 @@
+/* ==========================================================================
+   components/day/statement.css — finestra "Riassunto del testo" (dialog nativo, IT + EN)
+   js: components/day/day.js
+   ========================================================================== */
+.statement-dialog {
+  width: min(92vw, 760px);
+  max-height: min(85vh, 760px);
+  padding: clamp(20px, 4vw, 32px);
+  overflow: auto;
+  color: var(--tx);
+  border: 2px solid var(--red-500);
+  border-radius: var(--radius-lg);
+  background: #0c1f17;
+  box-shadow:
+    0 40px 80px -30px #000,
+    0 0 0 4px #ffffff14;
+}
+.statement-dialog[open] {
+  animation: dialog-in 0.25s cubic-bezier(0.2, 1.2, 0.4, 1);
+}
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+}
+.statement-dialog::backdrop {
+  background: #020b08c9;
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+}
+
+.statement-dialog > form {
+  display: flex;
+  justify-content: flex-end;
+  margin: -8px -8px 8px;
+}
+.statement-close {
+  width: 44px;
+  padding: 0;
+  font-size: 22px;
+}
+.statement-dialog h2 {
+  margin: 0 0 var(--sp-4);
+}
+.statement-dialog h3 {
+  margin: 0 0 var(--sp-2);
+}
+.statement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sp-3);
+}
+.statement-grid section {
+  padding: var(--sp-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #ffffff08;
+}
+.statement-grid p,
+.statement-dialog > p {
+  margin: 0;
+  line-height: 1.65;
+}
+.statement-dialog > .note {
+  margin-top: var(--sp-4);
+}
+.statement-link {
+  display: inline-flex;
+  margin-top: var(--sp-4);
+  padding: 10px 16px;
+  color: #2b1d00;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 999px;
+  background: var(--gold);
+}
+.statement-link:focus-visible,
+.statement-close:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+@media (max-width: 560px) {
+  .statement-grid {
+    grid-template-columns: 1fr;
+  }
+}

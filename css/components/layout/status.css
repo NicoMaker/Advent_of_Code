@@ -1,0 +1,93 @@
+/* ==========================================================================
+   components/layout/status.css — etichetta di stato (✅ Pronto · 🛠 In sviluppo · ⏳ Apre tra…)
+   e conto alla rovescia a riquadri
+   js: components/layout/status.js (aoc-status, aoc-countdown)
+   ========================================================================== */
+.stt {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px;
+  font: 600 0.78rem/1.5 var(--font);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: #ffffff12;
+}
+.stt.ready {
+  color: #d8f3dc;
+  border-color: #52b788aa;
+  background: #1b6b4a88;
+}
+.stt.dev {
+  color: var(--gold);
+  border-color: #ffd166aa;
+  background: #ffd16622;
+}
+.stt.wait {
+  color: #bdeeff;
+  border-color: #4cc9f088;
+  background: #4cc9f022;
+}
+.gear {
+  display: inline-block;
+  animation: spin 3s linear infinite;
+}
+.gear.r {
+  animation-direction: reverse;
+}
+
+@media (max-width: 380px) {
+  .nav .stt {
+    padding: 2px 8px;
+    font-size: 0.7rem;
+  }
+}
+
+/* riquadri giorni · ore · minuti · secondi */
+.cdw {
+  display: flex;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 12px);
+  margin: var(--sp-5) 0;
+}
+.cdb {
+  min-width: 68px;
+  padding: var(--sp-3) var(--sp-2);
+  border: 1px solid #ffd16655;
+  border-radius: var(--radius);
+  background: linear-gradient(160deg, #0a1a12, #06110c);
+  box-shadow:
+    inset 0 0 16px #ffd16610,
+    0 6px 18px #0006;
+}
+.cdb b {
+  display: block;
+  font: 700 clamp(26px, 8vw, 38px) / 1 var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  color: var(--gold);
+  text-shadow: 0 0 14px #ffd16666;
+}
+.cdb b.tick {
+  animation: tick 0.35s ease-out;
+}
+@keyframes tick {
+  from {
+    transform: translateY(-8px);
+    opacity: 0.2;
+  }
+}
+.cdb small {
+  color: var(--mut);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+@media (max-width: 380px) {
+  .cdb {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 4px;
+  }
+}

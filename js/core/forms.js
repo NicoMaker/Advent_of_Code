@@ -1,4 +1,4 @@
-/* Moduli guidati: registro FORMS e aiuti comuni. Il modulo di ogni giorno sta in days/dayNN/form.js */
+/* Moduli guidati: registro FORMS e aiuti comuni. Il modulo di ogni giorno sta in days/<gruppo>/N/form.js */
 /* Moduli facili: ogni giorno ha il suo modulo guidato (nessun formato da conoscere).
    Il modulo scrive il testo "tecnico" nella textarea avanzata e il risultato si aggiorna da solo. */
 const FORMS = {},

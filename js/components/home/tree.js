@@ -45,7 +45,7 @@ customElements.define(
   class extends HTMLElement {
     connectedCallback() {
       let n = 1,
-        h = `<h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr("pick", D.length, 25 - D.length)}</p>${D.length < 25 ? `<div class="nextbox">${tr("nextday")} ${D.length + 1} · <aoc-status n="${D.length + 1}"></aoc-status></div>` : ""}<aoc-natale></aoc-natale><aoc-links home></aoc-links><div class="xtree"><div class="star">⭐</div>`;
+        h = `<header class="hero"><h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr("pick", D.length, 25 - D.length)}</p>${D.length < 25 ? `<div class="nextbox">${tr("nextday")} ${D.length + 1} · <aoc-status n="${D.length + 1}"></aoc-status></div>` : ""}<aoc-natale></aoc-natale><aoc-links home></aoc-links></header><div class="xtree"><div class="star">⭐</div>`;
       TREE_TIERS.forEach((rows, t) => {
         h += `<div class="tier t${t}"><aoc-decor t="${t}"></aoc-decor>`;
         for (const c of rows) {
@@ -58,7 +58,7 @@ customElements.define(
       });
       this.innerHTML =
         h +
-        `<div class="trunk"></div><div class="gifts"><span>🎁</span><span>🎄</span><span>🎁</span></div><span class="side l1">⛄</span><span class="santa-w" title="Ho ho ho!">🎅<em>Ho ho ho!</em></span><span class="rudolph">🦌<b></b></span><span class="side l2">🔔</span><span class="side r1">🦌</span><span class="side r2">🧦</span><span class="side l3">🍬</span><span class="side r3">❄️</span></div><div class="lg"><span><i class="ready"></i>${tr("lgR")}</span><span><i class="dev"></i>${tr("lgD")} 🛠</span><span><i class="wait"></i>${tr("lgW")}</span></div><p class="legend">${tr("legend")}</p>`;
+        `<div class="trunk"></div><div class="gifts"><span>🎁</span><span>🎄</span><span>🎁</span></div><span class="side l1">⛄</span><span class="santa-w" title="Ho ho ho!">🎅<em>Ho ho ho!</em></span><span class="rudolph">🦌<b></b></span><span class="side l2">🔔</span><span class="side r1">🦌</span><span class="side r2">🧦</span><span class="side l3">🍬</span><span class="side r3">❄️</span></div><footer class="tree-legend"><div class="lg"><span><i class="ready"></i>${tr("lgR")}</span><span><i class="dev"></i>${tr("lgD")} 🛠</span><span><i class="wait"></i>${tr("lgW")}</span></div><p class="legend">${tr("legend")}</p></footer>`;
       this.querySelectorAll(".tier").forEach(
         (e, t) => (e.style.clipPath = branchy(t)),
       );

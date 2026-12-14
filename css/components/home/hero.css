@@ -1,0 +1,107 @@
+/* ==========================================================================
+   components/home/hero.css — Home: titolo, sottotitolo, prossimo giorno, conto a Natale
+   e disposizione generale (una colonna su telefono, due su schermo grande)
+   js: components/home/tree.js, components/home/natale.js
+   ========================================================================== */
+aoc-tree {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas:
+    "hero"
+    "tree"
+    "legend";
+  justify-items: center;
+}
+aoc-tree > .hero {
+  grid-area: hero;
+  width: 100%;
+}
+aoc-tree > .xtree {
+  grid-area: tree;
+}
+aoc-tree > .tree-legend {
+  grid-area: legend;
+  width: 100%;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-2);
+  text-align: center;
+}
+.hero h1 {
+  margin: var(--sp-2) 0 0;
+}
+.hero .sub {
+  max-width: 46ch;
+  margin: 0;
+  font-size: clamp(0.95rem, 3.6vw, 1.1rem);
+}
+
+.nextbox {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  margin-top: var(--sp-2);
+  color: var(--mut);
+  font-size: 0.9rem;
+}
+
+/* "Mancano X giorni a Natale" (Home e scheda del giorno) */
+aoc-natale {
+  text-align: center;
+}
+aoc-day aoc-natale {
+  text-align: left;
+}
+aoc-natale .note {
+  display: inline-block;
+  margin: 0 0 var(--sp-3);
+  padding: 4px 14px;
+  color: #ffd9dd;
+  font-weight: 600;
+  border: 1px solid #d6283955;
+  border-radius: 999px;
+  background: #d628391f;
+}
+.hero aoc-natale .note {
+  margin: 0;
+}
+
+/* schermo grande: testo a sinistra, albero a destra */
+@media (min-width: 1000px) {
+  aoc-tree {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 600px);
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+      "hero tree"
+      "legend tree";
+    align-items: start;
+    column-gap: var(--sp-6);
+  }
+  .hero {
+    align-items: flex-start;
+    align-self: start;
+    padding-top: 12vh;
+    text-align: left;
+  }
+  .hero h1 {
+    font-size: clamp(52px, 5.4vw, 76px);
+    text-align: left;
+  }
+  .hero .sub,
+  .hero .nextbox {
+    justify-content: flex-start;
+    text-align: left;
+  }
+  .hero .links {
+    justify-content: flex-start;
+  }
+  aoc-tree > .tree-legend {
+    align-self: start;
+  }
+}

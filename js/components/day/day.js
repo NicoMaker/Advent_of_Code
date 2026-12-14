@@ -13,7 +13,7 @@ customElements.define(
           : (DAYTEXT[n] ?? saved(n) ?? ex),
         guide = DAYVIS[n]?.[LANG] ?? "";
       this.innerHTML = `<aoc-nav n="${n}"></aoc-nav>
-  <div class="card"><aoc-status n="${n}"></aoc-status><aoc-natale></aoc-natale><h2>🎁 ${tr("day")} ${n}: ${x.t}</h2><p>${x.d}</p><p class="note">${tr("orig")}</p><aoc-links n="${n}"></aoc-links>
+  <section class="card day-intro"><aoc-status n="${n}"></aoc-status><aoc-natale></aoc-natale><h2>🎁 ${tr("day")} ${n}: ${x.t}</h2><p>${x.d}</p><p class="note">${tr("orig")}</p><aoc-links n="${n}"></aoc-links>
    <button class="back statement-open" type="button" aria-haspopup="dialog">📝 ${tr("summary")}</button>
    <dialog class="statement-dialog" aria-labelledby="statement-title">
     <form method="dialog"><button class="back statement-close" aria-label="${tr("close")}">×</button></form>
@@ -28,13 +28,13 @@ customElements.define(
         : `<p class="note">${tr("summaryNote")}</p>
     <a class="statement-link" href="https://adventofcode.com/${YEAR}/day/${n}" target="_blank" rel="noopener noreferrer">${tr("summaryLink")}</a>`
     }
-   </dialog></div>
-  <div class="card"><b class="step">1️⃣ ${tr("yourdata")}</b><p class="hint">👉 ${dh(n, 0)}</p><aoc-form></aoc-form>
-   <div class="bar" style="margin-top:12px"><button class="back ex">${tr("reload")}</button><button class="back clr">${tr("clear")}</button></div>
-   <details style="margin-top:10px"><summary class="note">${tr("adv")}</summary><textarea spellcheck="false"></textarea><button class="btn go" style="margin-top:8px">${tr("apply")}</button></details></div>
-  <b class="step">2️⃣ ${tr("result")}</b>
-  <div class="res"><div><span>⭐ ${tr("p1")}</span><b class="p1"></b><em>${dh(n, 1)}</em></div><div><span>⭐⭐ ${tr("p2")}</span><b class="p2"></b><em>${dh(n, 2)}</em></div></div>
-  <div class="card visualization-card"><b class="step">3️⃣ ${tr("draw")}</b><div class="chart-guide"><strong>${tr("chartReading")}</strong><p>${guide}</p></div><div class="viz"></div></div>
+   </dialog></section>
+  <section class="card day-data"><b class="step"><span class="step-n">1</span>${tr("yourdata")}</b><p class="hint">👉 ${dh(n, 0)}</p><aoc-form></aoc-form>
+   <div class="bar"><button class="back ex">${tr("reload")}</button><button class="back clr">${tr("clear")}</button></div>
+   <details><summary class="note">${tr("adv")}</summary><textarea spellcheck="false"></textarea><button class="btn go">${tr("apply")}</button></details></section>
+  <section class="day-result"><b class="step"><span class="step-n">2</span>${tr("result")}</b>
+  <div class="res"><div><span>⭐ ${tr("p1")}</span><b class="p1"></b><em>${dh(n, 1)}</em></div><div><span>⭐⭐ ${tr("p2")}</span><b class="p2"></b><em>${dh(n, 2)}</em></div></div></section>
+  <section class="card visualization-card day-viz"><b class="step"><span class="step-n">3</span>${tr("draw")}</b><div class="chart-guide"><strong>${tr("chartReading")}</strong><p>${guide}</p></div><div class="viz"></div></section>
   <aoc-foot n="${n}"></aoc-foot>`;
       const $ = (s) => this.querySelector(s),
         ta = $("textarea"),

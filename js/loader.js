@@ -1,10 +1,13 @@
 /* Caricatore: carica gli script nell'ordine giusto.
    Niente moduli né build: funziona anche aprendo index.html dal disco.
-   Per aggiungere un giorno: crea la cartella days/dayNN (texts, solver, form, view) e alza DAYS. */
+   Per aggiungere un giorno: crea la cartella days/<gruppo>/N (es. days/11-15/15, con texts, solver, form, view) e alza DAYS. */
 (() => {
-  const DAYS = 13,
+  const DAYS = 14,
     PARTS = ["texts", "solver", "form", "view"],
-    pad = (n) => String(n).padStart(2, "0"),
+    group = (n) => {
+      const lo = Math.floor((n - 1) / 5) * 5 + 1;
+      return `${lo}-${lo + 4}`;
+    },
     list = [
       /* base: utilità, registro dei giorni, grafici */
       "core/helpers",
@@ -20,7 +23,7 @@
       "core/forms",
       /* giorni: una cartella per giorno */
       ...Array.from({ length: DAYS }, (_, i) =>
-        PARTS.map((p) => `days/day${pad(i + 1)}/${p}`),
+        PARTS.map((p) => `days/${group(i + 1)}/${i + 1}/${p}`),
       ).flat(),
       /* componenti */
       "components/form/fields",

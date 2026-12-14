@@ -1,4 +1,4 @@
-/* Traduzioni dei moduli comuni (le etichette di un giorno stanno in days/dayNN/form.js) */
+/* Traduzioni dei moduli comuni (le etichette di un giorno stanno in days/<gruppo>/N/form.js) */
 const FORM_EN = {
   "+ Aggiungi una renna": "+ Add a reindeer",
   "Carichi (separati da virgola)": "Loads (comma separated)",

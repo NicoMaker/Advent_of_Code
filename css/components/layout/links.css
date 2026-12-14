@@ -1,0 +1,36 @@
+/* ==========================================================================
+   components/layout/links.css — link esterni ad adventofcode.com
+   js: components/layout/links.js
+   ========================================================================== */
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sp-2);
+  margin: var(--sp-3) 0 0;
+}
+aoc-day .links {
+  justify-content: flex-start;
+}
+.ext {
+  display: inline-block;
+  max-width: 100%;
+  padding: 6px 14px;
+  color: var(--gold);
+  font: 600 0.82rem/1.35 var(--font);
+  text-align: center;
+  text-decoration: none;
+  word-break: break-all;
+  border: 1px solid #ffd16666;
+  border-radius: 999px;
+  background: #ffd16614;
+  transition:
+    transform 0.15s,
+    background 0.2s,
+    box-shadow 0.2s;
+}
+.ext:hover {
+  background: #ffd16630;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px #ffd16633;
+}

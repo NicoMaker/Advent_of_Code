@@ -1,0 +1,207 @@
+/* ==========================================================================
+   components/home/tree.css — l'albero: stella, 3 piani con aghi, tronco, gonna rossa e regali
+   js: components/home/tree.js (la sagoma a rami di ogni piano è un clip-path calcolato in JS)
+   ========================================================================== */
+.xtree {
+  --d: clamp(32px, 9.6vw, 46px); /* diametro pallina */
+  --g: clamp(8px, 2.4vw, 13px); /* spazio tra palline */
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 430px;
+  margin: var(--sp-2) auto 34px;
+  filter: drop-shadow(0 30px 40px #000a);
+  transition: transform 0.25s ease-out; /* effects/progress.js: leggera inclinazione col puntatore */
+  will-change: transform;
+}
+@media (min-width: 700px) {
+  .xtree {
+    --d: 50px;
+    --g: 12px;
+    max-width: 520px;
+  }
+}
+@media (min-width: 1000px) {
+  .xtree {
+    --d: 56px;
+    max-width: 600px;
+  }
+}
+@media (max-width: 380px) {
+  .xtree {
+    --d: 32px;
+    --g: 5px;
+  }
+}
+@media (orientation: landscape) and (max-height: 480px) {
+  .xtree {
+    --d: 34px;
+  }
+}
+
+/* alone caldo dietro all'albero */
+.xtree::before {
+  content: "";
+  position: absolute;
+  inset: 8% -18% 0;
+  z-index: -1;
+  background: radial-gradient(closest-side, #f6c45324, transparent 70%);
+  animation: breathe 5s ease-in-out infinite alternate;
+}
+@keyframes breathe {
+  to {
+    opacity: 0.45;
+    transform: scale(1.06);
+  }
+}
+
+/* stella in cima, con raggi che girano */
+.xtree .star {
+  position: relative;
+  z-index: 2;
+  isolation: isolate;
+  margin: 0 0 -10px;
+  font-size: 46px;
+  line-height: 1.2;
+  filter: drop-shadow(0 0 14px gold);
+  animation: twinkle 2s infinite alternate;
+}
+@media (min-width: 700px) {
+  .xtree .star {
+    font-size: 60px;
+  }
+}
+.xtree .star::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: -1;
+  width: 150%;
+  height: 150%;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: conic-gradient(
+    from 0deg,
+    #ffd16600,
+    #ffd16655,
+    #ffd16600 12%,
+    #ffd16655 25%,
+    #ffd16600 37%,
+    #ffd16655 50%,
+    #ffd16600 62%,
+    #ffd16655 75%,
+    #ffd16600 87%
+  );
+  -webkit-mask: radial-gradient(circle, #000 20%, transparent 70%);
+  mask: radial-gradient(circle, #000 20%, transparent 70%);
+  animation: spin 14s linear infinite;
+}
+
+/* piani: abete con trama di aghi */
+.tier {
+  --a: #3fae78;
+  --b: #1c6e49;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: var(--g);
+  margin-top: calc(var(--d) * -0.5);
+  padding: calc(var(--d) * 1.15) 0 calc(var(--d) * 0.8 + var(--g));
+  background:
+    repeating-linear-gradient(118deg, #0000 0 5px, #0002 5px 6px),
+    repeating-linear-gradient(62deg, #0000 0 7px, #ffffff0d 7px 8px),
+    linear-gradient(180deg, var(--a), var(--b));
+}
+.tier.t0 {
+  width: 58%;
+}
+.tier.t1 {
+  --a: #2f9366;
+  --b: #145a3b;
+  width: 78%;
+}
+.tier.t2 {
+  --a: #247a54;
+  --b: #0c4029;
+  width: 100%;
+  padding-top: calc(var(--g) * 2);
+}
+.xtree .row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  gap: var(--g);
+  margin: 0;
+}
+
+/* tronco, gonna e regali */
+.xtree .trunk {
+  width: 54px;
+  height: 56px;
+  margin-top: -6px;
+  border-radius: 6px 6px 3px 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    #4a2f1a 0 4px,
+    #7a4f2a 4px 9px,
+    #5a3921 9px 13px
+  );
+  box-shadow: inset 0 -10px 12px #0006;
+}
+@media (min-width: 700px) {
+  .xtree .trunk {
+    width: 70px;
+    height: 70px;
+  }
+}
+.xtree::after {
+  content: "";
+  order: 5;
+  z-index: 0;
+  display: block;
+  width: 78%;
+  height: 22px;
+  margin-top: -26px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, var(--red-500), #8d1b27 70%);
+  box-shadow: 0 6px 18px #000a;
+}
+.xtree .gifts {
+  order: 6;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: clamp(26px, 12vw, 60px);
+  width: 100%;
+  margin-top: -30px;
+}
+.gifts span {
+  font-size: 30px;
+  animation: hop 2.2s ease-in-out infinite;
+}
+.gifts span:nth-child(2) {
+  font-size: 22px;
+  animation-delay: 0.4s;
+}
+.gifts span:nth-child(3) {
+  animation-delay: 0.8s;
+}
+@media (min-width: 700px) {
+  .gifts span {
+    font-size: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xtree {
+    transform: none !important;
+  }
+}

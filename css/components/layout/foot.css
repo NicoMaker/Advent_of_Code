@@ -1,0 +1,36 @@
+/* ==========================================================================
+   components/layout/foot.css — barra in fondo: giorno precedente · n/25 · successivo
+   js: components/layout/foot.js
+   ========================================================================== */
+aoc-foot {
+  margin-top: var(--sp-4);
+}
+.bar.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  padding: var(--sp-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #ffffff0a;
+}
+.foot .foot-n {
+  color: var(--mut);
+  font: 600 0.85rem var(--font);
+  font-variant-numeric: tabular-nums;
+}
+.foot .back {
+  min-width: 56px;
+}
+.foot .back .lbl {
+  display: none;
+}
+@media (min-width: 560px) {
+  .foot .back {
+    padding-inline: 20px;
+  }
+  .foot .back .lbl {
+    display: inline;
+  }
+}

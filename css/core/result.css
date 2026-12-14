@@ -1,0 +1,88 @@
+/* ==========================================================================
+   core/result.css — .res: i due risultati (⭐ parte 1, ⭐⭐ parte 2) come etichette regalo
+   ========================================================================== */
+.res {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: var(--sp-3);
+  margin: 0 0 var(--sp-4);
+}
+
+.res > div {
+  position: relative;
+  overflow: hidden;
+  padding: var(--sp-4);
+  text-align: center;
+  border: 1px solid var(--line-strong);
+  border-top: 4px solid var(--red-500);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(180deg, #ffffff12, #ffffff05);
+  box-shadow: 0 16px 32px -20px #d62839cc;
+  transition: transform 0.25s;
+}
+.res > div:nth-child(2) {
+  border-top-color: var(--pine-400);
+  box-shadow: 0 16px 32px -20px #2fbf71aa;
+}
+@media (hover: hover) {
+  .res > div:hover {
+    transform: translateY(-3px);
+  }
+}
+
+.res span {
+  display: block;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  color: var(--mut);
+}
+.res em {
+  display: block;
+  margin-top: var(--sp-2);
+  font-style: normal;
+  font-size: 0.78rem;
+  color: var(--mut);
+}
+
+.res b {
+  display: block;
+  margin: var(--sp-1) 0;
+  font: 700 clamp(30px, 8vw, 46px) / 1.1 var(--font-serif);
+  font-variant-numeric: tabular-nums;
+  word-break: break-all;
+  cursor: copy;
+  background: linear-gradient(180deg, #fff, var(--gold-400));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 4px 14px #f6c45355);
+}
+.res > div:nth-child(2) b {
+  background: linear-gradient(180deg, #fff, #b9ffd2);
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: drop-shadow(0 4px 14px #2fbf7155);
+}
+.res b.pop {
+  animation: pop-in 0.5s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+/* "copiato!" dopo il tocco */
+.res b[data-copied]::after {
+  content: " " attr(data-copied);
+  font: 600 14px var(--font);
+  -webkit-text-fill-color: var(--gold);
+}
+
+@media (max-width: 520px) {
+  .res {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--sp-2);
+  }
+  .res > div {
+    padding: var(--sp-3) var(--sp-2);
+  }
+  .res b {
+    font-size: clamp(22px, 7.5vw, 32px);
+  }
+}

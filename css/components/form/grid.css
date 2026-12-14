@@ -1,0 +1,87 @@
+/* ==========================================================================
+   components/form/grid.css — modulo a griglia (giorni 5 e 9): caselle scrivibili + campo mappa
+   js: components/form/grid.js
+   ========================================================================== */
+.gctl {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: var(--sp-2) 0;
+}
+.gctl .back {
+  min-height: 40px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+}
+
+.ggrid {
+  display: grid;
+  gap: 4px;
+  max-width: 460px;
+}
+.gc {
+  min-width: 0;
+  aspect-ratio: 1;
+  padding: 0;
+  text-align: center;
+  font: 700 clamp(14px, 4vw, 18px) / 1 var(--font-mono);
+  color: #fff;
+  border: 1px solid var(--line-strong);
+  border-radius: 9px;
+  background: #ffffff10;
+  cursor: pointer;
+  transition:
+    transform 0.12s,
+    background 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.gc.on {
+  background: var(--pine-500);
+  border-color: #b9ffd288;
+}
+/* mappa di calore per le cifre (giorno 9) */
+.gc[style*="--v"] {
+  background: hsl(150 45% calc(12% + var(--v) * 5%));
+  border-color: hsl(150 40% calc(20% + var(--v) * 5%));
+  text-shadow: 0 1px 2px #0009;
+}
+.gc:focus,
+.gc[style*="--v"]:focus {
+  border-color: var(--gold);
+  box-shadow: var(--ring);
+}
+.gc:focus-visible {
+  position: relative;
+  z-index: 1;
+  transform: scale(1.12);
+}
+.gc:active {
+  transform: scale(0.85);
+}
+@media (hover: hover) {
+  .gc:hover {
+    transform: scale(1.08);
+  }
+}
+
+/* campo di scrittura diretta della mappa */
+.gwrite {
+  display: block;
+  margin-top: var(--sp-3);
+}
+.gtext {
+  font: 600 18px/1.5 var(--font-mono);
+  letter-spacing: 0.12em;
+}
+.gmsg {
+  display: block;
+  margin-top: 4px;
+  color: var(--mut);
+}
+
+/* caselle con emoji (albero, ecc.): simbolo ben visibile */
+.gc.on {
+  font-size: clamp(18px, 5vw, 24px);
+  box-shadow: 0 0 14px -2px #2fbf7188;
+}

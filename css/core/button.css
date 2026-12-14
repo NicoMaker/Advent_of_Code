@@ -35,7 +35,12 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(110deg, transparent 35%, #fff6 50%, transparent 65%);
+  background: linear-gradient(
+    110deg,
+    transparent 35%,
+    #fff6 50%,
+    transparent 65%
+  );
   transform: translateX(-120%);
   transition: transform 0.6s;
   pointer-events: none;

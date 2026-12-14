@@ -12,6 +12,11 @@
   height: 3px;
   transform: scaleX(0);
   transform-origin: left;
-  background: linear-gradient(90deg, var(--red-500), var(--gold), var(--pine-400));
+  background: linear-gradient(
+    90deg,
+    var(--red-500),
+    var(--gold),
+    var(--pine-400)
+  );
   box-shadow: 0 0 12px #f6c453aa;
 }

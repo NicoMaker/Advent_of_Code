@@ -9,9 +9,7 @@
   border: 1px solid var(--line);
   border-top: 0;
   border-radius: var(--radius-lg);
-  background:
-    linear-gradient(180deg, #ffffff12, #ffffff03 40%),
-    var(--glass);
+  background: linear-gradient(180deg, #ffffff12, #ffffff03 40%), var(--glass);
   -webkit-backdrop-filter: blur(14px) saturate(1.2);
   backdrop-filter: blur(14px) saturate(1.2);
   box-shadow: var(--shadow-card);
@@ -75,6 +73,5 @@
 .card {
   background:
     radial-gradient(120% 80% at 50% -20%, #2fbf7120, transparent 60%),
-    linear-gradient(180deg, #ffffff12, #ffffff03 40%),
-    var(--glass);
+    linear-gradient(180deg, #ffffff12, #ffffff03 40%), var(--glass);
 }

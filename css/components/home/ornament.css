@@ -17,7 +17,12 @@ aoc-ornament {
   text-shadow: 0 1px 2px #0008;
   border: 1px solid #ffffff66;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 30%, #ff8a8a, var(--red-500) 60%, #8d1b27);
+  background: radial-gradient(
+    circle at 30% 30%,
+    #ff8a8a,
+    var(--red-500) 60%,
+    #8d1b27
+  );
   box-shadow:
     inset 0 -6px 10px #0005,
     inset 0 3px 5px #fff7,
@@ -61,13 +66,23 @@ aoc-ornament {
   --glow: #ffd16699;
   color: #3b2a00;
   text-shadow: none;
-  background: radial-gradient(circle at 30% 30%, var(--gold-300), #e0a800 60%, #8a6500);
+  background: radial-gradient(
+    circle at 30% 30%,
+    var(--gold-300),
+    #e0a800 60%,
+    #8a6500
+  );
 }
 .day.b2 {
   --glow: #2fbf7199;
   color: #052a17;
   text-shadow: none;
-  background: radial-gradient(circle at 30% 30%, #c9f7d8, var(--pine-400) 60%, #135f3a);
+  background: radial-gradient(
+    circle at 30% 30%,
+    #c9f7d8,
+    var(--pine-400) 60%,
+    #135f3a
+  );
 }
 
 /* tocco / mouse */

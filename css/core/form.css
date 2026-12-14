@@ -135,7 +135,9 @@ details > summary.note {
   padding: 6px 14px;
   border: 1px dashed var(--line-strong);
   border-radius: 999px;
-  transition: background 0.2s, color 0.2s;
+  transition:
+    background 0.2s,
+    color 0.2s;
 }
 details > summary.note:hover {
   color: var(--tx);

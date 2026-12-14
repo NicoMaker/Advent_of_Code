@@ -45,7 +45,11 @@
   margin: var(--sp-5) auto var(--sp-3);
   border: 2px solid #ffd16688;
   border-radius: 99px;
-  background: repeating-linear-gradient(135deg, #ffd166 0 12px, #2a2000 12px 24px);
+  background: repeating-linear-gradient(
+    135deg,
+    #ffd166 0 12px,
+    #2a2000 12px 24px
+  );
   background-size: 34px 34px;
   box-shadow: 0 0 18px #ffd16655;
   animation: stripes 1s linear infinite;

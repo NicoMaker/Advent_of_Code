@@ -5,8 +5,9 @@ customElements.define(
     connectedCallback() {
       const n = +this.getAttribute("n"),
         s = dayState(n).s,
+        icon = dayIcon(n),
         nx = n == D.length + 1 && s != "wait"; // una casella chiusa resta sfumata come le altre
-      this.innerHTML = `<button class="day b${n % 3} ${s}${s != "ready" ? " locked" : ""}${nx ? " next" : ""}" title="${tr("day")} ${n} · ${tr({ ready: "lgR", dev: "lgD", wait: "lgW" }[s])}">${n}${s == "dev" ? "<sup>🛠</sup>" : ""}</button>`;
+      this.innerHTML = `<button class="day b${n % 3} ${s}${s != "ready" ? " locked" : ""}${nx ? " next" : ""}" title="${tr("day")} ${n} · ${icon} · ${tr({ ready: "lgR", dev: "lgD", wait: "lgW" }[s])}"><span class="day-icon" aria-hidden="true">${icon}</span><span class="day-number">${n}</span>${s == "dev" ? "<sup>🛠</sup>" : ""}</button>`;
       this.firstChild.onclick = () => go(n);
     }
   },

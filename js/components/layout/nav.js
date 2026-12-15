@@ -18,7 +18,7 @@ customElements.define(
         (b) => (b.onclick = () => go(+b.dataset.g)),
       );
       q("[data-home]").onclick = () => {
-        location.hash = "";
+        location.hash = `y${YEAR}`;
         scrollTo(0, 0);
       };
       const c = q(".cur"),

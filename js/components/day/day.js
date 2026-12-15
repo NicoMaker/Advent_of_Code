@@ -13,7 +13,7 @@ customElements.define(
           : (DAYTEXT[n] ?? saved(n) ?? ex),
         guide = DAYVIS[n]?.[LANG] ?? "";
       this.innerHTML = `<aoc-nav n="${n}"></aoc-nav>
-  <section class="card day-intro"><aoc-status n="${n}"></aoc-status><aoc-natale></aoc-natale><h2>🎁 ${tr("day")} ${n}: ${x.t}</h2><p>${x.d}</p><p class="note">${tr("orig")}</p><aoc-links n="${n}"></aoc-links>
+  <section class="card day-intro"><aoc-status n="${n}"></aoc-status><aoc-natale></aoc-natale><h2>🎁 ${tr("day")} ${n}: ${x.t}</h2><p>${x.d}</p><p class="note">${tr("orig")}</p><label class="icon-picker">${tr("chooseIcon", `${tr("day")} ${n}`)}<select aria-label="${tr("chooseIcon", `${tr("day")} ${n}`)}">${iconOptions(dayIcon(n))}</select></label><aoc-links n="${n}"></aoc-links>
    <button class="back statement-open" type="button" aria-haspopup="dialog">📝 ${tr("summary")}</button>
    <dialog class="statement-dialog" aria-labelledby="statement-title">
     <form method="dialog"><button class="back statement-close" aria-label="${tr("close")}">×</button></form>
@@ -40,6 +40,10 @@ customElements.define(
         ta = $("textarea"),
         form = $("aoc-form"),
         statement = $("dialog.statement-dialog");
+      $(".icon-picker select").onchange = (event) => {
+        setDayIcon(n, event.target.value);
+        route();
+      };
       $(".statement-open").onclick = () => statement.showModal();
       statement.addEventListener("click", (event) => {
         if (event.target === statement) statement.close();

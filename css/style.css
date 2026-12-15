@@ -31,6 +31,7 @@
 
 /* 4 · home: l'albero con i 25 giorni */
 @import url("./components/home/hero.css");
+@import url("./components/home/years.css");
 @import url("./components/home/tree.css");
 @import url("./components/home/ornament.css");
 @import url("./components/home/decor.css");
@@ -39,6 +40,7 @@
 
 /* 5 · day: pagina di un giorno */
 @import url("./components/day/day.css");
+@import url("./components/day/archive-day.css");
 @import url("./components/day/statement.css");
 
 /* 6 · effects: atmosfera (cielo, neve, luci, aurora, scintille) */

@@ -14,6 +14,7 @@ function registerDay(n, def) {
 /* stato di un giorno: ready (pronto) · dev (sbloccato ma in sviluppo) · wait (non ancora aperto) */
 const dayState = (n) => {
   const at = new Date(YEAR, 11, n);
+  if (YEAR < 2026) return { at, s: "ready" };
   return {
     at,
     s: n <= D.length ? "ready" : Date.now() >= +at ? "dev" : "wait",

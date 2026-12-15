@@ -45,7 +45,7 @@ customElements.define(
   class extends HTMLElement {
     connectedCallback() {
       let n = 1,
-        h = `<header class="hero"><h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr("pick", D.length, 25 - D.length)}</p>${D.length < 25 ? `<div class="nextbox">${tr("nextday")} ${D.length + 1} · <aoc-status n="${D.length + 1}"></aoc-status></div>` : ""}<aoc-natale home></aoc-natale><aoc-links home></aoc-links></header><div class="xtree"><div class="star">⭐</div>`;
+        h = `<header class="hero"><button class="back year-back" type="button">← ${tr("years")}</button><h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr(YEAR < 2026 ? "yearReady" : "pick", D.length, 25 - D.length)}</p>${YEAR == 2026 && D.length < 25 ? `<div class="nextbox">${tr("nextday")} ${D.length + 1} · <aoc-status n="${D.length + 1}"></aoc-status></div>` : ""}<aoc-natale home></aoc-natale><aoc-links home></aoc-links></header><div class="xtree"><div class="star">⭐</div>`;
       TREE_TIERS.forEach((rows, t) => {
         h += `<div class="tier t${t}"><aoc-decor t="${t}"></aoc-decor>`;
         for (const c of rows) {
@@ -62,6 +62,9 @@ customElements.define(
       this.querySelectorAll(".tier").forEach(
         (e, t) => (e.style.clipPath = branchy(t)),
       );
+      this.querySelector(".year-back").onclick = () => {
+        location.hash = "";
+      };
     }
   },
 );

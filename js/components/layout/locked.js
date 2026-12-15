@@ -15,8 +15,14 @@ customElements.define(
         s == "dev"
           ? `<div class="santa big">🧑‍🎄</div><h2>${tr("devT")}</h2><p>${tr("devS")}</p><div class="build"></div><div class="gears"><b class="gear">⚙️</b><b class="gear r">⚙️</b><b class="gear">⚙️</b></div>`
           : `<div class="santa big">🎅</div><h2>${tr("waitT")}</h2><p>${tr("waitS", date)}</p><aoc-countdown n="${n}"></aoc-countdown>`;
-      this.innerHTML = `<aoc-nav n="${n}"></aoc-nav><div class="card locked-page"><aoc-status n="${n}"></aoc-status><h3 class="dn">${tr("day")} ${n}</h3>${body}
+      this.innerHTML = `<aoc-nav n="${n}"></aoc-nav><div class="card locked-page"><aoc-status n="${n}"></aoc-status><span class="day-emblem" aria-hidden="true">${dayIcon(n)}</span><h3 class="dn">${tr("day")} ${n}</h3>${body}
+  <label class="icon-picker">${tr("chooseIcon", `${tr("day")} ${n}`)}<select aria-label="${tr("chooseIcon", `${tr("day")} ${n}`)}">${iconOptions(dayIcon(n))}</select></label>
   <aoc-links n="${n}"></aoc-links><div class="bar jump"><button class="btn last">${tr("lastready", last)}</button></div></div><aoc-foot n="${n}"></aoc-foot>`;
+      const emblem = this.querySelector(".day-emblem");
+      this.querySelector(".icon-picker select").onchange = (event) => {
+        setDayIcon(n, event.target.value);
+        emblem.textContent = event.target.value;
+      };
       this.querySelector(".last").onclick = () => go(last);
     }
   },

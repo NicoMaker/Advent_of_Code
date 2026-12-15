@@ -3,7 +3,6 @@ const UI = {
   it: {
     title: "Advent of Code",
     lnkDay: "Testo originale · giorno {0}",
-    lnkCode: "Codice sorgente · giorno {0}",
     chooseIcon: "Scegli icona per {0}",
     mapLabel: "mappa",
     christmasIn: "Natale tra",
@@ -77,7 +76,6 @@ const UI = {
   en: {
     title: "Advent of Code",
     lnkDay: "Original text · day {0}",
-    lnkCode: "Source code · day {0}",
     chooseIcon: "Choose an icon for {0}",
     mapLabel: "map",
     christmasIn: "Christmas in",

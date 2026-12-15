@@ -37,12 +37,3 @@ aoc-day .links {
 .ext:active {
   transform: translateY(-1px) scale(0.98);
 }
-.ext.source {
-  color: #a9edc9;
-  border-color: #54d89a66;
-  background: #54d89a12;
-}
-.ext.source:hover {
-  background: #54d89a26;
-  box-shadow: 0 6px 16px #54d89a26;
-}

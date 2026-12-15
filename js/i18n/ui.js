@@ -3,6 +3,7 @@ const UI = {
   it: {
     title: "Advent of Code",
     lnkDay: "Testo originale · giorno {0}",
+    lnkCode: "Codice sorgente · giorno {0}",
     lnkSite: "adventofcode.com",
     lnkTitle: "Documentazione Advent of Code",
     extraDay: "Giorno extra: non è un puzzle ufficiale di adventofcode.com",
@@ -72,6 +73,7 @@ const UI = {
   en: {
     title: "Advent of Code",
     lnkDay: "Original text · day {0}",
+    lnkCode: "Source code · day {0}",
     lnkSite: "adventofcode.com",
     lnkTitle: "Advent of Code documentation",
     extraDay: "Extra day: not an official puzzle on adventofcode.com",

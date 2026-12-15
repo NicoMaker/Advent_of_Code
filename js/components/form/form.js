@@ -52,10 +52,16 @@ customElements.define(
         if (F.tag) row.append(mk("span", "tag", F.tag(ri)));
         F.cols.forEach((c, ci) =>
           row.append(
-            field(c, r[ci], (v) => {
-              r[ci] = v;
-              this.out();
-            }, this, `row:${ri}:${ci}`),
+            field(
+              c,
+              r[ci],
+              (v) => {
+                r[ci] = v;
+                this.out();
+              },
+              this,
+              `row:${ri}:${ci}`,
+            ),
           ),
         );
         const x = mk("button", "x", "✕");

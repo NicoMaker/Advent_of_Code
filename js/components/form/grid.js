@@ -24,7 +24,9 @@ function gridCells() {
       const put = (v) => {
         set(x, y, v);
         inp.value =
-          F.vals.length == 2 && v == "#" && F.icons?.includes(this.iconPrefs.grid)
+          F.vals.length == 2 &&
+          v == "#" &&
+          F.icons?.includes(this.iconPrefs.grid)
             ? this.iconPrefs.grid
             : (F.show?.[v] ?? v);
         if (F.vals.length > 2) inp.style.setProperty("--v", v);

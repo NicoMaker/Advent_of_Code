@@ -51,7 +51,7 @@
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translate(var(--dx, 0), 18px);
+    transform: translate3d(var(--dx, 0), 20px, 0) scale(0.985);
   }
 }
 @keyframes fade-in {

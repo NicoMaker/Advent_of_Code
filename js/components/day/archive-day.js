@@ -4,11 +4,16 @@ customElements.define(
     connectedCallback() {
       const n = +this.getAttribute("n"),
         icon = dayIcon(n),
-        title = dayDetail(n, "title", tr("archiveTitle", n)),
+        yearInfo = YEAR_INFO[YEAR],
+        title = dayDetail(
+          n,
+          "title",
+          `${tr("archiveTitle", n)} · ${yearInfo.name[LANG]}`,
+        ),
         description = dayDetail(
           n,
           "description",
-          tr("archiveDescription", YEAR, n),
+          `${yearInfo.intro[LANG]} ${tr("archiveDescription", YEAR, n)}`,
         );
       this.innerHTML = `<aoc-nav n="${n}"></aoc-nav>
         <section class="card locked-page archive-page">

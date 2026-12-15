@@ -1,7 +1,12 @@
 /* Registro dei giorni, stato e animazioni */
 const D = [];
+const YEAR_INFO = {};
 
-// riempito da js/days/<gruppo>/N/texts.js
+function registerYear(year, info) {
+  YEAR_INFO[year] = info;
+}
+
+// riempito dai file js/days/<anno>/<gruppo>/N/texts.js
 const DAYTEXT = {};
 
 /* ogni file di un giorno (texts, solver, view) aggiunge i suoi pezzi alla stessa voce */

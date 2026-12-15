@@ -12,7 +12,10 @@ function gridCells() {
       inp.type = "text";
       inp.maxLength = 2;
       inp.autocomplete = "off";
-      inp.value = F.show[c] ?? c;
+      inp.value =
+        F.vals.length == 2 && c == "#" && F.icons?.includes(this.iconPrefs.grid)
+          ? this.iconPrefs.grid
+          : (F.show?.[c] ?? c);
       if (F.vals.length > 2) inp.style.setProperty("--v", c); // colore in base all’altezza
       inp.dataset.x = x;
       inp.dataset.y = y;
@@ -20,7 +23,10 @@ function gridCells() {
       inp.setAttribute("aria-label", tr("gcell", y + 1, x + 1));
       const put = (v) => {
         set(x, y, v);
-        inp.value = F.show[v] ?? v;
+        inp.value =
+          F.vals.length == 2 && v == "#" && F.icons?.includes(this.iconPrefs.grid)
+            ? this.iconPrefs.grid
+            : (F.show?.[v] ?? v);
         if (F.vals.length > 2) inp.style.setProperty("--v", v);
         inp.classList.toggle("on", on(v));
         this.out();
@@ -85,7 +91,11 @@ function drawGrid(box, change) {
   const F = this.F;
   const W = this.st[0].length,
     H = this.st.length;
-  box.append(mk("p", "note", fx(F.hint)));
+  const hint = mk("div", "grid-heading");
+  hint.append(mk("p", "note", fx(F.hint)));
+  const picker = iconPicker(this, F.icons, "grid", tr("mapLabel"));
+  if (picker) hint.append(picker);
+  box.append(hint);
   const ctl = mk("div", "gctl");
   [
     ["+ riga", () => this.st.push(F.vals[0].repeat(W))],

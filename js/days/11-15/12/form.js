@@ -3,9 +3,9 @@ FORMS[12] = {
   add: "+ Aggiungi una tappa",
   tag: (i) => "📍 " + (i + 1),
   cols: [
-    { t: "txt", l: "Da", d: "" },
-    { t: "txt", l: "A", d: "" },
-    { t: "num", l: "Distanza (km)", d: "" },
+    { t: "txt", l: "Da", d: "", icons: ["📍", "🏠", "🚩"] },
+    { t: "txt", l: "A", d: "", icons: ["📍", "🏰", "🎄"] },
+    { t: "num", l: "Distanza (km)", d: "", icons: ["🛣️", "📏", "🚂"] },
   ],
   to: (s) =>
     s.rows

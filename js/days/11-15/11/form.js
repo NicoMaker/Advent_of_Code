@@ -1,13 +1,17 @@
 /* Giorno 11 — modulo guidato per inserire i dati */
 FORMS[11] = {
-  head: { l: "Durata della gara (secondi)", def: "1000" },
+  head: {
+    l: "Durata della gara (secondi)",
+    def: "1000",
+    icons: ["⏱️", "🏁", "🕒"],
+  },
   add: "+ Aggiungi una renna",
   tag: (i) => "🦌 " + (i + 1),
   cols: [
-    { t: "txt", l: "Nome", d: "Renna" },
-    { t: "num", l: "Velocità (km/s)", d: "10" },
-    { t: "num", l: "Secondi di corsa", d: "10" },
-    { t: "num", l: "Secondi di riposo", d: "100" },
+    { t: "txt", l: "Nome", d: "Renna", icons: ["🦌", "🎅", "🛷"] },
+    { t: "num", l: "Velocità (km/s)", d: "10", icons: ["💨", "⚡", "🛷"] },
+    { t: "num", l: "Secondi di corsa", d: "10", icons: ["🏃", "⏱️", "🏁"] },
+    { t: "num", l: "Secondi di riposo", d: "100", icons: ["💤", "🌙", "☕"] },
   ],
   to: (s) =>
     s.head +

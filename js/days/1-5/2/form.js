@@ -5,6 +5,7 @@ FORMS[2] = {
     {
       t: "sel",
       l: "Direzione",
+      icons: ["➡️", "⬅️", "⬆️", "⬇️"],
       o: [
         ["R", "➡ Destra"],
         ["L", "⬅ Sinistra"],
@@ -13,7 +14,7 @@ FORMS[2] = {
       ],
       d: "R",
     },
-    { t: "num", l: "Passi", d: "1" },
+    { t: "num", l: "Passi", d: "1", icons: ["👣", "🧭", "🔢"] },
   ],
   to: (s) => s.rows.map((r) => r[0] + (r[1] || 0)).join("\n"),
   from: (t) => ({

@@ -55,6 +55,9 @@ aoc-tree > .tree-legend {
 aoc-natale {
   text-align: center;
 }
+aoc-natale:empty {
+  display: none;
+}
 aoc-day aoc-natale {
   text-align: left;
 }
@@ -70,6 +73,9 @@ aoc-natale .note {
 }
 .hero aoc-natale .note {
   margin: 0;
+}
+.hero aoc-natale .cdw {
+  margin: var(--sp-2) 0 0;
 }
 
 /* schermo grande: testo a sinistra, albero a destra */
@@ -97,6 +103,9 @@ aoc-natale .note {
   .hero .nextbox {
     justify-content: flex-start;
     text-align: left;
+  }
+  .hero aoc-natale .cdw {
+    justify-content: flex-start;
   }
   .hero .links {
     justify-content: flex-start;

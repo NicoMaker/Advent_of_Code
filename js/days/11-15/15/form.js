@@ -1,9 +1,9 @@
 /* Giorno 15 — modulo guidato per inserire i dati */
 FORMS[15] = {
-  head: { l: "Litri da versare", def: "150" },
+  head: { l: "Litri da versare", def: "150", icons: ["🫗", "🍷", "🪣"] },
   add: "+ Aggiungi una botte",
   tag: (i) => "🍷 " + (i + 1),
-  cols: [{ t: "num", l: "Litri", d: "10" }],
+  cols: [{ t: "num", l: "Litri", d: "10", icons: ["🍷", "🛢️", "🪣"] }],
   to: (s) =>
     String(s.head || "").trim() +
     "\n" +

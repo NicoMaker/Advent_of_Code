@@ -2,7 +2,7 @@
    Niente moduli né build: funziona anche aprendo index.html dal disco.
    Per aggiungere un giorno: crea la cartella days/<gruppo>/N (es. days/11-15/15, con texts, solver, form, view) e alza DAYS. */
 (() => {
-  const DAYS = 14,
+  const DAYS = 15,
     PARTS = ["texts", "solver", "form", "view"],
     group = (n) => {
       const lo = Math.floor((n - 1) / 5) * 5 + 1;

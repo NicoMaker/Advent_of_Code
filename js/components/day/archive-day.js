@@ -5,18 +5,24 @@ customElements.define(
       const n = +this.getAttribute("n"),
         icon = dayIcon(n),
         yearInfo = YEAR_INFO[YEAR],
+        customDay =
+          n > yearInfo.officialDayCount
+            ? yearInfo.extraDays?.[n - yearInfo.officialDayCount - 1]
+            : null,
         officialTitle = officialDayTitle(n),
         title = dayDetail(
           n,
           "title",
-          officialTitle
+          customDay?.title[LANG] ??
+            (officialTitle
             ? `${officialTitle} · Advent of Code ${YEAR}`
-            : `${tr("archiveTitle", n)} · ${yearInfo.name[LANG]}`,
+            : `${tr("archiveTitle", n)} · ${yearInfo.name[LANG]}`),
         ),
         description = dayDetail(
           n,
           "description",
-          `${yearInfo.intro[LANG]} ${tr("archiveDescription", YEAR, n)}`,
+          customDay?.description[LANG] ??
+            `${yearInfo.intro[LANG]} ${tr("archiveDescription", YEAR, n)}`,
         );
       this.innerHTML = `<aoc-nav n="${n}"></aoc-nav>
         <section class="card locked-page archive-page">
@@ -30,7 +36,7 @@ customElements.define(
           <label class="icon-picker">${tr("chooseIcon", `${tr("day")} ${n}`)}
             <select aria-label="${tr("chooseIcon", `${tr("day")} ${n}`)}">${iconOptions(icon)}</select>
           </label>
-          <aoc-links n="${n}"></aoc-links>
+          ${customDay ? `<p class="note">${tr("extraDay")}</p>` : `<aoc-links n="${n}"></aoc-links>`}
           <button class="back year-back" type="button">← ${tr("backToYear")}</button>
         </section>`;
       const heading = this.querySelector(".archive-title"),

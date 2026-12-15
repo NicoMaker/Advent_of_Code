@@ -19,6 +19,8 @@ function registerDay(n, def) {
 /* stato di un giorno: ready (pronto) · dev (sbloccato ma in sviluppo) · wait (non ancora aperto) */
 const dayState = (n) => {
   const at = new Date(YEAR, 11, n);
+  const count = YEAR_INFO[YEAR]?.dayCount ?? 25;
+  if (n > count) return { at, s: "wait" };
   if (YEAR < 2026) return { at, s: "ready" };
   return {
     at,

@@ -5,7 +5,7 @@ const UI = {
     years: "Cambia anno",
     chooseYear: "Scegli un anno per entrare nel relativo calendario.",
     enterYear: "Apri il calendario",
-    yearReady: "Calendario completo · tutti i 25 giorni sono disponibili",
+    yearReady: "Calendario completo · tutti i {0} giorni sono disponibili",
     archiveTitle: "Giorno {0}",
     archiveDescription:
       "Scheda personalizzabile del {1} dicembre {0}. Apri il puzzle ufficiale oppure scegli un'icona per riconoscerlo nel calendario.",
@@ -90,7 +90,7 @@ const UI = {
     years: "Change year",
     chooseYear: "Choose a year to open its calendar.",
     enterYear: "Open calendar",
-    yearReady: "Full calendar · all 25 days are available",
+    yearReady: "Full calendar · all {0} days are available",
     archiveTitle: "Day {0}",
     archiveDescription:
       "Customizable page for December {1}, {0}. Open the official puzzle or choose an icon to recognize it in the calendar.",

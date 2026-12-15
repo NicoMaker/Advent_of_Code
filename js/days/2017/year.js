@@ -1,7 +1,15 @@
 registerYear(2017, {
+  dayCount: 25,
   name: { it: "La macchina di Natale", en: "The Christmas Machine" },
   intro: {
     it: "Riattiva una macchina piena di ingranaggi, segnali e vecchi nastri.",
     en: "Restart a machine of gears, signals, and old tapes.",
   },
+  titles: [
+    "Inverse Captcha","Corruption Checksum","Spiral Memory","High-Entropy Passphrases",
+    "A Maze of Twisty Trampolines","Memory Reallocation","Recursive Circus","I Heard You Like Registers",
+    "Stream Processing","The Knot Has You","Hex Ed","Digital Plumber","Packet Scanners","Disk Defrag",
+    "Dueling Generators","Permutation Promenade","Spinlock","Duet","A Series of Tubes","Particle Swarm",
+    "Fractal Art","Sporifica Virus","Coprocessor Conflagration","Electromagnetic Moat","The Halting Problem",
+  ],
 });

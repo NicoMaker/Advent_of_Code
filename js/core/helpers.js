@@ -62,6 +62,9 @@ function iconOptions(selected) {
       `<option value="${icon}"${icon == selected ? " selected" : ""}>${icon}</option>`,
   ).join("");
 }
+function officialDayTitle(n, year = YEAR) {
+  return YEAR_INFO[year]?.titles?.[n - 1] ?? null;
+}
 
 /* ===== utilità ===== */
 const L = (s) =>

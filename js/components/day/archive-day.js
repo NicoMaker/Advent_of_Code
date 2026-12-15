@@ -5,10 +5,13 @@ customElements.define(
       const n = +this.getAttribute("n"),
         icon = dayIcon(n),
         yearInfo = YEAR_INFO[YEAR],
+        officialTitle = officialDayTitle(n),
         title = dayDetail(
           n,
           "title",
-          `${tr("archiveTitle", n)} · ${yearInfo.name[LANG]}`,
+          officialTitle
+            ? `${officialTitle} · Advent of Code ${YEAR}`
+            : `${tr("archiveTitle", n)} · ${yearInfo.name[LANG]}`,
         ),
         description = dayDetail(
           n,

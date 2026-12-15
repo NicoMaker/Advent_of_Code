@@ -10,13 +10,14 @@ function route() {
       ? +calendarMatch[1]
       : 2026;
   const validYear = YEARS.includes(YEAR),
+    count = YEAR_INFO[YEAR]?.dayCount ?? 25,
     tag = !validYear
       ? "aoc-years"
       : n == null
         ? calendarMatch
           ? "aoc-tree"
           : "aoc-years"
-        : n < 1 || n > 25
+        : n < 1 || n > count
           ? "aoc-tree"
           : YEAR < 2026
             ? "aoc-archive-day"
@@ -36,7 +37,8 @@ function route() {
   document.getElementById("app").replaceChildren(e);
 }
 function go(n) {
-  if (n < 1 || n > 25) return;
+  const count = YEAR_INFO[YEAR]?.dayCount ?? 25;
+  if (n < 1 || n > count) return;
   const m =
     /^#y\d{4}d(\d+)$/.exec(location.hash) || /^#d(\d+)$/.exec(location.hash);
   document

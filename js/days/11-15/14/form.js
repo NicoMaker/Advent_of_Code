@@ -3,12 +3,12 @@ FORMS[14] = {
   add: "+ Aggiungi un ingrediente",
   tag: (i) => "🍪 " + (i + 1),
   cols: [
-    { t: "txt", l: "Ingrediente", d: "" },
-    { t: "num", l: "Capacità", d: "0" },
-    { t: "num", l: "Durabilità", d: "0" },
-    { t: "num", l: "Sapore", d: "0" },
-    { t: "num", l: "Consistenza", d: "0" },
-    { t: "num", l: "Calorie", d: "0" },
+    { t: "txt", l: "Ingrediente", d: "", icons: ["🍪", "🍫", "🥛"] },
+    { t: "num", l: "Capacità", d: "0", icons: ["🧺", "🥣", "📦"] },
+    { t: "num", l: "Durabilità", d: "0", icons: ["🛡️", "💪", "⏳"] },
+    { t: "num", l: "Sapore", d: "0", icons: ["🍬", "😋", "🍯"] },
+    { t: "num", l: "Consistenza", d: "0", icons: ["🥨", "🧈", "✨"] },
+    { t: "num", l: "Calorie", d: "0", icons: ["🔥", "⚡", "🍽️"] },
   ],
   to: (s) =>
     s.rows

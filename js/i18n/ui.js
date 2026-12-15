@@ -3,6 +3,10 @@ const UI = {
   it: {
     title: "Advent of Code",
     lnkDay: "Testo originale · giorno {0}",
+    chooseIcon: "Scegli icona per {0}",
+    mapLabel: "mappa",
+    christmasIn: "Natale tra",
+    merryChristmas: "Buon Natale!",
     lnkSite: "adventofcode.com",
     lnkTitle: "Documentazione Advent of Code",
     extraDay: "Giorno extra: non è un puzzle ufficiale di adventofcode.com",
@@ -72,6 +76,10 @@ const UI = {
   en: {
     title: "Advent of Code",
     lnkDay: "Original text · day {0}",
+    chooseIcon: "Choose an icon for {0}",
+    mapLabel: "map",
+    christmasIn: "Christmas in",
+    merryChristmas: "Merry Christmas!",
     lnkSite: "adventofcode.com",
     lnkTitle: "Advent of Code documentation",
     extraDay: "Extra day: not an official puzzle on adventofcode.com",

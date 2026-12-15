@@ -8,6 +8,7 @@ function drawGroups(box, change) {
     const rm = mk("button", "x", "✕");
     rm.title = tr("remove");
     rm.onclick = () => {
+      shiftIconPrefs(this, "group", gi);
       this.st.groups.splice(gi, 1);
       change();
     };
@@ -22,6 +23,12 @@ function drawGroups(box, change) {
       inp.placeholder = "1000";
       inp.value = v;
       inp.setAttribute("aria-label", fx(F.item) + " " + (vi + 1));
+      const icon = iconPicker(
+        this,
+        F.itemIcons,
+        `group:${gi}:${vi}`,
+        fx(F.item),
+      );
       inp.oninput = () => {
         g[vi] = inp.value;
         this.out();
@@ -34,9 +41,11 @@ function drawGroups(box, change) {
       const x = mk("button", "x sm", "✕");
       x.title = tr("remove");
       x.onclick = () => {
+        shiftIconPrefs(this, `group:${gi}`, vi);
         g.splice(vi, 1);
         change();
       };
+      if (icon) it.append(icon);
       it.append(inp, x);
       items.append(it);
     });

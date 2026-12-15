@@ -13,6 +13,16 @@
   padding: 8px 14px;
   font-size: 0.85rem;
 }
+.grid-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2);
+}
+.grid-heading .note {
+  margin: 0;
+}
 
 .ggrid {
   display: grid;

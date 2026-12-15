@@ -29,6 +29,9 @@
 .item input {
   min-width: 0;
 }
+.item .field-icon {
+  min-width: 46px;
+}
 .additem {
   align-self: flex-start;
   min-height: 40px;

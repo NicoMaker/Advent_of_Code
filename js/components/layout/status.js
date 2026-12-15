@@ -33,9 +33,18 @@ customElements.define(
         u = ["cdd", "cdh", "cdm", "cds"];
       this.innerHTML = `<div class="cdw">${u.map((k) => `<div class="cdb"><b>00</b><small>${tr(k)}</small></div>`).join("")}</div>`;
       const bs = [...this.querySelectorAll("b")];
+      let completed = false;
       every(this, () => {
-        if (+at <= Date.now())
-          return document.dispatchEvent(new Event("langchange"));
+        if (completed) {
+          clearInterval(this._t);
+          return;
+        }
+        if (+at <= Date.now()) {
+          completed = true;
+          clearInterval(this._t);
+          document.dispatchEvent(new Event("langchange"));
+          return;
+        }
         cd(at).forEach((v, i) => {
           const t = p2(v);
           if (bs[i].textContent != t) {

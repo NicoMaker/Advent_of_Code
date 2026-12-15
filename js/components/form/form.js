@@ -4,6 +4,8 @@ customElements.define(
   "aoc-form",
   class extends HTMLElement {
     init(n, text, onText) {
+      this.n = n;
+      this.iconPrefs = loadIconPrefs(n);
       this.F = FORMS[n];
       this.on = onText;
       this.st = this.F.grid
@@ -34,10 +36,16 @@ customElements.define(
       if (F.groups) return drawGroups.call(this, box, change);
       if (F.head)
         box.append(
-          field({ t: "num", l: F.head.l }, this.st.head, (v) => {
-            this.st.head = v;
-            this.out();
-          }),
+          field(
+            { t: "num", ...F.head },
+            this.st.head,
+            (v) => {
+              this.st.head = v;
+              this.out();
+            },
+            this,
+            "head",
+          ),
         );
       this.st.rows.forEach((r, ri) => {
         const row = mk("div", "frow");
@@ -47,12 +55,13 @@ customElements.define(
             field(c, r[ci], (v) => {
               r[ci] = v;
               this.out();
-            }),
+            }, this, `row:${ri}:${ci}`),
           ),
         );
         const x = mk("button", "x", "✕");
         x.title = tr("remove");
         x.onclick = () => {
+          shiftIconPrefs(this, "row", ri);
           this.st.rows.splice(ri, 1);
           change();
         };
@@ -65,7 +74,7 @@ customElements.define(
         change();
         [...box.querySelectorAll(".frow")]
           .pop()
-          ?.querySelector("input,select")
+          ?.querySelector("input:not(.field-icon),select:not(.field-icon)")
           ?.focus();
       };
       box.append(a);

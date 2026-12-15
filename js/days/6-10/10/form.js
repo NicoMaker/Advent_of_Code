@@ -5,13 +5,14 @@ FORMS[10] = {
     {
       t: "sel",
       l: "Segno",
+      icons: ["➕", "➖", "↕️"],
       o: [
         ["+", "➕ Sale"],
         ["-", "➖ Scende"],
       ],
       d: "+",
     },
-    { t: "num", l: "Di quanto", d: "1" },
+    { t: "num", l: "Di quanto", d: "1", icons: ["📏", "🔢", "🎯"] },
   ],
   to: (s) => s.rows.map((r) => r[0] + Math.abs(r[1] || 0)).join("\n"),
   from: (t) => ({

@@ -25,12 +25,15 @@ aoc-day .links {
   border-radius: 999px;
   background: #ffd16614;
   transition:
-    transform 0.15s,
-    background 0.2s,
-    box-shadow 0.2s;
+    transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 0.28s ease,
+    box-shadow 0.28s ease;
 }
 .ext:hover {
   background: #ffd16630;
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   box-shadow: 0 6px 16px #ffd16633;
+}
+.ext:active {
+  transform: translateY(-1px) scale(0.98);
 }

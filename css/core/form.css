@@ -60,10 +60,25 @@ textarea {
   min-width: 90px;
 }
 .fld small {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-1);
   color: var(--mut);
   font-size: 0.78rem;
   font-weight: 600;
   letter-spacing: 0.02em;
+}
+.field-icon {
+  width: auto;
+  min-width: 46px;
+  flex: none;
+  padding: 2px 22px 2px 7px;
+  font-size: 0.95rem;
+  line-height: 1.25;
+  background-position: right 6px center;
+  background-size: 9px;
+  cursor: pointer;
 }
 
 /* una riga del modulo (un viaggio, una coppia, …) */

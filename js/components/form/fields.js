@@ -6,9 +6,87 @@ const mk = (tag, cls, txt) => {
   return e;
 };
 
-function brField(c, val, set) {
+function loadIconPrefs(n) {
+  try {
+    const prefs = JSON.parse(localStorage.getItem("aoc-icons-" + n) || "{}");
+    return prefs && typeof prefs == "object" && !Array.isArray(prefs)
+      ? prefs
+      : {};
+  } catch (e) {
+    return {};
+  }
+}
+
+function saveIconPrefs(form) {
+  try {
+    localStorage.setItem("aoc-icons-" + form.n, JSON.stringify(form.iconPrefs));
+  } catch (e) {}
+}
+
+function shiftIconPrefs(form, path, removed) {
+  const prefix = path + ":",
+    next = {};
+  Object.entries(form.iconPrefs).forEach(([key, value]) => {
+    if (!key.startsWith(prefix)) {
+      next[key] = value;
+      return;
+    }
+    const rest = key.slice(prefix.length),
+      separator = rest.indexOf(":"),
+      index = Number(separator < 0 ? rest : rest.slice(0, separator)),
+      suffix = separator < 0 ? "" : rest.slice(separator);
+    if (!Number.isInteger(index) || index < removed) {
+      next[key] = value;
+    } else if (index > removed) {
+      next[prefix + (index - 1) + suffix] = value;
+    }
+  });
+  form.iconPrefs = next;
+  saveIconPrefs(form);
+}
+
+function iconPicker(form, icons, path, label) {
+  if (!icons?.length) return null;
+  const picker = mk("select", "field-icon"),
+    description = tr("chooseIcon", label);
+  picker.setAttribute("aria-label", description);
+  picker.title = description;
+  icons.forEach((icon) => {
+    const option = mk("option", "", icon);
+    option.value = icon;
+    picker.append(option);
+  });
+  picker.value = icons.includes(form.iconPrefs[path])
+    ? form.iconPrefs[path]
+    : icons[0];
+  picker.onchange = () => {
+    form.iconPrefs[path] = picker.value;
+    saveIconPrefs(form);
+    if (path == "grid")
+      form
+        .querySelectorAll(".gc.on")
+        .forEach((cell) => (cell.value = picker.value));
+  };
+  return picker;
+}
+
+function fieldLabel(c, form, path, icons = c.icons, fieldId) {
+  const label = mk("small");
+  if (fieldId) {
+    const text = mk("label", "", fx(c.l));
+    text.htmlFor = fieldId;
+    label.append(text);
+  } else {
+    label.append(document.createTextNode(fx(c.l)));
+  }
+  const picker = iconPicker(form, icons, path, fx(c.l));
+  if (picker) label.append(picker);
+  return label;
+}
+
+function brField(c, val, set, form, path) {
   const w = mk("div", "fld brf");
-  w.append(mk("small", "", fx(c.l)));
+  w.append(fieldLabel(c, form, path));
   let v = val || "";
   const tiles = mk("div", "tiles"),
     pal = mk("div", "brs"),
@@ -54,10 +132,9 @@ function brField(c, val, set) {
   return w;
 }
 
-function field(c, val, set) {
-  if (c.t == "br") return brField(c, val, set);
-  const w = mk("label", "fld");
-  w.append(mk("small", "", fx(c.l)));
+function field(c, val, set, form, path) {
+  if (c.t == "br") return brField(c, val, set, form, path);
+  const w = mk("div", "fld");
   let i;
   if (c.t == "sel") {
     i = mk("select");
@@ -74,6 +151,10 @@ function field(c, val, set) {
     i.placeholder = fx(c.ph || "");
     i.value = val ?? "";
   }
+  const fieldId = `aoc-field-${form.n}-${path.replaceAll(":", "-")}`;
+  i.id = fieldId;
+  const label = fieldLabel(c, form, path, c.icons, fieldId);
+  w.append(label);
   i.oninput = () => set(i.value);
   w.append(i);
   return w;

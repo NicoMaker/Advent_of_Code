@@ -4,6 +4,7 @@ FORMS[1] = {
   add: "+ Aggiungi una renna",
   addItem: "+ Aggiungi un carico",
   item: "Carico",
+  itemIcons: ["🎁", "🍪", "🔔", "⭐"],
   tag: (i) => "🦌 " + (i + 1),
   to: (s) =>
     s.groups

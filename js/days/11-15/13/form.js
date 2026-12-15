@@ -3,9 +3,9 @@ FORMS[13] = {
   add: "+ Aggiungi una preferenza",
   tag: (i) => "🍽 " + (i + 1),
   cols: [
-    { t: "txt", l: "Chi siede", d: "" },
-    { t: "txt", l: "Accanto a", d: "" },
-    { t: "num", l: "Felicità", d: "0" },
+    { t: "txt", l: "Chi siede", d: "", icons: ["🧝", "🧑‍🎄", "💺"] },
+    { t: "txt", l: "Accanto a", d: "", icons: ["🤝", "🪑", "🎁"] },
+    { t: "num", l: "Felicità", d: "0", icons: ["😊", "❤️", "⭐"] },
   ],
   to: (s) =>
     s.rows

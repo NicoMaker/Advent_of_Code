@@ -49,7 +49,13 @@ customElements.define(
         );
       this.st.rows.forEach((r, ri) => {
         const row = mk("div", "frow");
-        if (F.tag) row.append(mk("span", "tag", F.tag(ri)));
+        const ci = F.cols.findIndex((c) => c.icons?.length),
+          icons = F.cols[ci]?.icons,
+          base = F.tag?.(ri) ?? "",
+          path = `row:${ri}:${ci}`,
+          tag = mk("span", "tag", rowTag(this, base, path, icons, ri));
+        Object.assign(tag.dataset, { base, path, index: ri });
+        row.append(tag);
         F.cols.forEach((c, ci) =>
           row.append(
             field(

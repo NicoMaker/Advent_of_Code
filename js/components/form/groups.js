@@ -4,7 +4,12 @@ function drawGroups(box, change) {
   this.st.groups.forEach((g, gi) => {
     const card = mk("div", "frow grp"),
       top = mk("div", "gtop");
-    top.append(mk("span", "tag", F.tag(gi)));
+    /* il testo del gruppo segue l'icona del suo primo carico */
+    const base = F.tag(gi),
+      path = `group:${gi}:0`,
+      tag = mk("span", "tag", rowTag(this, base, path, F.itemIcons, gi));
+    Object.assign(tag.dataset, { base, path, index: gi });
+    top.append(tag);
     const rm = mk("button", "x", "✕");
     rm.title = tr("remove");
     rm.onclick = () => {

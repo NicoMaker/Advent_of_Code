@@ -1,0 +1,801 @@
+{
+  "days": {
+    "1": {
+      "t": "L'ingresso segreto",
+      "d": "Il laboratorio si apre girando un quadrante: conta le fermate e i passaggi sullo zero. Un quadrante ha i numeri da 0 a 99 in cerchio e parte da 50. Ogni riga lo gira a sinistra (<code>L</code>) o a destra (<code>R</code>) di un certo numero di scatti. <b>P1:</b> quante volte il quadrante si <i>ferma</i> su 0 dopo una rotazione. <b>P2:</b> quante volte passa da 0 in totale, anche durante le rotazioni.",
+      "ex": "L68\nL30\nR48\nL5\nR60\nL55\nL1\nL99\nR14\nL82",
+      "kind": "dial",
+      "p": {
+        "size": 100,
+        "start": 50,
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "insp": "Secret Entrance",
+      "en": {
+        "t": "Secret Entrance",
+        "d": "The workshop opens by turning a dial: count the stops and passes through zero. A dial has the numbers 0 to 99 in a circle and starts at 50. Each row turns it left (<code>L</code>) or right (<code>R</code>) by a number of clicks. <b>P1:</b> how many times the dial <i>stops</i> on 0 after a rotation. <b>P2:</b> how many times it passes 0 in total, even during rotations."
+      },
+      "vis": {
+        "it": "La linea è la posizione del quadrante dopo ogni rotazione.",
+        "en": "The line is the dial position after each rotation."
+      },
+      "help": [
+        "Una riga per rotazione: scegli il verso e gli scatti.",
+        "One row per rotation: choose the direction and the clicks.",
+        "Fermate su 0",
+        "Stops on 0",
+        "Passaggi da 0",
+        "Passes through 0"
+      ]
+    },
+    "2": {
+      "t": "Il negozio dei regali",
+      "d": "I codici dei regali sono cifre in cerchio: cerca quelle uguali alla successiva. <b>P1:</b> somma le cifre uguali alla cifra successiva (la lista è circolare). <b>P2:</b> somma le cifre uguali a quella dall'altra parte del cerchio.",
+      "ex": "12131415",
+      "kind": "digits",
+      "p": {
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "insp": "Gift Shop",
+      "en": {
+        "t": "Gift Shop",
+        "d": "The gift codes are digits in a circle: look for the ones equal to the next. <b>P1:</b> add up the digits equal to the next digit (the list is circular). <b>P2:</b> add up the digits equal to the one halfway around the circle."
+      },
+      "vis": {
+        "it": "Le caselle gialle sono uguali alla cifra successiva; sotto vedi quante volte compare ogni cifra.",
+        "en": "Yellow cells equal the next digit; below you see how often each digit appears."
+      },
+      "help": [
+        "Scrivi la sequenza di cifre senza spazi (es. 1122).",
+        "Type the digits with no spaces (e.g. 1122).",
+        "Somma con la cifra successiva",
+        "Sum with the next digit",
+        "Somma con la cifra opposta",
+        "Sum with the opposite digit"
+      ]
+    },
+    "3": {
+      "t": "L'atrio",
+      "d": "Le batterie dell'atrio sono numeri binari da leggere per colonne. Ogni riga è un numero binario. <b>P1:</b> in ogni colonna il bit più comune forma <i>gamma</i>, il meno comune <i>epsilon</i>: moltiplicali. <b>P2:</b> filtra le righe colonna per colonna tenendo il bit più comune (parità = 1) per <i>ossigeno</i> e il meno comune (parità = 0) per <i>CO₂</i>: moltiplicali.",
+      "ex": "00100\n11110\n10110\n10111\n10101\n01111\n00111\n11100\n10000\n11001\n00010\n01010",
+      "kind": "bits",
+      "p": {
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "insp": "Lobby",
+      "en": {
+        "t": "The Lobby",
+        "d": "The lobby batteries are binary numbers to read column by column. Each row is a binary number. <b>P1:</b> in each column the most common bit builds <i>gamma</i>, the least common <i>epsilon</i>: multiply them. <b>P2:</b> filter rows column by column keeping the most common bit (tie = 1) for <i>oxygen</i> and the least common (tie = 0) for <i>CO₂</i>: multiply them."
+      },
+      "vis": {
+        "it": "Ogni colonna mostra quanti bit 1 ci sono: sopra metà delle righe vince l'1 per gamma.",
+        "en": "Each column shows how many 1 bits there are: above half of the rows, 1 wins for gamma."
+      },
+      "help": [
+        "Una riga per numero: scrivi solo 0 e 1.",
+        "One row per number: type only 0 and 1.",
+        "Gamma × epsilon",
+        "Gamma × epsilon",
+        "Ossigeno × CO₂",
+        "Oxygen × CO₂"
+      ]
+    },
+    "4": {
+      "t": "Il reparto stampa",
+      "d": "I rotoli di carta si accendono e si tolgono secondo i vicini. Le luci di una griglia si accendono e spengono insieme. Una luce accesa resta accesa con 2 o 3 vicine accese (8 direzioni); una spenta si accende con esattamente 3. <b>P1:</b> luci accese dopo 3 passi. <b>P2:</b> dopo 6 passi, con i quattro angoli sempre accesi.",
+      "ex": ".#.#.#\n...##.\n#....#\n..#...\n#.#..#\n####..",
+      "kind": "life",
+      "p": {
+        "s1": 3,
+        "s2": 6,
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "insp": "Printing Department",
+      "en": {
+        "t": "Printing Department",
+        "d": "The paper rolls light up and are removed according to their neighbours. The lights of a grid switch on and off together. A lit light stays lit with 2 or 3 lit neighbours (8 directions); an unlit one lights up with exactly 3. <b>P1:</b> lights on after 3 steps. <b>P2:</b> after 6 steps, with the four corners always lit."
+      },
+      "vis": {
+        "it": "La mappa è lo stato dopo i passi della Parte 1; la curva conta le luci accese passo dopo passo.",
+        "en": "The map is the state after the Part 1 steps; the curve counts lit lights step by step."
+      },
+      "help": [
+        "Tocca le caselle per accendere o spegnere le luci.",
+        "Tap cells to switch lights on or off.",
+        "Luci accese",
+        "Lights on",
+        "Luci accese (angoli fissi)",
+        "Lights on (fixed corners)"
+      ]
+    },
+    "5": {
+      "t": "La caffetteria",
+      "d": "Gli ingredienti freschi coprono intervalli: quanti sono validi? Ogni riga è un intervallo di numeri interi, estremi compresi (inizio e fine). <b>P1:</b> quanti numeri interi diversi sono coperti da almeno un intervallo. <b>P2:</b> quanti intervalli si sovrappongono al massimo nello stesso punto.",
+      "ex": "3 5\n10 14\n16 20\n12 18",
+      "kind": "intervals",
+      "p": {
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "insp": "Cafeteria",
+      "en": {
+        "t": "The Cafeteria",
+        "d": "The fresh ingredients cover ranges: how many are valid? Each row is a range of whole numbers, ends included (start and end). <b>P1:</b> how many different whole numbers are covered by at least one range. <b>P2:</b> the largest number of ranges overlapping at the same point."
+      },
+      "vis": {
+        "it": "Ogni barra è un intervallo; la linea sotto conta quanti intervalli coprono ogni punto.",
+        "en": "Each bar is a range; the line below counts how many ranges cover each point."
+      },
+      "help": [
+        "Una riga per intervallo: dove inizia e dove finisce.",
+        "One row per range: where it starts and ends.",
+        "Numeri coperti",
+        "Numbers covered",
+        "Massima sovrapposizione",
+        "Maximum overlap"
+      ]
+    },
+    "6": {
+      "t": "Il compattatore",
+      "d": "Le colonne del compattatore hanno minimo e massimo da calcolare. <b>P1:</b> per ogni riga calcola massimo − minimo e somma le righe. <b>P2:</b> per ogni riga trova i due numeri uno divisibile per l'altro e somma i quozienti.",
+      "ex": "12 3 7\n40 8 5 20\n6 9",
+      "kind": "spread",
+      "p": {
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "insp": "Trash Compactor",
+      "en": {
+        "t": "The Trash Compactor",
+        "d": "The compactor's columns have a minimum and maximum to compute. <b>P1:</b> for each row take max − min and add the rows up. <b>P2:</b> in each row find the two numbers where one divides the other and add up the quotients."
+      },
+      "vis": {
+        "it": "Ogni barra è lo scarto massimo − minimo di una riga; la linea mostra il totale progressivo.",
+        "en": "Each bar is the max − min spread of a row; the line shows the running total."
+      },
+      "help": [
+        "Una riga per ogni gruppo: scrivi i numeri separati da spazio.",
+        "One row per group: type the numbers separated by spaces.",
+        "Somma degli scarti",
+        "Sum of the spreads",
+        "Somma dei quozienti",
+        "Sum of the quotients"
+      ]
+    },
+    "7": {
+      "t": "I laboratori",
+      "d": "I fasci del laboratorio si dividono: conta i percorsi. Una mappa di luoghi collegati (<code>a-b</code>, si va nei due sensi) con un <code>start</code> e un <code>end</code>. I luoghi in minuscolo si possono visitare una volta sola, quelli in MAIUSCOLO quante volte vuoi. <b>P1:</b> quanti percorsi diversi vanno da start a end. <b>P2:</b> come prima, ma un solo luogo in minuscolo (non start/end) può essere visitato due volte.",
+      "ex": "start-A\nstart-b\nA-c\nA-b\nb-d\nA-end\nb-end",
+      "kind": "paths",
+      "p": {
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "insp": "Laboratories",
+      "en": {
+        "t": "The Laboratories",
+        "d": "The lab beams split: count the paths. A map of linked places (<code>a-b</code>, travel works both ways) with a <code>start</code> and an <code>end</code>. Lowercase places can be visited only once, UPPERCASE ones as often as you like. <b>P1:</b> how many different paths go from start to end. <b>P2:</b> as before, but a single lowercase place (not start/end) may be visited twice."
+      },
+      "vis": {
+        "it": "Ogni barra è il numero di collegamenti di un luogo.",
+        "en": "Each bar is the number of links of a place."
+      },
+      "help": [
+        "Una riga per strada: i nomi dei due luoghi collegati.",
+        "One row per road: the names of the two linked places.",
+        "Percorsi diversi",
+        "Different paths",
+        "Percorsi con una visita doppia",
+        "Paths with one double visit"
+      ]
+    },
+    "8": {
+      "t": "Il parco giochi",
+      "d": "Le lampadine del parco vanno collegate con cavi corti. Ogni riga è la posizione (x, y) di una lampadina da collegare con un cavo. Si collegano le coppie dalla più vicina alla più lontana. <b>P1:</b> dopo le prime 5 coppie considerate, moltiplica le dimensioni dei tre gruppi più grandi. <b>P2:</b> continua finché tutte le lampadine formano un gruppo solo: moltiplica le coordinate x delle due lampadine dell'ultimo cavo.",
+      "ex": "1 1\n2 1\n8 7\n9 8\n5 5\n20 3\n21 4",
+      "kind": "mst",
+      "p": {
+        "k": 5,
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "insp": "Playground",
+      "en": {
+        "t": "The Playground",
+        "d": "The playground bulbs must be linked with short cables. Each row is the position (x, y) of a bulb to link with a cable. Pairs are linked from the closest to the farthest. <b>P1:</b> after the first 5 pairs considered, multiply the sizes of the three largest groups. <b>P2:</b> keep going until all bulbs form a single group: multiply the x coordinates of the two bulbs of the last cable."
+      },
+      "vis": {
+        "it": "Le linee sono i cavi che servono per collegare tutto (i più corti possibile).",
+        "en": "Lines are the cables needed to link everything (as short as possible)."
+      },
+      "help": [
+        "Una riga per lampadina: coordinate x e y.",
+        "One row per bulb: x and y coordinates.",
+        "Prodotto dei 3 gruppi maggiori",
+        "Product of the 3 largest groups",
+        "Prodotto delle x dell'ultimo cavo",
+        "Product of the last cable's x values"
+      ]
+    },
+    "9": {
+      "t": "Il cinema",
+      "d": "Le piastrelle rosse del cinema formano tappeti rettangolari. Ogni riga è una piastrella rossa (x, y) sul pavimento. Un tappeto rettangolare ha due piastrelle rosse come angoli opposti e copre anche le caselle di bordo. <b>P1:</b> area massima di un tappeto. <b>P2:</b> area massima di un tappeto che non ha altre piastrelle rosse strettamente al suo interno.",
+      "ex": "7 1\n11 1\n11 7\n9 7\n9 5\n2 5\n2 3\n7 3",
+      "kind": "rect",
+      "p": {
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "insp": "Movie Theater",
+      "en": {
+        "t": "The Movie Theater",
+        "d": "The cinema's red tiles form rectangular rugs. Each row is a red tile (x, y) on the floor. A rectangular rug has two red tiles as opposite corners and also covers the edge cells. <b>P1:</b> largest rug area. <b>P2:</b> largest rug area with no other red tile strictly inside it."
+      },
+      "vis": {
+        "it": "Il rettangolo azzurro è il tappeto più grande; quello giallo tratteggiato è il migliore della Parte 2.",
+        "en": "The blue rectangle is the largest rug; the dashed yellow one is the best of Part 2."
+      },
+      "help": [
+        "Una riga per piastrella: coordinate x e y.",
+        "One row per tile: x and y coordinates.",
+        "Area massima",
+        "Largest area",
+        "Area massima senza piastrelle dentro",
+        "Largest area with no tiles inside"
+      ]
+    },
+    "10": {
+      "t": "La fabbrica",
+      "d": "Le macchine della fabbrica combinano numeri con + e ×. Ogni riga ha un risultato e dei numeri: <code>risultato: a b c</code>. Si possono mettere tra i numeri operatori <code>+</code> e <code>×</code>, valutati da sinistra a destra (senza priorità). <b>P1:</b> somma i risultati delle righe realizzabili. <b>P2:</b> aggiungi l'operatore di concatenazione (12 e 3 → 123).",
+      "ex": "20: 4 5\n21: 3 7\n48: 4 8",
+      "kind": "equations",
+      "p": {
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "insp": "Factory",
+      "en": {
+        "t": "The Factory",
+        "d": "The factory machines combine numbers with + and ×. Each row has a result and some numbers: <code>result: a b c</code>. Between the numbers you can put <code>+</code> and <code>×</code> operators, evaluated left to right (no precedence). <b>P1:</b> add up the results of the rows that can be made. <b>P2:</b> also allow the concatenation operator (12 and 3 → 123)."
+      },
+      "vis": {
+        "it": "Verde: realizzabile con + e ×; giallo: serve la concatenazione; rosso: impossibile.",
+        "en": "Green: possible with + and ×; yellow: needs concatenation; red: impossible."
+      },
+      "help": [
+        "Una riga per equazione: risultato e numeri.",
+        "One row per equation: result and numbers.",
+        "Somma con + e ×",
+        "Sum with + and ×",
+        "Somma con la concatenazione",
+        "Sum with concatenation"
+      ]
+    },
+    "11": {
+      "t": "Il reattore",
+      "d": "Il reattore ha tubi collegati: conta i percorsi. Una mappa di luoghi collegati (<code>a-b</code>, si va nei due sensi) con un <code>start</code> e un <code>end</code>. I luoghi in minuscolo si possono visitare una volta sola, quelli in MAIUSCOLO quante volte vuoi. <b>P1:</b> quanti percorsi diversi vanno da start a end. <b>P2:</b> come prima, ma un solo luogo in minuscolo (non start/end) può essere visitato due volte.",
+      "ex": "start-x\nx-end\nstart-Y\nY-end",
+      "kind": "paths",
+      "p": {
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "insp": "Reactor",
+      "en": {
+        "t": "The Reactor",
+        "d": "The reactor has linked pipes: count the paths. A map of linked places (<code>a-b</code>, travel works both ways) with a <code>start</code> and an <code>end</code>. Lowercase places can be visited only once, UPPERCASE ones as often as you like. <b>P1:</b> how many different paths go from start to end. <b>P2:</b> as before, but a single lowercase place (not start/end) may be visited twice."
+      },
+      "vis": {
+        "it": "Ogni barra è il numero di collegamenti di un luogo.",
+        "en": "Each bar is the number of links of a place."
+      },
+      "help": [
+        "Una riga per strada: i nomi dei due luoghi collegati.",
+        "One row per road: the names of the two linked places.",
+        "Percorsi diversi",
+        "Different paths",
+        "Percorsi con una visita doppia",
+        "Paths with one double visit"
+      ]
+    },
+    "12": {
+      "t": "La fattoria degli alberi di Natale",
+      "d": "La fattoria è una mappa di aiuole: conta regioni e caselle. Una mappa con caselle piene (<code>#</code>) e vuote. <b>P1:</b> quante caselle sono piene. <b>P2:</b> quante <i>regioni</i> ci sono, cioè gruppi di caselle piene collegate in su, giù, sinistra o destra.",
+      "ex": "#.#\n###\n...",
+      "kind": "regions",
+      "p": {
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "insp": "Christmas Tree Farm",
+      "en": {
+        "t": "The Christmas Tree Farm",
+        "d": "The farm is a map of beds: count regions and cells. A map with filled (<code>#</code>) and empty cells. <b>P1:</b> how many cells are filled. <b>P2:</b> how many <i>regions</i> there are, meaning groups of filled cells connected up, down, left or right."
+      },
+      "vis": {
+        "it": "Ogni regione ha un colore diverso; le barre sono le dimensioni delle regioni.",
+        "en": "Each region has a different colour; bars are region sizes."
+      },
+      "help": [
+        "Tocca le caselle per riempirle o svuotarle.",
+        "Tap cells to fill or empty them.",
+        "Caselle piene",
+        "Filled cells",
+        "Regioni",
+        "Regions"
+      ]
+    },
+    "13": {
+      "t": "Le impronte nella neve",
+      "d": "Una fila di impronte attraversa il cortile del laboratorio. Segui la traccia sulla mappa per scoprire quale deposito è stato visitato. Una corda di nodi: la testa si muove (R destra, L sinistra, U su, D giù) e ogni nodo segue quello davanti se si allontana di più di una casella (anche in diagonale). <b>P1:</b> quante caselle diverse tocca l'ultimo nodo con una corda di 2 nodi. <b>P2:</b> con 6 nodi.",
+      "ex": "R 5\nU 8\nL 8\nD 3\nR 17\nD 10\nL 25\nU 20",
+      "kind": "rope",
+      "p": {
+        "k1": 2,
+        "k2": 6,
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "extra": true,
+      "en": {
+        "t": "Snowy Footprints",
+        "d": "A trail of footprints crosses the workshop yard. Follow the map to find which store room was visited. A rope of knots: the head moves (R right, L left, U up, D down) and each knot follows the one ahead if it gets more than one cell away (diagonals included). <b>P1:</b> how many different cells the last knot touches with a rope of 2 knots. <b>P2:</b> with 6 knots."
+      },
+      "vis": {
+        "it": "La linea è il cammino dell'ultimo nodo (Parte 2).",
+        "en": "The line is the path of the last knot (Part 2)."
+      },
+      "help": [
+        "Una riga per movimento: direzione e passi.",
+        "One row per move: direction and steps.",
+        "Caselle toccate (corda corta)",
+        "Cells touched (short rope)",
+        "Caselle toccate (corda lunga)",
+        "Cells touched (long rope)"
+      ]
+    },
+    "14": {
+      "t": "L'ingranaggio fuori posto",
+      "d": "Gli ingranaggi sono finiti nei contenitori sbagliati. Classificali per numero di denti e trova quello che riavvia la macchina dei regali. Ogni slitta deve fermarsi sulla stessa posizione. <b>P1:</b> ogni passo costa 1: carburante minimo totale. <b>P2:</b> il passo n costa n (1, 2, 3…): carburante minimo totale.",
+      "ex": "3\n9\n4\n12\n6",
+      "kind": "fuel",
+      "p": {
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "extra": true,
+      "en": {
+        "t": "The Misplaced Gear",
+        "d": "The gears are in the wrong bins. Sort them by tooth count and find the one that restarts the gift machine. Every sleigh must stop at the same position. <b>P1:</b> each step costs 1: minimum total fuel. <b>P2:</b> the n-th step costs n (1, 2, 3…): minimum total fuel."
+      },
+      "vis": {
+        "it": "Ogni punto è il costo totale se tutte si fermano lì; il minimo è la risposta.",
+        "en": "Each point is the total cost if everyone stops there; the minimum is the answer."
+      },
+      "help": [
+        "Una posizione per riga.",
+        "One position per row.",
+        "Carburante minimo",
+        "Minimum fuel",
+        "Carburante minimo (costo crescente)",
+        "Minimum fuel (growing cost)"
+      ]
+    },
+    "15": {
+      "t": "Inventario di mezzanotte",
+      "d": "Confronta la lista delle scorte con ciò che resta sugli scaffali e individua quanti pacchi sono stati preparati. Ogni riga è uno zaino: la prima metà è lo scomparto sinistro, la seconda il destro. Priorità: a–z valgono 1–26, A–Z valgono 27–52. <b>P1:</b> in ogni zaino trova la lettera presente in entrambi gli scomparti e somma le priorità. <b>P2:</b> ogni tre zaini trova la lettera comune a tutti e tre e somma le priorità.",
+      "ex": "vJrwpWtwJgWrhcsFMMfFFhFp\njqHRNqRjqzjGDLGLrsFMfFZSrLrFZsSL\nPmmdzqPrVvPwwTWBwg\nwMqvLMZHhHMvwLHjbvcjnnSBnvTQFn\nttgJtRGJQctTZtZT\nCrZsJsPPZsGzwwsLwLmpwMDw",
+      "kind": "rucksack",
+      "p": {
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "extra": true,
+      "en": {
+        "t": "Midnight Inventory",
+        "d": "Compare the supply list with what's left on the shelves and work out how many parcels were prepared. Each row is a rucksack: the first half is the left compartment, the second the right one. Priorities: a–z are worth 1–26, A–Z are worth 27–52. <b>P1:</b> in each rucksack find the letter in both compartments and add the priorities. <b>P2:</b> every three rucksacks find the letter common to all three and add the priorities."
+      },
+      "vis": {
+        "it": "Ogni barra è la priorità della lettera in comune in uno zaino (Parte 1).",
+        "en": "Each bar is the priority of the shared letter in a rucksack (Part 1)."
+      },
+      "help": [
+        "Una riga per zaino: scrivi le lettere senza spazi.",
+        "One row per rucksack: type the letters with no spaces.",
+        "Somma priorità (due scomparti)",
+        "Priority sum (two compartments)",
+        "Somma priorità (gruppi di tre)",
+        "Priority sum (groups of three)"
+      ]
+    },
+    "16": {
+      "t": "La campana silenziosa",
+      "d": "La campana non suona, ma il suo meccanismo lascia una sequenza di segnali. Riconosci il ritmo per trovare il messaggio. Un segnale è una fila di lettere. <b>P1:</b> a quale posizione (contando da 1) finisce la prima serie di 3 lettere tutte diverse. <b>P2:</b> lo stesso con 7 lettere diverse.",
+      "ex": "mjqjpqmgbljsphdztnvjfqwrcgsmlb",
+      "kind": "marker",
+      "p": {
+        "k1": 3,
+        "k2": 7,
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "extra": true,
+      "en": {
+        "t": "The Silent Bell",
+        "d": "The bell is silent, but its mechanism leaves a sequence of signals. Recognize the rhythm to uncover the message. A signal is a row of letters. <b>P1:</b> at which position (counting from 1) the first run of 3 all-different letters ends. <b>P2:</b> the same with 7 different letters."
+      },
+      "vis": {
+        "it": "La striscia gialla è la prima finestra senza lettere ripetute (Parte 1).",
+        "en": "The yellow strip is the first window with no repeated letters (Part 1)."
+      },
+      "help": [
+        "Scrivi o incolla le lettere del segnale.",
+        "Type or paste the signal letters.",
+        "Fine della prima serie",
+        "End of the first run",
+        "Fine della seconda serie",
+        "End of the second run"
+      ]
+    },
+    "17": {
+      "t": "Partenze delle renne",
+      "d": "Organizza le partenze dal cortile: ogni slitta ha una rotta e gli orari non devono sovrapporsi. Ogni riga assegna due turni (intervalli di numeri) a due elfi. <b>P1:</b> in quante coppie un turno è contenuto interamente nell'altro. <b>P2:</b> in quante coppie i turni si sovrappongono almeno in parte.",
+      "ex": "2-4 6-8\n2-3 4-5\n5-7 7-9\n2-8 3-7\n6-6 4-6\n2-6 4-8",
+      "kind": "overlap",
+      "p": {
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "extra": true,
+      "en": {
+        "t": "Reindeer Dispatch",
+        "d": "Schedule departures from the yard: every sleigh has a route, and their time slots must not overlap. Each row assigns two shifts (number ranges) to two elves. <b>P1:</b> in how many pairs one shift is fully contained in the other. <b>P2:</b> in how many pairs the shifts overlap at least partly."
+      },
+      "vis": {
+        "it": "Barra piena = turno A, trasparente = turno B; giallo contenuto, verde sovrapposto, grigio separato.",
+        "en": "Solid bar = shift A, translucent = shift B; yellow contained, green overlapping, grey separate."
+      },
+      "help": [
+        "Una riga per coppia: inizio e fine dei due turni.",
+        "One row per pair: start and end of the two shifts.",
+        "Turni contenuti",
+        "Contained shifts",
+        "Turni sovrapposti",
+        "Overlapping shifts"
+      ]
+    },
+    "18": {
+      "t": "Il circuito gelato",
+      "d": "Il freddo ha interrotto il circuito delle luci. Usa gli indizi sui collegamenti per riaccendere tutte le lampade. Ogni riga collega due numeri (due stanze, due lampade, due paesi). I collegamenti funzionano nei due sensi. <b>P1:</b> quanti numeri sono collegati (direttamente o no) al numero più basso. <b>P2:</b> in quanti gruppi separati si dividono tutti i numeri.",
+      "ex": "1 2\n2 3\n4 5\n6 6",
+      "kind": "components",
+      "p": {
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "extra": true,
+      "en": {
+        "t": "The Frozen Circuit",
+        "d": "The cold interrupted the light circuit. Use the connection clues to switch every lamp back on. Each row links two numbers (two rooms, two lamps, two towns). Links work both ways. <b>P1:</b> how many numbers are linked (directly or not) to the lowest number. <b>P2:</b> into how many separate groups all the numbers split."
+      },
+      "vis": {
+        "it": "Ogni barra è la dimensione di un gruppo collegato; il primo (in giallo) contiene il numero più basso.",
+        "en": "Each bar is the size of a linked group; the first (yellow) contains the lowest number."
+      },
+      "help": [
+        "Una riga per collegamento: i due numeri collegati.",
+        "One row per link: the two linked numbers.",
+        "Dimensione del gruppo del numero più basso",
+        "Size of the lowest number's group",
+        "Numero di gruppi",
+        "Number of groups"
+      ]
+    },
+    "19": {
+      "t": "La sequenza degli addobbi",
+      "d": "Una fila di decorazioni è rimasta incompleta. Scopri la regola della sequenza e scegli gli addobbi mancanti. Ogni riga è una sequenza di misure. Calcola le differenze tra numeri vicini, ripeti fino a ottenere tutti zeri, poi risali. <b>P1:</b> somma dei valori successivi previsti. <b>P2:</b> somma dei valori precedenti previsti.",
+      "ex": "2 4 6 8\n5 5 5 5",
+      "kind": "extrap",
+      "p": {
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "extra": true,
+      "en": {
+        "t": "Ornament Workshop",
+        "d": "A row of decorations is unfinished. Find the sequence rule and choose the missing ornaments. Each row is a sequence of readings. Take differences of neighbours, repeat until all zeros, then climb back. <b>P1:</b> sum of the predicted next values. <b>P2:</b> sum of the predicted previous values."
+      },
+      "vis": {
+        "it": "Ogni colonna è il valore successivo previsto per una riga.",
+        "en": "Each column is the predicted next value of a row."
+      },
+      "help": [
+        "Una riga per sequenza: numeri separati da spazio.",
+        "One row per sequence: numbers separated by spaces.",
+        "Somma dei valori successivi",
+        "Sum of next values",
+        "Somma dei valori precedenti",
+        "Sum of previous values"
+      ]
+    },
+    "20": {
+      "t": "Il progetto scomparso",
+      "d": "Il progetto del nuovo giocattolo è stato diviso in frammenti. Rimettili nell'ordine giusto seguendo le misure annotate. Due liste di numeri affiancate. <b>P1:</b> ordina le liste, accoppia i numeri nella stessa posizione e somma le distanze. <b>P2:</b> per ogni numero della lista sinistra moltiplicalo per quante volte compare a destra e somma.",
+      "ex": "7 2\n1 6\n4 4\n9 1",
+      "kind": "pairs",
+      "p": {
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "extra": true,
+      "en": {
+        "t": "The Missing Blueprint",
+        "d": "The new toy's blueprint was split into fragments. Put them in order using the measurements in the notes. Two lists of numbers side by side. <b>P1:</b> sort both lists, pair the numbers in the same position and add up the distances. <b>P2:</b> multiply each left number by how often it appears on the right and add up."
+      },
+      "vis": {
+        "it": "Le barre sono le distanze tra coppie ordinate; la linea mostra il totale progressivo.",
+        "en": "Bars are distances between sorted pairs; the line shows the running total."
+      },
+      "help": [
+        "Una riga per coppia: numero a sinistra e a destra.",
+        "One row per pair: left and right number.",
+        "Somma delle distanze",
+        "Sum of distances",
+        "Punteggio di somiglianza",
+        "Similarity score"
+      ]
+    },
+    "21": {
+      "t": "La cioccolata perfetta",
+      "d": "La macchina della cioccolata deve raggiungere la temperatura giusta senza sprecare ingredienti. Interpreta le letture e calibra il riscaldatore. Una lista di misure. <b>P1:</b> quante volte una misura supera la precedente. <b>P2:</b> quante volte la somma di 3 misure consecutive supera la somma della finestra precedente.",
+      "ex": "5\n7\n6\n9\n12\n11\n15",
+      "kind": "window",
+      "p": {
+        "k": 3,
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "extra": true,
+      "en": {
+        "t": "Cocoa Calibration",
+        "d": "The cocoa machine must reach the right temperature without wasting ingredients. Read the gauges and calibrate the heater. A list of readings. <b>P1:</b> how many times a reading exceeds the previous one. <b>P2:</b> how many times the sum of 3 consecutive readings exceeds the previous window's sum."
+      },
+      "vis": {
+        "it": "Linea azzurra: le misure; gialla tratteggiata: la somma mobile.",
+        "en": "Blue line: the readings; dashed yellow: the sliding sum."
+      },
+      "help": [
+        "Una misura per riga.",
+        "One reading per row.",
+        "Aumenti singoli",
+        "Single increases",
+        "Aumenti sulle finestre",
+        "Window increases"
+      ]
+    },
+    "22": {
+      "t": "La chiave a orologeria",
+      "d": "Una piccola cassaforte protegge l'ultimo registro. Gli ingranaggi rivelano la combinazione quando vengono allineati. Un quadrante ha i numeri da 0 a 23 in cerchio e parte da 6. Ogni riga lo gira a sinistra (<code>L</code>) o a destra (<code>R</code>) di un certo numero di scatti. <b>P1:</b> quante volte il quadrante si <i>ferma</i> su 0 dopo una rotazione. <b>P2:</b> quante volte passa da 0 in totale, anche durante le rotazioni.",
+      "ex": "R10\nL60\nR50\nL100",
+      "kind": "dial",
+      "p": {
+        "size": 24,
+        "start": 6,
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "extra": true,
+      "en": {
+        "t": "The Clockwork Key",
+        "d": "A small safe protects the last logbook. The gears reveal its combination when aligned. A dial has the numbers 0 to 23 in a circle and starts at 6. Each row turns it left (<code>L</code>) or right (<code>R</code>) by a number of clicks. <b>P1:</b> how many times the dial <i>stops</i> on 0 after a rotation. <b>P2:</b> how many times it passes 0 in total, even during rotations."
+      },
+      "vis": {
+        "it": "La linea è la posizione del quadrante dopo ogni rotazione.",
+        "en": "The line is the dial position after each rotation."
+      },
+      "help": [
+        "Una riga per rotazione: scegli il verso e gli scatti.",
+        "One row per rotation: choose the direction and the clicks.",
+        "Fermate su 0",
+        "Stops on 0",
+        "Passaggi da 0",
+        "Passes through 0"
+      ]
+    },
+    "23": {
+      "t": "L'ultima consegna",
+      "d": "Resta un solo giro di consegne. Trova il percorso che visita tutti gli indirizzi evitando le strade bloccate dalla neve. Mappa di altezze 0–9 con partenza <code>S</code> (altezza 0) e arrivo <code>E</code> (altezza 9). A ogni passo vai in una casella vicina al massimo 1 più in alto (scendere è libero). <b>P1:</b> passi minimi da S a E. <b>P2:</b> passi minimi partendo da una qualsiasi casella di altezza 0.",
+      "ex": "S12\n543\n678\n99E",
+      "kind": "hill",
+      "p": {
+        "ico": [
+          "⚗️",
+          "🔬",
+          "🧪"
+        ],
+        "tg": "⚗️"
+      },
+      "extra": true,
+      "en": {
+        "t": "The Last Delivery",
+        "d": "Only one delivery run remains. Find a route that visits every address while avoiding snow-blocked roads. A height map 0–9 with start <code>S</code> (height 0) and end <code>E</code> (height 9). Each step goes to a neighbouring cell at most 1 higher (going down is free). <b>P1:</b> fewest steps from S to E. <b>P2:</b> fewest steps starting from any height-0 cell."
+      },
+      "vis": {
+        "it": "Le caselle più chiare sono più alte; il numero in ogni casella è la distanza da S.",
+        "en": "Lighter cells are higher; the number in each cell is the distance from S."
+      },
+      "help": [
+        "Tocca le caselle per cambiare altezza; usa S per la partenza ed E per l'arrivo.",
+        "Tap cells to change height; use S for the start and E for the end.",
+        "Passi minimi da S",
+        "Fewest steps from S",
+        "Passi minimi da quota 0",
+        "Fewest steps from height 0"
+      ]
+    },
+    "24": {
+      "t": "Le luci del laboratorio",
+      "d": "Le luci del laboratorio si accendono a gruppi. Ricostruisci i collegamenti per illuminare ogni postazione. Ogni riga è la posizione (x, y) di una lampadina da collegare con un cavo. Si collegano le coppie dalla più vicina alla più lontana. <b>P1:</b> dopo le prime 3 coppie considerate, moltiplica le dimensioni dei tre gruppi più grandi. <b>P2:</b> continua finché tutte le lampadine formano un gruppo solo: moltiplica le coordinate x delle due lampadine dell'ultimo cavo.",
+      "ex": "0 0\n3 0\n0 4\n10 10",
+      "kind": "mst",
+      "p": {
+        "k": 3,
+        "ico": [
+          "🔬",
+          "🧪",
+          "⚗️"
+        ],
+        "tg": "🔬"
+      },
+      "extra": true,
+      "en": {
+        "t": "Workshop Lights",
+        "d": "The workshop lights switch on in groups. Rebuild their connections to illuminate every station. Each row is the position (x, y) of a bulb to link with a cable. Pairs are linked from the closest to the farthest. <b>P1:</b> after the first 3 pairs considered, multiply the sizes of the three largest groups. <b>P2:</b> keep going until all bulbs form a single group: multiply the x coordinates of the two bulbs of the last cable."
+      },
+      "vis": {
+        "it": "Le linee sono i cavi che servono per collegare tutto (i più corti possibile).",
+        "en": "Lines are the cables needed to link everything (as short as possible)."
+      },
+      "help": [
+        "Una riga per lampadina: coordinate x e y.",
+        "One row per bulb: x and y coordinates.",
+        "Prodotto dei 3 gruppi maggiori",
+        "Product of the 3 largest groups",
+        "Prodotto delle x dell'ultimo cavo",
+        "Product of the last cable's x values"
+      ]
+    },
+    "25": {
+      "t": "Controllo della vigilia",
+      "d": "È la vigilia: usa gli indizi raccolti nel laboratorio per controllare la lista finale e assicurarti che tutto sia pronto. Ogni riga è una sequenza di parentesi <code>( ) [ ] { }</code>. Una riga <i>corrotta</i> chiude una parentesi con quella sbagliata: la prima chiusura errata vale 3 per <code>)</code>, 57 per <code>]</code>, 1197 per <code>}</code>. <b>P1:</b> somma i punti delle righe corrotte. <b>P2:</b> le righe <i>incomplete</i> si completano chiudendo tutto: il punteggio parte da 0 e per ogni chiusura aggiunta diventa ×5 + (1 per <code>)</code>, 2 per <code>]</code>, 3 per <code>}</code>); il risultato è il valore mediano.",
+      "ex": "([{}])\n(]\n{[(\n[({(",
+      "kind": "brackets",
+      "p": {
+        "w": {
+          ")": 3,
+          "]": 57,
+          "}": 1197
+        },
+        "ico": [
+          "🧪",
+          "⚗️",
+          "🔬"
+        ],
+        "tg": "🧪"
+      },
+      "extra": true,
+      "en": {
+        "t": "Christmas Eve Final Check",
+        "d": "It's Christmas Eve: use the clues from the workshop to check the final list and make sure everything is ready. Each row is a sequence of brackets <code>( ) [ ] { }</code>. A <i>corrupted</i> row closes a bracket with the wrong one: the first wrong closing is worth 3 for <code>)</code>, 57 for <code>]</code>, 1197 for <code>}</code>. <b>P1:</b> add up the points of the corrupted rows. <b>P2:</b> <i>incomplete</i> rows are completed by closing everything: the score starts at 0 and for every closing added becomes ×5 + (1 for <code>)</code>, 2 for <code>]</code>, 3 for <code>}</code>); the result is the median value."
+      },
+      "vis": {
+        "it": "Le barre rosse sono le righe corrotte (punti di errore), le verdi quelle incomplete (punti di completamento).",
+        "en": "Red bars are corrupted rows (error points), green ones are incomplete rows (completion points)."
+      },
+      "help": [
+        "Tocca le parentesi per scrivere ogni riga.",
+        "Tap the brackets to write each row.",
+        "Punti degli errori",
+        "Error points",
+        "Punteggio mediano di completamento",
+        "Median completion score"
+      ]
+    }
+  },
+  "ui": {
+    "it": {},
+    "en": {}
+  }
+}

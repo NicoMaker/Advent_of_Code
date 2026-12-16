@@ -52,6 +52,15 @@ function shiftIconPrefs(form, path, removed) {
   saveIconPrefs(form);
 }
 
+/* testo di una riga: icona scelta + numero (es. "🎁 2") */
+function rowTag(form, text, path, icons, index) {
+  const chosen = icons?.includes(form.iconPrefs[path])
+    ? form.iconPrefs[path]
+    : null;
+  if (!text) return `${chosen ?? icons?.[0] ?? "•"} ${index + 1}`;
+  return chosen ? text.replace(/^[^\p{L}\p{N}\s]+/u, chosen) : text;
+}
+
 function iconPicker(form, icons, path, label) {
   if (!icons?.length) return null;
   const picker = mk("select", "field-icon"),
@@ -69,6 +78,16 @@ function iconPicker(form, icons, path, label) {
   picker.onchange = () => {
     form.iconPrefs[path] = picker.value;
     saveIconPrefs(form);
+    /* aggiorna subito il testo della riga collegata a questa icona */
+    const tag = picker.closest(".frow")?.querySelector(".tag");
+    if (tag?.dataset.path == path)
+      tag.textContent = rowTag(
+        form,
+        tag.dataset.base,
+        path,
+        icons,
+        +tag.dataset.index,
+      );
     if (path == "grid")
       form
         .querySelectorAll(".gc.on")

@@ -4,12 +4,12 @@ Apri `index.html`, oppure pubblica la cartella su un server (es. GitHub Pages).
 
 ## Dove stanno i dati
 
-| File | Contenuto |
-| --- | --- |
-| `data/years.json` | nome, introduzione e titoli di ogni anno |
+| File                    | Contenuto                                                  |
+| ----------------------- | ---------------------------------------------------------- |
+| `data/years.json`       | nome, introduzione e titoli di ogni anno                   |
 | `data/days/<anno>.json` | titoli, descrizioni, esempi e aiuti di ogni giorno (it/en) |
-| `data/ui.json` | testi dell'interfaccia |
-| `data/form-en.json` | traduzioni comuni dei moduli |
+| `data/ui.json`          | testi dell'interfaccia                                     |
+| `data/form-en.json`     | traduzioni comuni dei moduli                               |
 
 La logica dei puzzle resta in `js/`.
 

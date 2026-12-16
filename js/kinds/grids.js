@@ -104,13 +104,11 @@
         ]) +
         `<p class="note">${tr("k_basins")}</p>` +
         barChart(
-          b.sizes
-            .slice(0, 8)
-            .map((v, i) => ({
-              label: "#" + (i + 1),
-              value: v,
-              color: i < 3 ? "#ffd166" : "#2a9d8f",
-            })),
+          b.sizes.slice(0, 8).map((v, i) => ({
+            label: "#" + (i + 1),
+            value: v,
+            color: i < 3 ? "#ffd166" : "#2a9d8f",
+          })),
         )
       );
     },

@@ -6,11 +6,7 @@
       "ex": "1212",
       "kind": "digits",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Trebuchet?!",
@@ -40,11 +36,7 @@
         "r": 12,
         "g": 13,
         "b": 14,
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "Cube Conundrum",
@@ -71,11 +63,7 @@
       "ex": "xmul(2,4)%&mul[3,7]!@^do_not_mul(5,5)+mul(32,64]then(mul(11,8)mul(8,5))",
       "kind": "mul",
       "p": {
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Gear Ratios",
@@ -102,11 +90,7 @@
       "ex": "41 48 83 86 17 | 83 86 6 31 17 9 48 53\n13 32 20 16 61 | 61 30 68 82 17 32 24 19\n1 21 53 59 44 | 69 82 63 72 16 21 14 1\n41 92 73 84 69 | 59 84 76 51 58 5 54 83",
       "kind": "scratch",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Scratchcards",
@@ -133,11 +117,7 @@
       "ex": "7 2\n1 6\n4 4\n9 1",
       "kind": "pairs",
       "p": {
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "If You Give A Seed A Fertilizer",
@@ -164,11 +144,7 @@
       "ex": "7 9\n15 40\n30 200",
       "kind": "race",
       "p": {
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Wait For It",
@@ -195,11 +171,7 @@
       "ex": "A X\nA Y\nB Z\nC Y",
       "kind": "rps",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Camel Cards",
@@ -226,11 +198,7 @@
       "ex": "start-x\nx-end\nstart-Y\nY-end",
       "kind": "paths",
       "p": {
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "Haunted Wasteland",
@@ -257,11 +225,7 @@
       "ex": "0 3 6 9 12 15\n1 3 6 10 15 21\n10 13 16 21 30 45",
       "kind": "extrap",
       "p": {
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Mirage Maintenance",
@@ -288,11 +252,7 @@
       "ex": "S12\n543\n678\n99E",
       "kind": "hill",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Pipe Maze",
@@ -320,11 +280,7 @@
       "kind": "mst",
       "p": {
         "k": 3,
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "Cosmic Expansion",
@@ -351,11 +307,7 @@
       "ex": "20: 4 5\n21: 3 7\n48: 4 8",
       "kind": "equations",
       "p": {
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Hot Springs",
@@ -382,11 +334,7 @@
       "ex": "MMMSXXMASM\nMSAMXMSMSA\nAMXSXMAAMM\nMSAMASMSMX\nXMASAMXAMM\nXXAMMXXAMA\nSMSMSASXSS\nSAXAMASAAA\nMAMMMXMMMM\nMXMXAXMASX",
       "kind": "xmas",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Point of Incidence",
@@ -413,11 +361,7 @@
       "ex": "1231\n3042\n2112",
       "kind": "trees",
       "p": {
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "Parabolic Reflector Dish",
@@ -444,11 +388,7 @@
       "ex": "rn=1\ncm-\nqp=3\ncm=2\nqp-\npc=4\not=9\nab=5\npc-\npc=6\not=7",
       "kind": "hash",
       "p": {
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Lens Library",
@@ -475,11 +415,7 @@
       "ex": "S1234\n00005\nE8765",
       "kind": "hill",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "The Floor Will Be Lava",
@@ -506,11 +442,7 @@
       "ex": "1234\n2993\n1239",
       "kind": "basins",
       "p": {
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "Clumsy Crucible",
@@ -537,11 +469,7 @@
       "ex": "##.##\n#..#.\n..#..\n#.###",
       "kind": "regions",
       "p": {
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Lavaduct Lagoon",
@@ -568,11 +496,7 @@
       "ex": "1 4\n3 6\n8 9",
       "kind": "intervals",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Aplenty",
@@ -599,11 +523,7 @@
       "ex": "1 2\n2 3\n4 5\n6 6",
       "kind": "components",
       "p": {
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "Pulse Propagation",
@@ -632,11 +552,7 @@
       "p": {
         "s1": 5,
         "s2": 9,
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Step Counter",
@@ -663,11 +579,7 @@
       "ex": "7 1\n11 1\n11 7\n9 7\n9 5\n2 5\n2 3\n7 3",
       "kind": "rect",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Sand Slabs",
@@ -694,11 +606,7 @@
       "ex": "start-A\nstart-b\nA-c\nA-b\nb-d\nA-end\nb-end",
       "kind": "paths",
       "p": {
-        "ico": [
-          "🕯️",
-          "💡",
-          "🏘️"
-        ],
+        "ico": ["🕯️", "💡", "🏘️"],
         "tg": "🕯️"
       },
       "insp": "A Long Walk",
@@ -727,11 +635,7 @@
       "p": {
         "d1": 9,
         "d2": 40,
-        "ico": [
-          "💡",
-          "🏘️",
-          "🕯️"
-        ],
+        "ico": ["💡", "🏘️", "🕯️"],
         "tg": "💡"
       },
       "insp": "Never Tell Me The Odds",
@@ -758,11 +662,7 @@
       "ex": "0 2\n1 1\n2 3\n3 4\n5 6\n6 7",
       "kind": "components",
       "p": {
-        "ico": [
-          "🏘️",
-          "🕯️",
-          "💡"
-        ],
+        "ico": ["🏘️", "🕯️", "💡"],
         "tg": "🏘️"
       },
       "insp": "Snowverload",

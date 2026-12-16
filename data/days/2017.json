@@ -6,11 +6,7 @@
       "ex": "1122",
       "kind": "digits",
       "p": {
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "Inverse Captcha",
@@ -37,11 +33,7 @@
       "ex": "5 1 9 5\n7 5 3\n2 4 6 8",
       "kind": "spread",
       "p": {
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "Corruption Checksum",
@@ -68,11 +60,7 @@
       "ex": "1024",
       "kind": "spiral",
       "p": {
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Spiral Memory",
@@ -99,11 +87,7 @@
       "ex": "aa bb cc dd ee\naa bb cc dd aa\naa bb cc dd aaa",
       "kind": "words",
       "p": {
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "High-Entropy Passphrases",
@@ -131,11 +115,7 @@
       "kind": "jumps",
       "p": {
         "lim": 3,
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "A Maze of Twisty Trampolines, All Alike",
@@ -162,11 +142,7 @@
       "ex": "0\n2\n7\n0",
       "kind": "banks",
       "p": {
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Memory Reallocation",
@@ -195,11 +171,7 @@
       "p": {
         "lim": 100,
         "keep": 200,
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "Recursive Circus",
@@ -230,11 +202,7 @@
         "every": 8,
         "last": 60,
         "w": 8,
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "I Heard You Like Registers",
@@ -266,11 +234,7 @@
           "]": 57,
           "}": 1197
         },
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Stream Processing",
@@ -297,11 +261,7 @@
       "ex": "ab=3\ncd=4\nab-\nab=8",
       "kind": "hash",
       "p": {
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "Knot Hash",
@@ -328,11 +288,7 @@
       "ex": "forward 3\ndown 4\nforward 6\nup 2\nforward 1",
       "kind": "dive",
       "p": {
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "Hex Ed",
@@ -359,11 +315,7 @@
       "ex": "0 2\n1 1\n2 3\n3 4\n5 6\n6 7",
       "kind": "components",
       "p": {
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Digital Plumber",
@@ -392,11 +344,7 @@
       "p": {
         "size": 12,
         "start": 3,
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "Packet Scanners",
@@ -423,11 +371,7 @@
       "ex": "#.#\n###\n...",
       "kind": "regions",
       "p": {
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "Disk Defragmentation",
@@ -454,11 +398,7 @@
       "ex": "101\n110\n011\n111\n100",
       "kind": "bits",
       "p": {
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Dueling Generators",
@@ -487,11 +427,7 @@
       "p": {
         "k1": 2,
         "k2": 5,
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "Permutation Promenade",
@@ -520,11 +456,7 @@
       "p": {
         "n1": 4,
         "n2": 12,
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "Spinlock",
@@ -555,11 +487,7 @@
         "every": 7,
         "last": 50,
         "w": 9,
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Duet",
@@ -586,11 +514,7 @@
       "ex": "S1234\n00005\nE8765",
       "kind": "hill",
       "p": {
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "A Series of Tubes",
@@ -618,11 +542,7 @@
       "kind": "mst",
       "p": {
         "k": 4,
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "Particle Swarm",
@@ -651,11 +571,7 @@
       "p": {
         "s1": 3,
         "s2": 6,
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Fractal Art",
@@ -682,11 +598,7 @@
       "ex": "##.##\n#..#.\n..#..\n#.###",
       "kind": "regions",
       "p": {
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "Sporifica Virus",
@@ -715,11 +627,7 @@
       "p": {
         "d1": 10,
         "d2": 40,
-        "ico": [
-          "🔩",
-          "⚙️",
-          "🔧"
-        ],
+        "ico": ["🔩", "⚙️", "🔧"],
         "tg": "🔩"
       },
       "insp": "Coprocessor Conflagration",
@@ -746,11 +654,7 @@
       "ex": "20: 4 5\n21: 3 7\n48: 4 8",
       "kind": "equations",
       "p": {
-        "ico": [
-          "⚙️",
-          "🔧",
-          "🔩"
-        ],
+        "ico": ["⚙️", "🔧", "🔩"],
         "tg": "⚙️"
       },
       "insp": "Electromagnetic Moat",
@@ -778,11 +682,7 @@
       "kind": "jumps",
       "p": {
         "lim": 2,
-        "ico": [
-          "🔧",
-          "🔩",
-          "⚙️"
-        ],
+        "ico": ["🔧", "🔩", "⚙️"],
         "tg": "🔧"
       },
       "insp": "The Halting Problem",

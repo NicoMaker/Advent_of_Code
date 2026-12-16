@@ -6,11 +6,7 @@
       "ex": "5 1 9 5\n7 5 3\n2 4 6 8",
       "kind": "spread",
       "p": {
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Calorie Counting",
@@ -37,11 +33,7 @@
       "ex": "A Y\nB X\nC Z",
       "kind": "rps",
       "p": {
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Rock Paper Scissors",
@@ -68,11 +60,7 @@
       "ex": "vJrwpWtwJgWrhcsFMMfFFhFp\njqHRNqRjqzjGDLGLrsFMfFZSrLrFZsSL\nPmmdzqPrVvPwwTWBwg\nwMqvLMZHhHMvwLHjbvcjnnSBnvTQFn\nttgJtRGJQctTZtZT\nCrZsJsPPZsGzwwsLwLmpwMDw",
       "kind": "rucksack",
       "p": {
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Rucksack Reorganization",
@@ -99,11 +87,7 @@
       "ex": "2-4 6-8\n2-3 4-5\n5-7 7-9\n2-8 3-7\n6-6 4-6\n2-6 4-8",
       "kind": "overlap",
       "p": {
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Camp Cleanup",
@@ -132,11 +116,7 @@
       "p": {
         "n1": 5,
         "n2": 14,
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Supply Stacks",
@@ -165,11 +145,7 @@
       "p": {
         "k1": 4,
         "k2": 14,
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Tuning Trouble",
@@ -198,11 +174,7 @@
       "p": {
         "lim": 100,
         "keep": 200,
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "No Space Left On Device",
@@ -229,11 +201,7 @@
       "ex": "30373\n25512\n65332\n33549\n35390",
       "kind": "trees",
       "p": {
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Treetop Tree House",
@@ -262,11 +230,7 @@
       "p": {
         "k1": 2,
         "k2": 10,
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Rope Bridge",
@@ -297,11 +261,7 @@
         "every": 10,
         "last": 60,
         "w": 10,
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Cathode-Ray Tube",
@@ -330,11 +290,7 @@
       "p": {
         "d1": 20,
         "d2": 100,
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Monkey in the Middle",
@@ -361,11 +317,7 @@
       "ex": "S1234\n00005\nE8765",
       "kind": "hill",
       "p": {
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Hill Climbing Algorithm",
@@ -397,11 +349,7 @@
           "]": 57,
           "}": 1197
         },
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Distress Signal",
@@ -428,11 +376,7 @@
       "ex": "##.##\n#..#.\n..#..\n#.###",
       "kind": "regions",
       "p": {
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Regolith Reservoir",
@@ -459,11 +403,7 @@
       "ex": "3 5\n10 14\n16 20\n12 18",
       "kind": "intervals",
       "p": {
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Beacon Exclusion Zone",
@@ -490,11 +430,7 @@
       "ex": "start-A\nstart-b\nA-c\nA-b\nb-d\nA-end\nb-end",
       "kind": "paths",
       "p": {
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Proboscis Volcanium",
@@ -523,11 +459,7 @@
       "p": {
         "s1": 3,
         "s2": 6,
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Pyroclastic Flow",
@@ -554,11 +486,7 @@
       "ex": "#.#\n###\n...",
       "kind": "regions",
       "p": {
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Boiling Boulders",
@@ -587,11 +515,7 @@
       "p": {
         "d1": 10,
         "d2": 45,
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Not Enough Minerals",
@@ -618,11 +542,7 @@
       "ex": "3 4\n4 3\n2 5\n1 3\n3 9\n3 3",
       "kind": "pairs",
       "p": {
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Grove Positioning System",
@@ -649,11 +569,7 @@
       "ex": "190: 10 19\n3267: 81 40 27\n83: 17 5\n156: 15 6\n7290: 6 8 6 15",
       "kind": "equations",
       "p": {
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Monkey Math",
@@ -680,11 +596,7 @@
       "ex": "forward 3\ndown 4\nforward 6\nup 2\nforward 1",
       "kind": "dive",
       "p": {
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Monkey Map",
@@ -713,11 +625,7 @@
       "p": {
         "s1": 4,
         "s2": 8,
-        "ico": [
-          "⛺",
-          "❄️",
-          "🧭"
-        ],
+        "ico": ["⛺", "❄️", "🧭"],
         "tg": "⛺"
       },
       "insp": "Unstable Diffusion",
@@ -746,11 +654,7 @@
       "p": {
         "size": 12,
         "start": 4,
-        "ico": [
-          "❄️",
-          "🧭",
-          "⛺"
-        ],
+        "ico": ["❄️", "🧭", "⛺"],
         "tg": "❄️"
       },
       "insp": "Blizzard Basin",
@@ -777,11 +681,7 @@
       "ex": "91212129",
       "kind": "digits",
       "p": {
-        "ico": [
-          "🧭",
-          "⛺",
-          "❄️"
-        ],
+        "ico": ["🧭", "⛺", "❄️"],
         "tg": "🧭"
       },
       "insp": "Full of Hot Air",

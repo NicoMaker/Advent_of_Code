@@ -4,7 +4,7 @@ registerDay(24, {
   d: "Una piccola ALU esegue istruzioni sui suoi registri. Una macchina ha un registro <code>X</code> = 1. <code>noop</code> dura 1 ciclo; <code>addx n</code> dura 2 cicli e alla fine somma n a X. <b>P1:</b> somma X × ciclo (X durante il ciclo) ai cicli 4, 10, 16… fino al 50. <b>P2:</b> lo schermo è largo 8 e a ogni ciclo accende il pixel della colonna corrente (da 0) se è a distanza ≤ 1 da X: quanti pixel si accendono in tutto.",
   ex: "addx 15\naddx -11\naddx 6\naddx -3\naddx 5\nnoop\naddx 1\naddx 5\nnoop\naddx -4\naddx 2\naddx 7\nnoop\naddx 3\naddx -2\nnoop\naddx 4\naddx 1\nnoop\naddx 6\naddx -8\naddx 3\nnoop\naddx 2\naddx 5",
   kind: "cpu",
-  p: {"first":4,"every":6,"last":50,"w":8,"ico":["🧸","🪀","🏭"],"tg":"🧸"},
+  p: { first: 4, every: 6, last: 50, w: 8, ico: ["🧸", "🪀", "🏭"], tg: "🧸" },
   insp: "Arithmetic Logic Unit",
 });
 DAYEN[24] = {
@@ -21,5 +21,5 @@ DAYHELP[24] = [
   "Somma dei segnali",
   "Sum of signals",
   "Pixel accesi",
-  "Lit pixels"
+  "Lit pixels",
 ];

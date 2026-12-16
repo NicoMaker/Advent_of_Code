@@ -4,7 +4,7 @@ registerDay(6, {
   d: "Il segnale radio è una fila di lettere: trova il primo marcatore valido. Un segnale è una fila di lettere. <b>P1:</b> a quale posizione (contando da 1) finisce la prima serie di 4 lettere tutte diverse. <b>P2:</b> lo stesso con 14 lettere diverse.",
   ex: "mjqjpqmgbljsphdztnvjfqwrcgsmlb",
   kind: "marker",
-  p: {"k1":4,"k2":14,"ico":["❄️","🧭","⛺"],"tg":"❄️"},
+  p: { k1: 4, k2: 14, ico: ["❄️", "🧭", "⛺"], tg: "❄️" },
   insp: "Tuning Trouble",
 });
 DAYEN[6] = {
@@ -21,5 +21,5 @@ DAYHELP[6] = [
   "Fine della prima serie",
   "End of the first run",
   "Fine della seconda serie",
-  "End of the second run"
+  "End of the second run",
 ];

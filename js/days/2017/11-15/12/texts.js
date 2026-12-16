@@ -4,7 +4,7 @@ registerDay(12, {
   d: "I tubi della macchina collegano stanze in gruppi che non comunicano tra loro. Ogni riga collega due numeri (due stanze, due lampade, due paesi). I collegamenti funzionano nei due sensi. <b>P1:</b> quanti numeri sono collegati (direttamente o no) al numero più basso. <b>P2:</b> in quanti gruppi separati si dividono tutti i numeri.",
   ex: "0 2\n1 1\n2 3\n3 4\n5 6\n6 7",
   kind: "components",
-  p: {"ico":["⚙️","🔧","🔩"],"tg":"⚙️"},
+  p: { ico: ["⚙️", "🔧", "🔩"], tg: "⚙️" },
   insp: "Digital Plumber",
 });
 DAYEN[12] = {
@@ -21,5 +21,5 @@ DAYHELP[12] = [
   "Dimensione del gruppo del numero più basso",
   "Size of the lowest number's group",
   "Numero di gruppi",
-  "Number of groups"
+  "Number of groups",
 ];

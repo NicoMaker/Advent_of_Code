@@ -4,7 +4,7 @@ registerDay(22, {
   d: "Una piccola cassaforte protegge l'ultimo registro. Gli ingranaggi rivelano la combinazione quando vengono allineati. Un quadrante ha i numeri da 0 a 23 in cerchio e parte da 6. Ogni riga lo gira a sinistra (<code>L</code>) o a destra (<code>R</code>) di un certo numero di scatti. <b>P1:</b> quante volte il quadrante si <i>ferma</i> su 0 dopo una rotazione. <b>P2:</b> quante volte passa da 0 in totale, anche durante le rotazioni.",
   ex: "R10\nL60\nR50\nL100",
   kind: "dial",
-  p: {"size":24,"start":6,"ico":["🧪","⚗️","🔬"],"tg":"🧪"},
+  p: { size: 24, start: 6, ico: ["🧪", "⚗️", "🔬"], tg: "🧪" },
   extra: true,
 });
 DAYEN[22] = {
@@ -21,5 +21,5 @@ DAYHELP[22] = [
   "Fermate su 0",
   "Stops on 0",
   "Passaggi da 0",
-  "Passes through 0"
+  "Passes through 0",
 ];

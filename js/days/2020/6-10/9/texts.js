@@ -4,7 +4,7 @@ registerDay(9, {
   d: "Una serie di numeri nasconde una somma sbagliata: confronta le liste. Due liste di numeri affiancate. <b>P1:</b> ordina le liste, accoppia i numeri nella stessa posizione e somma le distanze. <b>P2:</b> per ogni numero della lista sinistra moltiplicalo per quante volte compare a destra e somma.",
   ex: "3 4\n4 3\n2 5\n1 3\n3 9\n3 3",
   kind: "pairs",
-  p: {"ico":["📦","🚚","🗃️"],"tg":"📦"},
+  p: { ico: ["📦", "🚚", "🗃️"], tg: "📦" },
   insp: "Encoding Error",
 });
 DAYEN[9] = {
@@ -21,5 +21,5 @@ DAYHELP[9] = [
   "Somma delle distanze",
   "Sum of distances",
   "Punteggio di somiglianza",
-  "Similarity score"
+  "Similarity score",
 ];

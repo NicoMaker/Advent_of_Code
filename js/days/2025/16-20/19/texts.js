@@ -4,7 +4,7 @@ registerDay(19, {
   d: "Una fila di decorazioni è rimasta incompleta. Scopri la regola della sequenza e scegli gli addobbi mancanti. Ogni riga è una sequenza di misure. Calcola le differenze tra numeri vicini, ripeti fino a ottenere tutti zeri, poi risali. <b>P1:</b> somma dei valori successivi previsti. <b>P2:</b> somma dei valori precedenti previsti.",
   ex: "2 4 6 8\n5 5 5 5",
   kind: "extrap",
-  p: {"ico":["🧪","⚗️","🔬"],"tg":"🧪"},
+  p: { ico: ["🧪", "⚗️", "🔬"], tg: "🧪" },
   extra: true,
 });
 DAYEN[19] = {
@@ -21,5 +21,5 @@ DAYHELP[19] = [
   "Somma dei valori successivi",
   "Sum of next values",
   "Somma dei valori precedenti",
-  "Sum of previous values"
+  "Sum of previous values",
 ];

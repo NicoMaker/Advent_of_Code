@@ -4,7 +4,7 @@ registerDay(1, {
   d: "Il laboratorio si apre girando un quadrante: conta le fermate e i passaggi sullo zero. Un quadrante ha i numeri da 0 a 99 in cerchio e parte da 50. Ogni riga lo gira a sinistra (<code>L</code>) o a destra (<code>R</code>) di un certo numero di scatti. <b>P1:</b> quante volte il quadrante si <i>ferma</i> su 0 dopo una rotazione. <b>P2:</b> quante volte passa da 0 in totale, anche durante le rotazioni.",
   ex: "L68\nL30\nR48\nL5\nR60\nL55\nL1\nL99\nR14\nL82",
   kind: "dial",
-  p: {"size":100,"start":50,"ico":["🧪","⚗️","🔬"],"tg":"🧪"},
+  p: { size: 100, start: 50, ico: ["🧪", "⚗️", "🔬"], tg: "🧪" },
   insp: "Secret Entrance",
 });
 DAYEN[1] = {
@@ -21,5 +21,5 @@ DAYHELP[1] = [
   "Fermate su 0",
   "Stops on 0",
   "Passaggi da 0",
-  "Passes through 0"
+  "Passes through 0",
 ];

@@ -4,7 +4,7 @@ registerDay(24, {
   d: "Le piastrelle bianche e nere formano isole: conta regioni e caselle. Una mappa con caselle piene (<code>#</code>) e vuote. <b>P1:</b> quante caselle sono piene. <b>P2:</b> quante <i>regioni</i> ci sono, cioè gruppi di caselle piene collegate in su, giù, sinistra o destra.",
   ex: "##.##\n#..#.\n..#..\n#.###",
   kind: "regions",
-  p: {"ico":["📦","🚚","🗃️"],"tg":"📦"},
+  p: { ico: ["📦", "🚚", "🗃️"], tg: "📦" },
   insp: "Lobby Layout",
 });
 DAYEN[24] = {
@@ -21,5 +21,5 @@ DAYHELP[24] = [
   "Caselle piene",
   "Filled cells",
   "Regioni",
-  "Regions"
+  "Regions",
 ];

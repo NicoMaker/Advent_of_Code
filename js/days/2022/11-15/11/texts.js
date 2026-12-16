@@ -4,7 +4,7 @@ registerDay(11, {
   d: "Le scimmie si passano gli oggetti e la loro popolazione cresce. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 20 giorni. <b>P2:</b> dopo 100 giorni.",
   ex: "3\n4\n3\n1\n2",
   kind: "growth",
-  p: {"d1":20,"d2":100,"ico":["⛺","❄️","🧭"],"tg":"⛺"},
+  p: { d1: 20, d2: 100, ico: ["⛺", "❄️", "🧭"], tg: "⛺" },
   insp: "Monkey in the Middle",
 });
 DAYEN[11] = {
@@ -21,5 +21,5 @@ DAYHELP[11] = [
   "Creature al giorno della Parte 1",
   "Creatures on the Part 1 day",
   "Creature al giorno della Parte 2",
-  "Creatures on the Part 2 day"
+  "Creatures on the Part 2 day",
 ];

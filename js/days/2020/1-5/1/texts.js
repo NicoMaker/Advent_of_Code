@@ -4,7 +4,7 @@ registerDay(1, {
   d: "Il deposito ha due colonne di spese: confrontale per trovare l'errore. Due liste di numeri affiancate. <b>P1:</b> ordina le liste, accoppia i numeri nella stessa posizione e somma le distanze. <b>P2:</b> per ogni numero della lista sinistra moltiplicalo per quante volte compare a destra e somma.",
   ex: "7 2\n1 6\n4 4\n9 1",
   kind: "pairs",
-  p: {"ico":["🚚","🗃️","📦"],"tg":"🚚"},
+  p: { ico: ["🚚", "🗃️", "📦"], tg: "🚚" },
   insp: "Report Repair",
 });
 DAYEN[1] = {
@@ -21,5 +21,5 @@ DAYHELP[1] = [
   "Somma delle distanze",
   "Sum of distances",
   "Punteggio di somiglianza",
-  "Similarity score"
+  "Similarity score",
 ];

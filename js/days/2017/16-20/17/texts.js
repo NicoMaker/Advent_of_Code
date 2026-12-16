@@ -4,7 +4,7 @@ registerDay(17, {
   d: "Il blocco gira e ogni giro inserisce nuovi numeri nel buffer. Ogni sasso ha un numero. A ogni battito: 0 diventa 1; un numero con cifre pari si divide a metà (le cifre di sinistra e di destra); altrimenti il numero è moltiplicato per 2024. <b>P1:</b> quanti sassi dopo 4 battiti. <b>P2:</b> dopo 12 battiti.",
   ex: "0\n1\n10\n99\n999",
   kind: "stones",
-  p: {"n1":4,"n2":12,"ico":["🔩","⚙️","🔧"],"tg":"🔩"},
+  p: { n1: 4, n2: 12, ico: ["🔩", "⚙️", "🔧"], tg: "🔩" },
   insp: "Spinlock",
 });
 DAYEN[17] = {
@@ -21,5 +21,5 @@ DAYHELP[17] = [
   "Sassi dopo i battiti della Parte 1",
   "Stones after the Part 1 blinks",
   "Sassi dopo i battiti della Parte 2",
-  "Stones after the Part 2 blinks"
+  "Stones after the Part 2 blinks",
 ];

@@ -4,7 +4,7 @@ registerDay(23, {
   d: "Le schede di rete si scambiano pacchetti a coppie. Due liste di numeri affiancate. <b>P1:</b> ordina le liste, accoppia i numeri nella stessa posizione e somma le distanze. <b>P2:</b> per ogni numero della lista sinistra moltiplicalo per quante volte compare a destra e somma.",
   ex: "3 4\n4 3\n2 5\n1 3\n3 9\n3 3",
   kind: "pairs",
-  p: {"ico":["🪐","🚀","🛰️"],"tg":"🪐"},
+  p: { ico: ["🪐", "🚀", "🛰️"], tg: "🪐" },
   insp: "Category Six",
 });
 DAYEN[23] = {
@@ -21,5 +21,5 @@ DAYHELP[23] = [
   "Somma delle distanze",
   "Sum of distances",
   "Punteggio di somiglianza",
-  "Similarity score"
+  "Similarity score",
 ];

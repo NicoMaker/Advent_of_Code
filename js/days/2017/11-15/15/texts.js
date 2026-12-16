@@ -4,7 +4,7 @@ registerDay(15, {
   d: "Due generatori producono bit e il giudice confronta le colonne. Ogni riga è un numero binario. <b>P1:</b> in ogni colonna il bit più comune forma <i>gamma</i>, il meno comune <i>epsilon</i>: moltiplicali. <b>P2:</b> filtra le righe colonna per colonna tenendo il bit più comune (parità = 1) per <i>ossigeno</i> e il meno comune (parità = 0) per <i>CO₂</i>: moltiplicali.",
   ex: "101\n110\n011\n111\n100",
   kind: "bits",
-  p: {"ico":["⚙️","🔧","🔩"],"tg":"⚙️"},
+  p: { ico: ["⚙️", "🔧", "🔩"], tg: "⚙️" },
   insp: "Dueling Generators",
 });
 DAYEN[15] = {
@@ -21,5 +21,5 @@ DAYHELP[15] = [
   "Gamma × epsilon",
   "Gamma × epsilon",
   "Ossigeno × CO₂",
-  "Oxygen × CO₂"
+  "Oxygen × CO₂",
 ];

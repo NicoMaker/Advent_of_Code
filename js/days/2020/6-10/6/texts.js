@@ -4,7 +4,7 @@ registerDay(6, {
   d: "Ogni gruppo di viaggiatori ha risposto a domande: cerca le lettere in comune. Ogni riga è uno zaino: la prima metà è lo scomparto sinistro, la seconda il destro. Priorità: a–z valgono 1–26, A–Z valgono 27–52. <b>P1:</b> in ogni zaino trova la lettera presente in entrambi gli scomparti e somma le priorità. <b>P2:</b> ogni tre zaini trova la lettera comune a tutti e tre e somma le priorità.",
   ex: "vJrwpWtwJgWrhcsFMMfFFhFp\njqHRNqRjqzjGDLGLrsFMfFZSrLrFZsSL\nPmmdzqPrVvPwwTWBwg\nwMqvLMZHhHMvwLHjbvcjnnSBnvTQFn\nttgJtRGJQctTZtZT\nCrZsJsPPZsGzwwsLwLmpwMDw",
   kind: "rucksack",
-  p: {"ico":["📦","🚚","🗃️"],"tg":"📦"},
+  p: { ico: ["📦", "🚚", "🗃️"], tg: "📦" },
   insp: "Custom Customs",
 });
 DAYEN[6] = {
@@ -21,5 +21,5 @@ DAYHELP[6] = [
   "Somma priorità (due scomparti)",
   "Priority sum (two compartments)",
   "Somma priorità (gruppi di tre)",
-  "Priority sum (groups of three)"
+  "Priority sum (groups of three)",
 ];

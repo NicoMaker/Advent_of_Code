@@ -4,7 +4,7 @@ registerDay(5, {
   d: "Il computer di bordo legge istruzioni mentre passano gli asteroidi. Una macchina ha un registro <code>X</code> = 1. <code>noop</code> dura 1 ciclo; <code>addx n</code> dura 2 cicli e alla fine somma n a X. <b>P1:</b> somma X × ciclo (X durante il ciclo) ai cicli 5, 14, 23… fino al 60. <b>P2:</b> lo schermo è largo 10 e a ogni ciclo accende il pixel della colonna corrente (da 0) se è a distanza ≤ 1 da X: quanti pixel si accendono in tutto.",
   ex: "addx 15\naddx -11\naddx 6\naddx -3\naddx 5\nnoop\naddx 1\naddx 5\nnoop\naddx -4\naddx 2\naddx 7\nnoop\naddx 3\naddx -2\nnoop\naddx 4\naddx 1\nnoop\naddx 6\naddx -8\naddx 3\nnoop\naddx 2\naddx 5",
   kind: "cpu",
-  p: {"first":5,"every":9,"last":60,"w":10,"ico":["🪐","🚀","🛰️"],"tg":"🪐"},
+  p: { first: 5, every: 9, last: 60, w: 10, ico: ["🪐", "🚀", "🛰️"], tg: "🪐" },
   insp: "Sunny with a Chance of Asteroids",
 });
 DAYEN[5] = {
@@ -21,5 +21,5 @@ DAYHELP[5] = [
   "Somma dei segnali",
   "Sum of signals",
   "Pixel accesi",
-  "Lit pixels"
+  "Lit pixels",
 ];

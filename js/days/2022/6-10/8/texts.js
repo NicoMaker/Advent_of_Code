@@ -4,7 +4,7 @@ registerDay(8, {
   d: "Gli alberi hanno altezze diverse: quali sono visibili e dove sta il panorama migliore? Mappa di altezze (0–9). Un albero è <i>visibile</i> se, da almeno un lato, tutti gli alberi fino al bordo sono più bassi. <b>P1:</b> quanti alberi sono visibili. <b>P2:</b> il <i>punteggio panoramico</i> di un albero è il prodotto dei suoi quattro campi visivi (si ferma al primo albero uguale o più alto): trova il massimo.",
   ex: "30373\n25512\n65332\n33549\n35390",
   kind: "trees",
-  p: {"ico":["⛺","❄️","🧭"],"tg":"⛺"},
+  p: { ico: ["⛺", "❄️", "🧭"], tg: "⛺" },
   insp: "Treetop Tree House",
 });
 DAYEN[8] = {
@@ -21,5 +21,5 @@ DAYHELP[8] = [
   "Alberi visibili",
   "Visible trees",
   "Miglior punteggio panoramico",
-  "Best scenic score"
+  "Best scenic score",
 ];

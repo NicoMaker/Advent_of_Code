@@ -4,7 +4,7 @@ registerDay(12, {
   d: "Le sorgenti si descrivono con numeri e operatori: trova quelle possibili. Ogni riga ha un risultato e dei numeri: <code>risultato: a b c</code>. Si possono mettere tra i numeri operatori <code>+</code> e <code>×</code>, valutati da sinistra a destra (senza priorità). <b>P1:</b> somma i risultati delle righe realizzabili. <b>P2:</b> aggiungi l'operatore di concatenazione (12 e 3 → 123).",
   ex: "20: 4 5\n21: 3 7\n48: 4 8",
   kind: "equations",
-  p: {"ico":["💡","🏘️","🕯️"],"tg":"💡"},
+  p: { ico: ["💡", "🏘️", "🕯️"], tg: "💡" },
   insp: "Hot Springs",
 });
 DAYEN[12] = {
@@ -21,5 +21,5 @@ DAYHELP[12] = [
   "Somma con + e ×",
   "Sum with + and ×",
   "Somma con la concatenazione",
-  "Sum with concatenation"
+  "Sum with concatenation",
 ];

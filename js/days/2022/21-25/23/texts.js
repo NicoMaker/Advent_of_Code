@@ -4,7 +4,7 @@ registerDay(23, {
   d: "Gli elfi si spargono nel campo seguendo le regole dei vicini. Le luci di una griglia si accendono e spengono insieme. Una luce accesa resta accesa con 2 o 3 vicine accese (8 direzioni); una spenta si accende con esattamente 3. <b>P1:</b> luci accese dopo 4 passi. <b>P2:</b> dopo 8 passi, con i quattro angoli sempre accesi.",
   ex: ".#.#.#\n...##.\n#....#\n..#...\n#.#..#\n####..",
   kind: "life",
-  p: {"s1":4,"s2":8,"ico":["⛺","❄️","🧭"],"tg":"⛺"},
+  p: { s1: 4, s2: 8, ico: ["⛺", "❄️", "🧭"], tg: "⛺" },
   insp: "Unstable Diffusion",
 });
 DAYEN[23] = {
@@ -21,5 +21,5 @@ DAYHELP[23] = [
   "Luci accese",
   "Lights on",
   "Luci accese (angoli fissi)",
-  "Lights on (fixed corners)"
+  "Lights on (fixed corners)",
 ];

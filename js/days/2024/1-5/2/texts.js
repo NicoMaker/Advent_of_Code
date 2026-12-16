@@ -4,7 +4,7 @@ registerDay(2, {
   d: "Ogni rapporto è una serie di livelli: è sicuro o no? Ogni riga è un rapporto di livelli. È <i>sicuro</i> se i livelli salgono sempre o scendono sempre, con salti tra 1 e 3. <b>P1:</b> quanti rapporti sono sicuri. <b>P2:</b> quanti lo sono anche togliendo al massimo un livello.",
   ex: "7 6 4 2 1\n1 2 7 8 9\n9 7 6 2 1\n1 3 2 4 5\n8 6 4 4 1\n1 3 6 7 9",
   kind: "reports",
-  p: {"ico":["🦌","✉️","📮"],"tg":"🦌"},
+  p: { ico: ["🦌", "✉️", "📮"], tg: "🦌" },
   insp: "Red-Nosed Reports",
 });
 DAYEN[2] = {
@@ -21,5 +21,5 @@ DAYHELP[2] = [
   "Rapporti sicuri",
   "Safe reports",
   "Sicuri con una tolleranza",
-  "Safe with one tolerance"
+  "Safe with one tolerance",
 ];

@@ -4,7 +4,7 @@ registerDay(25, {
   d: "La macchina si ferma solo quando il nastro esce dal suo limite. Ogni numero dice di quanti posti saltare; dopo il salto il numero cambia. <b>P1:</b> passi per uscire se ogni numero aumenta di 1. <b>P2:</b> come prima, ma se il numero è almeno 2 diminuisce di 1.",
   ex: "0\n3\n0\n1\n-3",
   kind: "jumps",
-  p: {"lim":2,"ico":["🔧","🔩","⚙️"],"tg":"🔧"},
+  p: { lim: 2, ico: ["🔧", "🔩", "⚙️"], tg: "🔧" },
   insp: "The Halting Problem",
 });
 DAYEN[25] = {
@@ -21,5 +21,5 @@ DAYHELP[25] = [
   "Passi per uscire",
   "Steps to get out",
   "Passi con la nuova regola",
-  "Steps with the new rule"
+  "Steps with the new rule",
 ];

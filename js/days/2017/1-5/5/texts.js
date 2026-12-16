@@ -4,7 +4,7 @@ registerDay(5, {
   d: "Una fila di trampolini molleggia l'elfo avanti e indietro, e cambia a ogni salto. Ogni numero dice di quanti posti saltare; dopo il salto il numero cambia. <b>P1:</b> passi per uscire se ogni numero aumenta di 1. <b>P2:</b> come prima, ma se il numero è almeno 3 diminuisce di 1.",
   ex: "2\n3\n0\n3\n-1\n0\n1\n-2",
   kind: "jumps",
-  p: {"lim":3,"ico":["🔩","⚙️","🔧"],"tg":"🔩"},
+  p: { lim: 3, ico: ["🔩", "⚙️", "🔧"], tg: "🔩" },
   insp: "A Maze of Twisty Trampolines, All Alike",
 });
 DAYEN[5] = {
@@ -21,5 +21,5 @@ DAYHELP[5] = [
   "Passi per uscire",
   "Steps to get out",
   "Passi con la nuova regola",
-  "Steps with the new rule"
+  "Steps with the new rule",
 ];

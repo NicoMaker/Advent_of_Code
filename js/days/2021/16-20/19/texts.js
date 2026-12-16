@@ -4,7 +4,7 @@ registerDay(19, {
   d: "Gli scanner trovano fari nell'acqua e li collegano con cavi corti. Ogni riga è la posizione (x, y) di una lampadina da collegare con un cavo. Si collegano le coppie dalla più vicina alla più lontana. <b>P1:</b> dopo le prime 5 coppie considerate, moltiplica le dimensioni dei tre gruppi più grandi. <b>P2:</b> continua finché tutte le lampadine formano un gruppo solo: moltiplica le coordinate x delle due lampadine dell'ultimo cavo.",
   ex: "1 1\n2 1\n8 7\n9 8\n5 5\n20 3\n21 4",
   kind: "mst",
-  p: {"k":5,"ico":["🪀","🏭","🧸"],"tg":"🪀"},
+  p: { k: 5, ico: ["🪀", "🏭", "🧸"], tg: "🪀" },
   insp: "Beacon Scanner",
 });
 DAYEN[19] = {
@@ -21,5 +21,5 @@ DAYHELP[19] = [
   "Prodotto dei 3 gruppi maggiori",
   "Product of the 3 largest groups",
   "Prodotto delle x dell'ultimo cavo",
-  "Product of the last cable's x values"
+  "Product of the last cable's x values",
 ];

@@ -4,7 +4,14 @@ registerDay(10, {
   d: "Lo schermo del dispositivo disegna pixel con un registro X. Una macchina ha un registro <code>X</code> = 1. <code>noop</code> dura 1 ciclo; <code>addx n</code> dura 2 cicli e alla fine somma n a X. <b>P1:</b> somma X × ciclo (X durante il ciclo) ai cicli 5, 15, 25… fino al 60. <b>P2:</b> lo schermo è largo 10 e a ogni ciclo accende il pixel della colonna corrente (da 0) se è a distanza ≤ 1 da X: quanti pixel si accendono in tutto.",
   ex: "addx 15\naddx -11\naddx 6\naddx -3\naddx 5\nnoop\naddx 1\naddx 5\nnoop\naddx -4\naddx 2\naddx 7\nnoop\naddx 3\naddx -2\nnoop\naddx 4\naddx 1\nnoop\naddx 6\naddx -8\naddx 3\nnoop\naddx 2\naddx 5",
   kind: "cpu",
-  p: {"first":5,"every":10,"last":60,"w":10,"ico":["🧭","⛺","❄️"],"tg":"🧭"},
+  p: {
+    first: 5,
+    every: 10,
+    last: 60,
+    w: 10,
+    ico: ["🧭", "⛺", "❄️"],
+    tg: "🧭",
+  },
   insp: "Cathode-Ray Tube",
 });
 DAYEN[10] = {
@@ -21,5 +28,5 @@ DAYHELP[10] = [
   "Somma dei segnali",
   "Sum of signals",
   "Pixel accesi",
-  "Lit pixels"
+  "Lit pixels",
 ];

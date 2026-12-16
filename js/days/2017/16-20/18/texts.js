@@ -4,7 +4,7 @@ registerDay(18, {
   d: "Due processori si scambiano segnali con piccole istruzioni. Una macchina ha un registro <code>X</code> = 1. <code>noop</code> dura 1 ciclo; <code>addx n</code> dura 2 cicli e alla fine somma n a X. <b>P1:</b> somma X × ciclo (X durante il ciclo) ai cicli 3, 10, 17… fino al 50. <b>P2:</b> lo schermo è largo 9 e a ogni ciclo accende il pixel della colonna corrente (da 0) se è a distanza ≤ 1 da X: quanti pixel si accendono in tutto.",
   ex: "addx 15\naddx -11\naddx 6\naddx -3\naddx 5\nnoop\naddx 1\naddx 5\nnoop\naddx -4\naddx 2\naddx 7\nnoop\naddx 3\naddx -2\nnoop\naddx 4\naddx 1\nnoop\naddx 6\naddx -8\naddx 3\nnoop\naddx 2\naddx 5",
   kind: "cpu",
-  p: {"first":3,"every":7,"last":50,"w":9,"ico":["⚙️","🔧","🔩"],"tg":"⚙️"},
+  p: { first: 3, every: 7, last: 50, w: 9, ico: ["⚙️", "🔧", "🔩"], tg: "⚙️" },
   insp: "Duet",
 });
 DAYEN[18] = {
@@ -21,5 +21,5 @@ DAYHELP[18] = [
   "Somma dei segnali",
   "Sum of signals",
   "Pixel accesi",
-  "Lit pixels"
+  "Lit pixels",
 ];

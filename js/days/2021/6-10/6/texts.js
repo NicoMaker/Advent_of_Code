@@ -4,7 +4,7 @@ registerDay(6, {
   d: "I pesci lanterna si riproducono ogni giorno: conta quanti sono. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 18 giorni. <b>P2:</b> dopo 80 giorni.",
   ex: "3\n4\n3\n1\n2",
   kind: "growth",
-  p: {"d1":18,"d2":80,"ico":["🧸","🪀","🏭"],"tg":"🧸"},
+  p: { d1: 18, d2: 80, ico: ["🧸", "🪀", "🏭"], tg: "🧸" },
   insp: "Lanternfish",
 });
 DAYEN[6] = {
@@ -21,5 +21,5 @@ DAYHELP[6] = [
   "Creature al giorno della Parte 1",
   "Creatures on the Part 1 day",
   "Creature al giorno della Parte 2",
-  "Creatures on the Part 2 day"
+  "Creatures on the Part 2 day",
 ];

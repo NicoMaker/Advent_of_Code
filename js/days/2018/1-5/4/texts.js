@@ -4,7 +4,7 @@ registerDay(4, {
   d: "Il registro dei guardiani elenca turni di sonno che si sovrappongono. Ogni riga è un intervallo di numeri interi, estremi compresi (inizio e fine). <b>P1:</b> quanti numeri interi diversi sono coperti da almeno un intervallo. <b>P2:</b> quanti intervalli si sovrappongono al massimo nello stesso punto.",
   ex: "3 5\n10 14\n16 20\n12 18",
   kind: "intervals",
-  p: {"ico":["🪚","🧰","🔨"],"tg":"🪚"},
+  p: { ico: ["🪚", "🧰", "🔨"], tg: "🪚" },
   insp: "Repose Record",
 });
 DAYEN[4] = {
@@ -21,5 +21,5 @@ DAYHELP[4] = [
   "Numeri coperti",
   "Numbers covered",
   "Massima sovrapposizione",
-  "Maximum overlap"
+  "Maximum overlap",
 ];

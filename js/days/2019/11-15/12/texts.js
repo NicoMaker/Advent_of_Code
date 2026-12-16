@@ -4,7 +4,7 @@ registerDay(12, {
   d: "Quattro lune si muovono e si trasformano a ogni passo. Ogni sasso ha un numero. A ogni battito: 0 diventa 1; un numero con cifre pari si divide a metà (le cifre di sinistra e di destra); altrimenti il numero è moltiplicato per 2024. <b>P1:</b> quanti sassi dopo 5 battiti. <b>P2:</b> dopo 15 battiti.",
   ex: "125\n17",
   kind: "stones",
-  p: {"n1":5,"n2":15,"ico":["🚀","🛰️","🪐"],"tg":"🚀"},
+  p: { n1: 5, n2: 15, ico: ["🚀", "🛰️", "🪐"], tg: "🚀" },
   insp: "The N-Body Problem",
 });
 DAYEN[12] = {
@@ -21,5 +21,5 @@ DAYHELP[12] = [
   "Sassi dopo i battiti della Parte 1",
   "Stones after the Part 1 blinks",
   "Sassi dopo i battiti della Parte 2",
-  "Stones after the Part 2 blinks"
+  "Stones after the Part 2 blinks",
 ];

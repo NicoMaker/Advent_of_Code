@@ -7,7 +7,10 @@ function defKind(id, k) {
   if (k.fen) addFormEN(k.fen);
 }
 const ints = (s) => (String(s).match(/-?\d+/g) || []).map(Number);
-const rowsInts = (s) => L(s).map(ints).filter((r) => r.length);
+const rowsInts = (s) =>
+  L(s)
+    .map(ints)
+    .filter((r) => r.length);
 const sum = (a) => a.reduce((x, y) => x + y, 0);
 const hsl = (h, l) => `hsl(${h} 45% ${l}%)`;
 /* righe con più campi: "a b c" ⇄ [a, b, c] */
@@ -63,8 +66,7 @@ const pathSvg = (pts, marks = []) => {
   const pl = pts.map((p) => `${p[0] - a},${p[1] - b}`).join(" ");
   const dots = marks
     .map(
-      ([x, y, c]) =>
-        `<circle cx="${x - a}" cy="${y - b}" r=".4" fill="${c}"/>`,
+      ([x, y, c]) => `<circle cx="${x - a}" cy="${y - b}" r=".4" fill="${c}"/>`,
     )
     .join("");
   return `<svg class="ch" viewBox="0 0 ${w} ${h}">${g}<polyline points="${pl}" fill="none" stroke="#ffd166" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/>${dots}</svg>`;

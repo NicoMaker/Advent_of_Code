@@ -4,7 +4,7 @@ registerDay(25, {
   d: "È la vigilia: usa gli indizi raccolti nel laboratorio per controllare la lista finale e assicurarti che tutto sia pronto. Ogni riga è una sequenza di parentesi <code>( ) [ ] { }</code>. Una riga <i>corrotta</i> chiude una parentesi con quella sbagliata: la prima chiusura errata vale 3 per <code>)</code>, 57 per <code>]</code>, 1197 per <code>}</code>. <b>P1:</b> somma i punti delle righe corrotte. <b>P2:</b> le righe <i>incomplete</i> si completano chiudendo tutto: il punteggio parte da 0 e per ogni chiusura aggiunta diventa ×5 + (1 per <code>)</code>, 2 per <code>]</code>, 3 per <code>}</code>); il risultato è il valore mediano.",
   ex: "([{}])\n(]\n{[(\n[({(",
   kind: "brackets",
-  p: {"w":{")":3,"]":57,"}":1197},"ico":["🧪","⚗️","🔬"],"tg":"🧪"},
+  p: { w: { ")": 3, "]": 57, "}": 1197 }, ico: ["🧪", "⚗️", "🔬"], tg: "🧪" },
   extra: true,
 });
 DAYEN[25] = {
@@ -21,5 +21,5 @@ DAYHELP[25] = [
   "Punti degli errori",
   "Error points",
   "Punteggio mediano di completamento",
-  "Median completion score"
+  "Median completion score",
 ];

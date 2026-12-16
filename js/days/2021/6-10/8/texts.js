@@ -4,7 +4,7 @@ registerDay(8, {
   d: "Un display a sette segmenti mostra lettere: trova la prima finestra senza ripetizioni. Un segnale è una fila di lettere. <b>P1:</b> a quale posizione (contando da 1) finisce la prima serie di 5 lettere tutte diverse. <b>P2:</b> lo stesso con 9 lettere diverse.",
   ex: "mjqjpqmgbljsphdztnvjfqwrcgsmlb",
   kind: "marker",
-  p: {"k1":5,"k2":9,"ico":["🏭","🧸","🪀"],"tg":"🏭"},
+  p: { k1: 5, k2: 9, ico: ["🏭", "🧸", "🪀"], tg: "🏭" },
   insp: "Seven Segment Search",
 });
 DAYEN[8] = {
@@ -21,5 +21,5 @@ DAYHELP[8] = [
   "Fine della prima serie",
   "End of the first run",
   "Fine della seconda serie",
-  "End of the second run"
+  "End of the second run",
 ];

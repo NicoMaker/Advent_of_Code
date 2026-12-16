@@ -4,7 +4,7 @@ registerDay(13, {
   d: "Un foglio trasparente è coperto di lettere: trova le formazioni piegando la griglia. Una griglia di lettere. <b>P1:</b> quante volte compare <code>XMAS</code>, in orizzontale, verticale o diagonale, anche al contrario. <b>P2:</b> quante volte due <code>MAS</code> si incrociano a forma di X (in diagonale, in qualunque verso) con la <code>A</code> al centro.",
   ex: "XMAS\n.MM.\nSAAS\nM..M",
   kind: "xmas",
-  p: {"ico":["🪀","🏭","🧸"],"tg":"🪀"},
+  p: { ico: ["🪀", "🏭", "🧸"], tg: "🪀" },
   insp: "Transparent Origami",
 });
 DAYEN[13] = {
@@ -21,5 +21,5 @@ DAYHELP[13] = [
   "Quanti XMAS",
   "How many XMAS",
   "Quante X di MAS",
-  "How many X-shaped MAS"
+  "How many X-shaped MAS",
 ];

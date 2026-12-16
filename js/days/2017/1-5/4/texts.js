@@ -4,7 +4,7 @@ registerDay(4, {
   d: "Per accendere la macchina serve una frase d'ordine senza ripetizioni. Ogni riga è una frase di parole. <b>P1:</b> quante righe non hanno parole ripetute. <b>P2:</b> quante righe non hanno nemmeno due parole che siano anagrammi.",
   ex: "aa bb cc dd ee\naa bb cc dd aa\naa bb cc dd aaa",
   kind: "words",
-  p: {"ico":["🔧","🔩","⚙️"],"tg":"🔧"},
+  p: { ico: ["🔧", "🔩", "⚙️"], tg: "🔧" },
   insp: "High-Entropy Passphrases",
 });
 DAYEN[4] = {
@@ -21,5 +21,5 @@ DAYHELP[4] = [
   "Righe senza ripetizioni",
   "Rows without repeats",
   "Righe senza anagrammi",
-  "Rows without anagrams"
+  "Rows without anagrams",
 ];

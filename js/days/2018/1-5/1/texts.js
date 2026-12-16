@@ -4,7 +4,7 @@ registerDay(1, {
   d: "Il cronometro dell'officina segna variazioni di tempo da sommare e confrontare. Una lista di misure. <b>P1:</b> quante volte una misura supera la precedente. <b>P2:</b> quante volte la somma di 2 misure consecutive supera la somma della finestra precedente.",
   ex: "199\n200\n208\n210\n200\n207\n240\n269\n260\n263",
   kind: "window",
-  p: {"k":2,"ico":["🪚","🧰","🔨"],"tg":"🪚"},
+  p: { k: 2, ico: ["🪚", "🧰", "🔨"], tg: "🪚" },
   insp: "Chronal Calibration",
 });
 DAYEN[1] = {
@@ -21,5 +21,5 @@ DAYHELP[1] = [
   "Aumenti singoli",
   "Single increases",
   "Aumenti sulle finestre",
-  "Window increases"
+  "Window increases",
 ];

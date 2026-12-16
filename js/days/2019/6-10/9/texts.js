@@ -4,7 +4,7 @@ registerDay(9, {
   d: "I sensori della nave leggono valori che salgono e scendono. Una lista di misure. <b>P1:</b> quante volte una misura supera la precedente. <b>P2:</b> quante volte la somma di 4 misure consecutive supera la somma della finestra precedente.",
   ex: "199\n200\n208\n210\n200\n207\n240\n269\n260\n263",
   kind: "window",
-  p: {"k":4,"ico":["🚀","🛰️","🪐"],"tg":"🚀"},
+  p: { k: 4, ico: ["🚀", "🛰️", "🪐"], tg: "🚀" },
   insp: "Sensor Boost",
 });
 DAYEN[9] = {
@@ -21,5 +21,5 @@ DAYHELP[9] = [
   "Aumenti singoli",
   "Single increases",
   "Aumenti sulle finestre",
-  "Window increases"
+  "Window increases",
 ];

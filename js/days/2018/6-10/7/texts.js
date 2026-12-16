@@ -4,7 +4,7 @@ registerDay(7, {
   d: "Le fasi di montaggio dipendono l'una dall'altra: quanti percorsi portano alla fine? Una mappa di luoghi collegati (<code>a-b</code>, si va nei due sensi) con un <code>start</code> e un <code>end</code>. I luoghi in minuscolo si possono visitare una volta sola, quelli in MAIUSCOLO quante volte vuoi. <b>P1:</b> quanti percorsi diversi vanno da start a end. <b>P2:</b> come prima, ma un solo luogo in minuscolo (non start/end) può essere visitato due volte.",
   ex: "start-A\nstart-b\nA-c\nA-b\nb-d\nA-end\nb-end",
   kind: "paths",
-  p: {"ico":["🪚","🧰","🔨"],"tg":"🪚"},
+  p: { ico: ["🪚", "🧰", "🔨"], tg: "🪚" },
   insp: "The Sum of Its Parts",
 });
 DAYEN[7] = {
@@ -21,5 +21,5 @@ DAYHELP[7] = [
   "Percorsi diversi",
   "Different paths",
   "Percorsi con una visita doppia",
-  "Paths with one double visit"
+  "Paths with one double visit",
 ];

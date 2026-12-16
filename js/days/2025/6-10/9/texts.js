@@ -4,7 +4,7 @@ registerDay(9, {
   d: "Le piastrelle rosse del cinema formano tappeti rettangolari. Ogni riga è una piastrella rossa (x, y) sul pavimento. Un tappeto rettangolare ha due piastrelle rosse come angoli opposti e copre anche le caselle di bordo. <b>P1:</b> area massima di un tappeto. <b>P2:</b> area massima di un tappeto che non ha altre piastrelle rosse strettamente al suo interno.",
   ex: "7 1\n11 1\n11 7\n9 7\n9 5\n2 5\n2 3\n7 3",
   kind: "rect",
-  p: {"ico":["🔬","🧪","⚗️"],"tg":"🔬"},
+  p: { ico: ["🔬", "🧪", "⚗️"], tg: "🔬" },
   insp: "Movie Theater",
 });
 DAYEN[9] = {
@@ -21,5 +21,5 @@ DAYHELP[9] = [
   "Area massima",
   "Largest area",
   "Area massima senza piastrelle dentro",
-  "Largest area with no tiles inside"
+  "Largest area with no tiles inside",
 ];

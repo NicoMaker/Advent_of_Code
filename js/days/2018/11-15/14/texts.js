@@ -4,7 +4,7 @@ registerDay(14, {
   d: "Le ricette di cioccolato crescono giorno dopo giorno. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 12 giorni. <b>P2:</b> dopo 60 giorni.",
   ex: "3\n4\n3\n1\n2",
   kind: "growth",
-  p: {"d1":12,"d2":60,"ico":["🧰","🔨","🪚"],"tg":"🧰"},
+  p: { d1: 12, d2: 60, ico: ["🧰", "🔨", "🪚"], tg: "🧰" },
   insp: "Chocolate Charts",
 });
 DAYEN[14] = {
@@ -21,5 +21,5 @@ DAYHELP[14] = [
   "Creature al giorno della Parte 1",
   "Creatures on the Part 1 day",
   "Creature al giorno della Parte 2",
-  "Creatures on the Part 2 day"
+  "Creatures on the Part 2 day",
 ];

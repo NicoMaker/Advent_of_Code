@@ -4,7 +4,7 @@ registerDay(16, {
   d: "La campana non suona, ma il suo meccanismo lascia una sequenza di segnali. Riconosci il ritmo per trovare il messaggio. Un segnale è una fila di lettere. <b>P1:</b> a quale posizione (contando da 1) finisce la prima serie di 3 lettere tutte diverse. <b>P2:</b> lo stesso con 7 lettere diverse.",
   ex: "mjqjpqmgbljsphdztnvjfqwrcgsmlb",
   kind: "marker",
-  p: {"k1":3,"k2":7,"ico":["🧪","⚗️","🔬"],"tg":"🧪"},
+  p: { k1: 3, k2: 7, ico: ["🧪", "⚗️", "🔬"], tg: "🧪" },
   extra: true,
 });
 DAYEN[16] = {
@@ -21,5 +21,5 @@ DAYHELP[16] = [
   "Fine della prima serie",
   "End of the first run",
   "Fine della seconda serie",
-  "End of the second run"
+  "End of the second run",
 ];

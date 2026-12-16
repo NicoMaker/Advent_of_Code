@@ -4,7 +4,7 @@ registerDay(14, {
   d: "Il messaggio di attracco contiene maschere e valori mischiati a rumore. Un messaggio rovinato contiene istruzioni <code>mul(a,b)</code> valide (solo numeri e senza spazi) mescolate a rumore. <b>P1:</b> somma tutti i prodotti a×b. <b>P2:</b> <code>don't()</code> disattiva le moltiplicazioni successive e <code>do()</code> le riattiva: somma solo quelle attive.",
   ex: "xmul(2,4)%&mul[3,7]!@^do_not_mul(5,5)+mul(32,64]then(mul(11,8)mul(8,5))",
   kind: "mul",
-  p: {"ico":["🗃️","📦","🚚"],"tg":"🗃️"},
+  p: { ico: ["🗃️", "📦", "🚚"], tg: "🗃️" },
   insp: "Docking Data",
 });
 DAYEN[14] = {
@@ -21,5 +21,5 @@ DAYHELP[14] = [
   "Somma di tutte le moltiplicazioni",
   "Sum of all multiplications",
   "Somma delle moltiplicazioni attive",
-  "Sum of the active multiplications"
+  "Sum of the active multiplications",
 ];

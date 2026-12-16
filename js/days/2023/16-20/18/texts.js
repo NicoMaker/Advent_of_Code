@@ -4,7 +4,7 @@ registerDay(18, {
   d: "La laguna di lava forma regioni da misurare. Una mappa con caselle piene (<code>#</code>) e vuote. <b>P1:</b> quante caselle sono piene. <b>P2:</b> quante <i>regioni</i> ci sono, cioè gruppi di caselle piene collegate in su, giù, sinistra o destra.",
   ex: "##.##\n#..#.\n..#..\n#.###",
   kind: "regions",
-  p: {"ico":["💡","🏘️","🕯️"],"tg":"💡"},
+  p: { ico: ["💡", "🏘️", "🕯️"], tg: "💡" },
   insp: "Lavaduct Lagoon",
 });
 DAYEN[18] = {
@@ -21,5 +21,5 @@ DAYHELP[18] = [
   "Caselle piene",
   "Filled cells",
   "Regioni",
-  "Regions"
+  "Regions",
 ];

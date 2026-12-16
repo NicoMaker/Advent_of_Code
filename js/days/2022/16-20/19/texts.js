@@ -4,7 +4,7 @@ registerDay(19, {
   d: "I robot estraggono minerali giorno dopo giorno. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 10 giorni. <b>P2:</b> dopo 45 giorni.",
   ex: "2\n3\n2\n0\n1",
   kind: "growth",
-  p: {"d1":10,"d2":45,"ico":["🧭","⛺","❄️"],"tg":"🧭"},
+  p: { d1: 10, d2: 45, ico: ["🧭", "⛺", "❄️"], tg: "🧭" },
   insp: "Not Enough Minerals",
 });
 DAYEN[19] = {
@@ -21,5 +21,5 @@ DAYHELP[19] = [
   "Creature al giorno della Parte 1",
   "Creatures on the Part 1 day",
   "Creature al giorno della Parte 2",
-  "Creatures on the Part 2 day"
+  "Creatures on the Part 2 day",
 ];

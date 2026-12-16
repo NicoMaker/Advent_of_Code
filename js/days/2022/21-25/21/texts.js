@@ -4,7 +4,7 @@ registerDay(21, {
   d: "Ogni scimmia grida una formula con + e ×: calcolane il risultato. Ogni riga ha un risultato e dei numeri: <code>risultato: a b c</code>. Si possono mettere tra i numeri operatori <code>+</code> e <code>×</code>, valutati da sinistra a destra (senza priorità). <b>P1:</b> somma i risultati delle righe realizzabili. <b>P2:</b> aggiungi l'operatore di concatenazione (12 e 3 → 123).",
   ex: "190: 10 19\n3267: 81 40 27\n83: 17 5\n156: 15 6\n7290: 6 8 6 15",
   kind: "equations",
-  p: {"ico":["❄️","🧭","⛺"],"tg":"❄️"},
+  p: { ico: ["❄️", "🧭", "⛺"], tg: "❄️" },
   insp: "Monkey Math",
 });
 DAYEN[21] = {
@@ -21,5 +21,5 @@ DAYHELP[21] = [
   "Somma con + e ×",
   "Sum with + and ×",
   "Somma con la concatenazione",
-  "Sum with concatenation"
+  "Sum with concatenation",
 ];

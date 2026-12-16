@@ -4,7 +4,7 @@ registerDay(10, {
   d: "Gli adattatori vanno collegati in ordine: conta gli aumenti tra i valori. Una lista di misure. <b>P1:</b> quante volte una misura supera la precedente. <b>P2:</b> quante volte la somma di 2 misure consecutive supera la somma della finestra precedente.",
   ex: "5\n7\n6\n9\n12\n11\n15",
   kind: "window",
-  p: {"k":2,"ico":["🚚","🗃️","📦"],"tg":"🚚"},
+  p: { k: 2, ico: ["🚚", "🗃️", "📦"], tg: "🚚" },
   insp: "Adapter Array",
 });
 DAYEN[10] = {
@@ -21,5 +21,5 @@ DAYHELP[10] = [
   "Aumenti singoli",
   "Single increases",
   "Aumenti sulle finestre",
-  "Window increases"
+  "Window increases",
 ];

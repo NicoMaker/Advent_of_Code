@@ -4,7 +4,7 @@ registerDay(6, {
   d: "Gli ingranaggi vengono ridistribuiti tra le scatole finché la disposizione si ripete. Ogni ciclo si prende la scatola più piena e i suoi oggetti vengono distribuiti uno a uno nelle scatole successive (in cerchio). <b>P1:</b> cicli prima di rivedere una disposizione già vista. <b>P2:</b> lunghezza del ciclo che si ripete.",
   ex: "0\n2\n7\n0",
   kind: "banks",
-  p: {"ico":["⚙️","🔧","🔩"],"tg":"⚙️"},
+  p: { ico: ["⚙️", "🔧", "🔩"], tg: "⚙️" },
   insp: "Memory Reallocation",
 });
 DAYEN[6] = {
@@ -21,5 +21,5 @@ DAYHELP[6] = [
   "Cicli prima della ripetizione",
   "Cycles before a repeat",
   "Lunghezza del ciclo",
-  "Loop length"
+  "Loop length",
 ];

@@ -12,9 +12,11 @@ function treeTiers(count) {
     for (let t = 0; t < 3; t++) {
       const tierCount = t == 2 ? left : Math.min(left, t == 0 ? 6 : 9);
       const rowCount = Math.ceil(tierCount / 5);
-      rows.push(Array.from({ length: rowCount }, (_, i) =>
-        i == rowCount - 1 ? tierCount - i * 5 : 5,
-      ).filter((size) => size > 0));
+      rows.push(
+        Array.from({ length: rowCount }, (_, i) =>
+          i == rowCount - 1 ? tierCount - i * 5 : 5,
+        ).filter((size) => size > 0),
+      );
       left -= tierCount;
     }
     return rows;

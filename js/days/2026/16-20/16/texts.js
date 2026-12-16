@@ -30,6 +30,12 @@ DAYHELP[16] = [
 
 /* testi del grafico di questo giorno */
 addUI({
-  it: { v16: "🟡 percorso più breve (Parte 1) · numeri = passi da S", l16: "Passi minimi fino a ogni casella" },
-  en: { v16: "🟡 shortest route (Part 1) · numbers = steps from S", l16: "Fewest steps to each cell" },
+  it: {
+    v16: "🟡 percorso più breve (Parte 1) · numeri = passi da S",
+    l16: "Passi minimi fino a ogni casella",
+  },
+  en: {
+    v16: "🟡 shortest route (Part 1) · numbers = steps from S",
+    l16: "Fewest steps to each cell",
+  },
 });

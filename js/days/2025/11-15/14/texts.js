@@ -4,7 +4,7 @@ registerDay(14, {
   d: "Gli ingranaggi sono finiti nei contenitori sbagliati. Classificali per numero di denti e trova quello che riavvia la macchina dei regali. Ogni slitta deve fermarsi sulla stessa posizione. <b>P1:</b> ogni passo costa 1: carburante minimo totale. <b>P2:</b> il passo n costa n (1, 2, 3…): carburante minimo totale.",
   ex: "3\n9\n4\n12\n6",
   kind: "fuel",
-  p: {"ico":["⚗️","🔬","🧪"],"tg":"⚗️"},
+  p: { ico: ["⚗️", "🔬", "🧪"], tg: "⚗️" },
   extra: true,
 });
 DAYEN[14] = {
@@ -21,5 +21,5 @@ DAYHELP[14] = [
   "Carburante minimo",
   "Minimum fuel",
   "Carburante minimo (costo crescente)",
-  "Minimum fuel (growing cost)"
+  "Minimum fuel (growing cost)",
 ];

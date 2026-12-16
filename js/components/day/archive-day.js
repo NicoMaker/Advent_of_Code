@@ -15,8 +15,8 @@ customElements.define(
           "title",
           customDay?.title[LANG] ??
             (officialTitle
-            ? `${officialTitle} · Advent of Code ${YEAR}`
-            : `${tr("archiveTitle", n)} · ${yearInfo.name[LANG]}`),
+              ? `${officialTitle} · Advent of Code ${YEAR}`
+              : `${tr("archiveTitle", n)} · ${yearInfo.name[LANG]}`),
         ),
         description = dayDetail(
           n,

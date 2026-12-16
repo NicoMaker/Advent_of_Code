@@ -4,7 +4,7 @@ registerDay(20, {
   d: "Il progetto del nuovo giocattolo è stato diviso in frammenti. Rimettili nell'ordine giusto seguendo le misure annotate. Due liste di numeri affiancate. <b>P1:</b> ordina le liste, accoppia i numeri nella stessa posizione e somma le distanze. <b>P2:</b> per ogni numero della lista sinistra moltiplicalo per quante volte compare a destra e somma.",
   ex: "7 2\n1 6\n4 4\n9 1",
   kind: "pairs",
-  p: {"ico":["⚗️","🔬","🧪"],"tg":"⚗️"},
+  p: { ico: ["⚗️", "🔬", "🧪"], tg: "⚗️" },
   extra: true,
 });
 DAYEN[20] = {
@@ -21,5 +21,5 @@ DAYHELP[20] = [
   "Somma delle distanze",
   "Sum of distances",
   "Punteggio di somiglianza",
-  "Similarity score"
+  "Similarity score",
 ];

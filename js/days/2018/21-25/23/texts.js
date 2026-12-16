@@ -4,7 +4,7 @@ registerDay(23, {
   d: "I nanobot si teletrasportano e formano gruppi collegati. Ogni riga collega due numeri (due stanze, due lampade, due paesi). I collegamenti funzionano nei due sensi. <b>P1:</b> quanti numeri sono collegati (direttamente o no) al numero più basso. <b>P2:</b> in quanti gruppi separati si dividono tutti i numeri.",
   ex: "1 2\n2 3\n4 5\n6 6",
   kind: "components",
-  p: {"ico":["🧰","🔨","🪚"],"tg":"🧰"},
+  p: { ico: ["🧰", "🔨", "🪚"], tg: "🧰" },
   insp: "Experimental Emergency Teleportation",
 });
 DAYEN[23] = {
@@ -21,5 +21,5 @@ DAYHELP[23] = [
   "Dimensione del gruppo del numero più basso",
   "Size of the lowest number's group",
   "Numero di gruppi",
-  "Number of groups"
+  "Number of groups",
 ];

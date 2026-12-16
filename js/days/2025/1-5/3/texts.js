@@ -4,7 +4,7 @@ registerDay(3, {
   d: "Le batterie dell'atrio sono numeri binari da leggere per colonne. Ogni riga è un numero binario. <b>P1:</b> in ogni colonna il bit più comune forma <i>gamma</i>, il meno comune <i>epsilon</i>: moltiplicali. <b>P2:</b> filtra le righe colonna per colonna tenendo il bit più comune (parità = 1) per <i>ossigeno</i> e il meno comune (parità = 0) per <i>CO₂</i>: moltiplicali.",
   ex: "00100\n11110\n10110\n10111\n10101\n01111\n00111\n11100\n10000\n11001\n00010\n01010",
   kind: "bits",
-  p: {"ico":["🔬","🧪","⚗️"],"tg":"🔬"},
+  p: { ico: ["🔬", "🧪", "⚗️"], tg: "🔬" },
   insp: "Lobby",
 });
 DAYEN[3] = {
@@ -21,5 +21,5 @@ DAYHELP[3] = [
   "Gamma × epsilon",
   "Gamma × epsilon",
   "Ossigeno × CO₂",
-  "Oxygen × CO₂"
+  "Oxygen × CO₂",
 ];

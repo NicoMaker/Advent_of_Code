@@ -4,7 +4,7 @@ registerDay(21, {
   d: "Un registro di conversione mostra i valori minimo e massimo di ogni riga. <b>P1:</b> per ogni riga calcola massimo − minimo e somma le righe. <b>P2:</b> per ogni riga trova i due numeri uno divisibile per l'altro e somma i quozienti.",
   ex: "5 9 2 8\n9 4 7 3\n3 8 6 5",
   kind: "spread",
-  p: {"ico":["🔨","🪚","🧰"],"tg":"🔨"},
+  p: { ico: ["🔨", "🪚", "🧰"], tg: "🔨" },
   insp: "Chronal Conversion",
 });
 DAYEN[21] = {
@@ -21,5 +21,5 @@ DAYHELP[21] = [
   "Somma degli scarti",
   "Sum of the spreads",
   "Somma dei quozienti",
-  "Sum of the quotients"
+  "Sum of the quotients",
 ];

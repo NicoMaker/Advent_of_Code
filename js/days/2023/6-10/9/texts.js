@@ -4,7 +4,7 @@ registerDay(9, {
   d: "Le misure dell'oasi vanno previste con le differenze successive. Ogni riga è una sequenza di misure. Calcola le differenze tra numeri vicini, ripeti fino a ottenere tutti zeri, poi risali. <b>P1:</b> somma dei valori successivi previsti. <b>P2:</b> somma dei valori precedenti previsti.",
   ex: "0 3 6 9 12 15\n1 3 6 10 15 21\n10 13 16 21 30 45",
   kind: "extrap",
-  p: {"ico":["💡","🏘️","🕯️"],"tg":"💡"},
+  p: { ico: ["💡", "🏘️", "🕯️"], tg: "💡" },
   insp: "Mirage Maintenance",
 });
 DAYEN[9] = {
@@ -21,5 +21,5 @@ DAYHELP[9] = [
   "Somma dei valori successivi",
   "Sum of next values",
   "Somma dei valori precedenti",
-  "Sum of previous values"
+  "Sum of previous values",
 ];

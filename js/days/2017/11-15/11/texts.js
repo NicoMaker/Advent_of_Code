@@ -4,7 +4,7 @@ registerDay(11, {
   d: "Una sonda segue istruzioni di rotta e deve sapere a che distanza finisce. Il sommergibile riceve ordini <code>forward</code>, <code>down</code>, <code>up</code>. <b>P1:</b> down/up cambiano la profondità: moltiplica avanzamento × profondità. <b>P2:</b> down/up cambiano l'inclinazione e forward scende di inclinazione × passi: stesso prodotto.",
   ex: "forward 3\ndown 4\nforward 6\nup 2\nforward 1",
   kind: "dive",
-  p: {"ico":["🔩","⚙️","🔧"],"tg":"🔩"},
+  p: { ico: ["🔩", "⚙️", "🔧"], tg: "🔩" },
   insp: "Hex Ed",
 });
 DAYEN[11] = {
@@ -21,5 +21,5 @@ DAYHELP[11] = [
   "Avanzamento × profondità",
   "Position × depth",
   "Con l'inclinazione",
-  "With aim"
+  "With aim",
 ];

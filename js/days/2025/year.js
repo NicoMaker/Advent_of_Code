@@ -7,8 +7,18 @@ registerYear(2025, {
     en: "Explore the workshop, gather clues, and discover what happened.",
   },
   titles: [
-    "Secret Entrance","Gift Shop","Lobby","Printing Department","Cafeteria","Trash Compactor",
-    "Laboratories","Playground","Movie Theater","Factory","Reactor","Christmas Tree Farm",
+    "Secret Entrance",
+    "Gift Shop",
+    "Lobby",
+    "Printing Department",
+    "Cafeteria",
+    "Trash Compactor",
+    "Laboratories",
+    "Playground",
+    "Movie Theater",
+    "Factory",
+    "Reactor",
+    "Christmas Tree Farm",
   ],
   extraDays: [
     {

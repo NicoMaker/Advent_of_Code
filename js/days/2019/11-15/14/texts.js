@@ -4,7 +4,7 @@ registerDay(14, {
   d: "Ogni reazione chimica ha ingredienti: confronta il massimo e il minimo. <b>P1:</b> per ogni riga calcola massimo − minimo e somma le righe. <b>P2:</b> per ogni riga trova i due numeri uno divisibile per l'altro e somma i quozienti.",
   ex: "5 1 9 5\n7 5 3\n2 4 6 8",
   kind: "spread",
-  p: {"ico":["🪐","🚀","🛰️"],"tg":"🪐"},
+  p: { ico: ["🪐", "🚀", "🛰️"], tg: "🪐" },
   insp: "Space Stoichiometry",
 });
 DAYEN[14] = {
@@ -21,5 +21,5 @@ DAYHELP[14] = [
   "Somma degli scarti",
   "Sum of the spreads",
   "Somma dei quozienti",
-  "Sum of the quotients"
+  "Sum of the quotients",
 ];

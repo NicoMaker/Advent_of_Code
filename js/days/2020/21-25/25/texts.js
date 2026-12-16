@@ -4,7 +4,7 @@ registerDay(25, {
   d: "La cassaforte si apre girando una ghiera: conta i passaggi sullo zero. Un quadrante ha i numeri da 0 a 39 in cerchio e parte da 7. Ogni riga lo gira a sinistra (<code>L</code>) o a destra (<code>R</code>) di un certo numero di scatti. <b>P1:</b> quante volte il quadrante si <i>ferma</i> su 0 dopo una rotazione. <b>P2:</b> quante volte passa da 0 in totale, anche durante le rotazioni.",
   ex: "R10\nL60\nR50\nL100",
   kind: "dial",
-  p: {"size":40,"start":7,"ico":["🚚","🗃️","📦"],"tg":"🚚"},
+  p: { size: 40, start: 7, ico: ["🚚", "🗃️", "📦"], tg: "🚚" },
   insp: "Combo Breaker",
 });
 DAYEN[25] = {
@@ -21,5 +21,5 @@ DAYHELP[25] = [
   "Fermate su 0",
   "Stops on 0",
   "Passaggi da 0",
-  "Passes through 0"
+  "Passes through 0",
 ];

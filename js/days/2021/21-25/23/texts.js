@@ -4,7 +4,7 @@ registerDay(23, {
   d: "Gli anfipodi si spostano nel corridoio seguendo mosse in fila. Una corda di nodi: la testa si muove (R destra, L sinistra, U su, D giù) e ogni nodo segue quello davanti se si allontana di più di una casella (anche in diagonale). <b>P1:</b> quante caselle diverse tocca l'ultimo nodo con una corda di 2 nodi. <b>P2:</b> con 7 nodi.",
   ex: "R 5\nU 8\nL 8\nD 3\nR 17\nD 10\nL 25\nU 20",
   kind: "rope",
-  p: {"k1":2,"k2":7,"ico":["🏭","🧸","🪀"],"tg":"🏭"},
+  p: { k1: 2, k2: 7, ico: ["🏭", "🧸", "🪀"], tg: "🏭" },
   insp: "Amphipod",
 });
 DAYEN[23] = {
@@ -21,5 +21,5 @@ DAYHELP[23] = [
   "Caselle toccate (corda corta)",
   "Cells touched (short rope)",
   "Caselle toccate (corda lunga)",
-  "Cells touched (long rope)"
+  "Cells touched (long rope)",
 ];

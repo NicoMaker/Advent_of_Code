@@ -4,7 +4,7 @@ registerDay(16, {
   d: "I pacchetti arrivano come bit: leggili colonna per colonna. Ogni riga è un numero binario. <b>P1:</b> in ogni colonna il bit più comune forma <i>gamma</i>, il meno comune <i>epsilon</i>: moltiplicali. <b>P2:</b> filtra le righe colonna per colonna tenendo il bit più comune (parità = 1) per <i>ossigeno</i> e il meno comune (parità = 0) per <i>CO₂</i>: moltiplicali.",
   ex: "101\n110\n011\n111\n100",
   kind: "bits",
-  p: {"ico":["🪀","🏭","🧸"],"tg":"🪀"},
+  p: { ico: ["🪀", "🏭", "🧸"], tg: "🪀" },
   insp: "Packet Decoder",
 });
 DAYEN[16] = {
@@ -21,5 +21,5 @@ DAYHELP[16] = [
   "Gamma × epsilon",
   "Gamma × epsilon",
   "Ossigeno × CO₂",
-  "Oxygen × CO₂"
+  "Oxygen × CO₂",
 ];

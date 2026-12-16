@@ -4,7 +4,7 @@ registerDay(20, {
   d: "I pezzi del puzzle sono tessere di lettere: trova le combinazioni. Una griglia di lettere. <b>P1:</b> quante volte compare <code>XMAS</code>, in orizzontale, verticale o diagonale, anche al contrario. <b>P2:</b> quante volte due <code>MAS</code> si incrociano a forma di X (in diagonale, in qualunque verso) con la <code>A</code> al centro.",
   ex: "MMMSXXMASM\nMSAMXMSMSA\nAMXSXMAAMM\nMSAMASMSMX\nXMASAMXAMM\nXXAMMXXAMA\nSMSMSASXSS\nSAXAMASAAA\nMAMMMXMMMM\nMXMXAXMASX",
   kind: "xmas",
-  p: {"ico":["🗃️","📦","🚚"],"tg":"🗃️"},
+  p: { ico: ["🗃️", "📦", "🚚"], tg: "🗃️" },
   insp: "Jurassic Jigsaw",
 });
 DAYEN[20] = {
@@ -21,5 +21,5 @@ DAYHELP[20] = [
   "Quanti XMAS",
   "How many XMAS",
   "Quante X di MAS",
-  "How many X-shaped MAS"
+  "How many X-shaped MAS",
 ];

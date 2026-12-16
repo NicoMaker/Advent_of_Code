@@ -4,7 +4,7 @@ registerDay(7, {
   d: "Il dispositivo è pieno: somma le cartelle piccole e trova quale cancellare. Ogni riga è un file: <code>cartella/sottocartella/nome dimensione</code>. La dimensione di una cartella include tutto ciò che contiene. <b>P1:</b> somma le dimensioni delle cartelle (la radice esclusa) che non superano 100. <b>P2:</b> il disco può contenere al massimo 200: dimensione della cartella più piccola da cancellare per rientrare nel limite.",
   ex: "a/x.txt 40\na/b/y.txt 30\na/b/z.txt 50\nc/w.txt 120\nv.txt 10",
   kind: "files",
-  p: {"lim":100,"keep":200,"ico":["🧭","⛺","❄️"],"tg":"🧭"},
+  p: { lim: 100, keep: 200, ico: ["🧭", "⛺", "❄️"], tg: "🧭" },
   insp: "No Space Left On Device",
 });
 DAYEN[7] = {
@@ -21,5 +21,5 @@ DAYHELP[7] = [
   "Somma delle cartelle piccole",
   "Sum of small folders",
   "Cartella da cancellare",
-  "Folder to delete"
+  "Folder to delete",
 ];

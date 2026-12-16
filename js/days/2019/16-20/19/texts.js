@@ -4,7 +4,7 @@ registerDay(19, {
   d: "Il raggio traente copre una zona della mappa: conta le caselle e le regioni. Una mappa con caselle piene (<code>#</code>) e vuote. <b>P1:</b> quante caselle sono piene. <b>P2:</b> quante <i>regioni</i> ci sono, cioè gruppi di caselle piene collegate in su, giù, sinistra o destra.",
   ex: "##.##\n#..#.\n..#..\n#.###",
   kind: "regions",
-  p: {"ico":["🛰️","🪐","🚀"],"tg":"🛰️"},
+  p: { ico: ["🛰️", "🪐", "🚀"], tg: "🛰️" },
   insp: "Tractor Beam",
 });
 DAYEN[19] = {
@@ -21,5 +21,5 @@ DAYHELP[19] = [
   "Caselle piene",
   "Filled cells",
   "Regioni",
-  "Regions"
+  "Regions",
 ];

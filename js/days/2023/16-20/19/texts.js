@@ -4,7 +4,7 @@ registerDay(19, {
   d: "Le parti del villaggio coprono intervalli di valori. Ogni riga è un intervallo di numeri interi, estremi compresi (inizio e fine). <b>P1:</b> quanti numeri interi diversi sono coperti da almeno un intervallo. <b>P2:</b> quanti intervalli si sovrappongono al massimo nello stesso punto.",
   ex: "1 4\n3 6\n8 9",
   kind: "intervals",
-  p: {"ico":["🏘️","🕯️","💡"],"tg":"🏘️"},
+  p: { ico: ["🏘️", "🕯️", "💡"], tg: "🏘️" },
   insp: "Aplenty",
 });
 DAYEN[19] = {
@@ -21,5 +21,5 @@ DAYHELP[19] = [
   "Numeri coperti",
   "Numbers covered",
   "Massima sovrapposizione",
-  "Maximum overlap"
+  "Maximum overlap",
 ];

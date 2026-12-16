@@ -1,6 +1,11 @@
 /* Giorno 16 — calcolo delle due risposte */
 (() => {
-  const N4 = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+  const N4 = [
+    [1, 0],
+    [-1, 0],
+    [0, 1],
+    [0, -1],
+  ];
   /* ricerca in ampiezza: stato = (casella, muri sfondati) */
   const bfs = (g, smash) => {
     const H = g.length,

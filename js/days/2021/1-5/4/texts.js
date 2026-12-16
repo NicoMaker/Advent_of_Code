@@ -4,7 +4,7 @@ registerDay(4, {
   d: "Il calamaro gioca a tombola: ogni scheda ha numeri vincenti. Ogni carta ha numeri vincenti e numeri tuoi. <b>P1:</b> la carta vale 1 punto per la prima corrispondenza e raddoppia a ogni altra: somma i punti. <b>P2:</b> ogni corrispondenza vince una copia delle carte successive: quante carte hai alla fine.",
   ex: "41 48 83 86 17 | 83 86 6 31 17 9 48 53\n13 32 20 16 61 | 61 30 68 82 17 32 24 19\n1 21 53 59 44 | 69 82 63 72 16 21 14 1\n41 92 73 84 69 | 59 84 76 51 58 5 54 83",
   kind: "scratch",
-  p: {"ico":["🪀","🏭","🧸"],"tg":"🪀"},
+  p: { ico: ["🪀", "🏭", "🧸"], tg: "🪀" },
   insp: "Giant Squid",
 });
 DAYEN[4] = {
@@ -21,5 +21,5 @@ DAYHELP[4] = [
   "Punti totali",
   "Total points",
   "Carte totali",
-  "Total cards"
+  "Total cards",
 ];

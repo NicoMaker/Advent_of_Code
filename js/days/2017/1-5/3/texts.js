@@ -4,7 +4,7 @@ registerDay(3, {
   d: "I nastri della macchina sono avvolti a spirale attorno a un perno centrale. I numeri vengono scritti a spirale quadrata, dal centro (1) verso l'esterno. <b>P1:</b> distanza di Manhattan del numero dal centro. <b>P2:</b> riscrivi la spirale sommando i vicini già scritti: primo valore maggiore del numero.",
   ex: "1024",
   kind: "spiral",
-  p: {"ico":["⚙️","🔧","🔩"],"tg":"⚙️"},
+  p: { ico: ["⚙️", "🔧", "🔩"], tg: "⚙️" },
   insp: "Spiral Memory",
 });
 DAYEN[3] = {
@@ -21,5 +21,5 @@ DAYHELP[3] = [
   "Distanza dal centro",
   "Distance from the center",
   "Primo valore più grande",
-  "First larger value"
+  "First larger value",
 ];

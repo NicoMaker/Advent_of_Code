@@ -4,7 +4,7 @@ registerDay(11, {
   d: "Le galassie sono punti da collegare: conta cavi e gruppi. Ogni riga è la posizione (x, y) di una lampadina da collegare con un cavo. Si collegano le coppie dalla più vicina alla più lontana. <b>P1:</b> dopo le prime 3 coppie considerate, moltiplica le dimensioni dei tre gruppi più grandi. <b>P2:</b> continua finché tutte le lampadine formano un gruppo solo: moltiplica le coordinate x delle due lampadine dell'ultimo cavo.",
   ex: "0 0\n3 0\n0 4\n10 10",
   kind: "mst",
-  p: {"k":3,"ico":["🕯️","💡","🏘️"],"tg":"🕯️"},
+  p: { k: 3, ico: ["🕯️", "💡", "🏘️"], tg: "🕯️" },
   insp: "Cosmic Expansion",
 });
 DAYEN[11] = {
@@ -21,5 +21,5 @@ DAYHELP[11] = [
   "Prodotto dei 3 gruppi maggiori",
   "Product of the 3 largest groups",
   "Prodotto delle x dell'ultimo cavo",
-  "Product of the last cable's x values"
+  "Product of the last cable's x values",
 ];

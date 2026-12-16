@@ -4,7 +4,7 @@ registerDay(18, {
   d: "Il freddo ha interrotto il circuito delle luci. Usa gli indizi sui collegamenti per riaccendere tutte le lampade. Ogni riga collega due numeri (due stanze, due lampade, due paesi). I collegamenti funzionano nei due sensi. <b>P1:</b> quanti numeri sono collegati (direttamente o no) al numero più basso. <b>P2:</b> in quanti gruppi separati si dividono tutti i numeri.",
   ex: "1 2\n2 3\n4 5\n6 6",
   kind: "components",
-  p: {"ico":["🔬","🧪","⚗️"],"tg":"🔬"},
+  p: { ico: ["🔬", "🧪", "⚗️"], tg: "🔬" },
   extra: true,
 });
 DAYEN[18] = {
@@ -21,5 +21,5 @@ DAYHELP[18] = [
   "Dimensione del gruppo del numero più basso",
   "Size of the lowest number's group",
   "Numero di gruppi",
-  "Number of groups"
+  "Number of groups",
 ];

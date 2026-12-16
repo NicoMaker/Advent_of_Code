@@ -4,7 +4,7 @@ registerDay(25, {
   d: "Punti nello spazio si raccolgono in rettangoli di costellazioni. Ogni riga è una piastrella rossa (x, y) sul pavimento. Un tappeto rettangolare ha due piastrelle rosse come angoli opposti e copre anche le caselle di bordo. <b>P1:</b> area massima di un tappeto. <b>P2:</b> area massima di un tappeto che non ha altre piastrelle rosse strettamente al suo interno.",
   ex: "1 1\n5 1\n5 4\n1 4\n3 2",
   kind: "rect",
-  p: {"ico":["🪚","🧰","🔨"],"tg":"🪚"},
+  p: { ico: ["🪚", "🧰", "🔨"], tg: "🪚" },
   insp: "Four-Dimensional Adventure",
 });
 DAYEN[25] = {
@@ -21,5 +21,5 @@ DAYHELP[25] = [
   "Area massima",
   "Largest area",
   "Area massima senza piastrelle dentro",
-  "Largest area with no tiles inside"
+  "Largest area with no tiles inside",
 ];

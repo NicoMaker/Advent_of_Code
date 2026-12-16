@@ -4,7 +4,7 @@ registerDay(2, {
   d: "Il sommergibile giocattolo riceve ordini di avanzamento, discesa e risalita. Il sommergibile riceve ordini <code>forward</code>, <code>down</code>, <code>up</code>. <b>P1:</b> down/up cambiano la profondità: moltiplica avanzamento × profondità. <b>P2:</b> down/up cambiano l'inclinazione e forward scende di inclinazione × passi: stesso prodotto.",
   ex: "forward 5\ndown 5\nforward 8\nup 3\ndown 8\nforward 2",
   kind: "dive",
-  p: {"ico":["🏭","🧸","🪀"],"tg":"🏭"},
+  p: { ico: ["🏭", "🧸", "🪀"], tg: "🏭" },
   insp: "Dive!",
 });
 DAYEN[2] = {
@@ -21,5 +21,5 @@ DAYHELP[2] = [
   "Avanzamento × profondità",
   "Position × depth",
   "Con l'inclinazione",
-  "With aim"
+  "With aim",
 ];

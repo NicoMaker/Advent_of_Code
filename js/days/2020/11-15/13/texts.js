@@ -4,7 +4,7 @@ registerDay(13, {
   d: "Le navette partono a orari diversi: trova quanti modi hai per arrivare in tempo. Ogni gara ha un tempo e un record di distanza. Tieni premuto il pulsante h millisecondi: la barca poi corre h mm/ms per il tempo che resta. <b>P1:</b> moltiplica il numero di modi per battere il record in ogni gara. <b>P2:</b> unisci tutti i tempi in un unico numero (e le distanze) e conta i modi.",
   ex: "10 25\n20 60",
   kind: "race",
-  p: {"ico":["🚚","🗃️","📦"],"tg":"🚚"},
+  p: { ico: ["🚚", "🗃️", "📦"], tg: "🚚" },
   insp: "Shuttle Search",
 });
 DAYEN[13] = {
@@ -21,5 +21,5 @@ DAYHELP[13] = [
   "Prodotto dei modi",
   "Product of ways",
   "Modi nella gara unica",
-  "Ways in the single race"
+  "Ways in the single race",
 ];

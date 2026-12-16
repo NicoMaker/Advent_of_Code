@@ -4,7 +4,7 @@ registerDay(1, {
   d: "Ogni modulo del razzo ha bisogno di carburante: trova il punto che costa meno. Ogni slitta deve fermarsi sulla stessa posizione. <b>P1:</b> ogni passo costa 1: carburante minimo totale. <b>P2:</b> il passo n costa n (1, 2, 3…): carburante minimo totale.",
   ex: "16\n1\n2\n0\n4\n2\n7\n1\n2\n14",
   kind: "fuel",
-  p: {"ico":["🛰️","🪐","🚀"],"tg":"🛰️"},
+  p: { ico: ["🛰️", "🪐", "🚀"], tg: "🛰️" },
   insp: "The Tyranny of the Rocket Equation",
 });
 DAYEN[1] = {
@@ -21,5 +21,5 @@ DAYHELP[1] = [
   "Carburante minimo",
   "Minimum fuel",
   "Carburante minimo (costo crescente)",
-  "Minimum fuel (growing cost)"
+  "Minimum fuel (growing cost)",
 ];

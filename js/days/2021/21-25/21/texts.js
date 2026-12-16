@@ -4,7 +4,7 @@ registerDay(21, {
   d: "Due giocatori sfidano i dadi di Dirac: calcola i punteggi dei round. Ogni round: la mossa dell'avversario (A sasso, B carta, C forbice) e la tua risposta X/Y/Z. Punti: 1/2/3 per sasso/carta/forbice + 0 sconfitta, 3 pareggio, 6 vittoria. <b>P1:</b> X, Y, Z sono le tue mosse (sasso, carta, forbice). <b>P2:</b> X, Y, Z sono l'esito voluto (perdere, pareggiare, vincere).",
   ex: "A X\nA Y\nB Z\nC Y",
   kind: "rps",
-  p: {"ico":["🧸","🪀","🏭"],"tg":"🧸"},
+  p: { ico: ["🧸", "🪀", "🏭"], tg: "🧸" },
   insp: "Dirac Dice",
 });
 DAYEN[21] = {
@@ -21,5 +21,5 @@ DAYHELP[21] = [
   "Punteggio con le mosse",
   "Score reading moves",
   "Punteggio con gli esiti",
-  "Score reading outcomes"
+  "Score reading outcomes",
 ];

@@ -4,7 +4,7 @@ registerDay(24, {
   d: "Gli insetti del pianeta nascono e muoiono secondo i vicini. Le luci di una griglia si accendono e spengono insieme. Una luce accesa resta accesa con 2 o 3 vicine accese (8 direzioni); una spenta si accende con esattamente 3. <b>P1:</b> luci accese dopo 4 passi. <b>P2:</b> dopo 7 passi, con i quattro angoli sempre accesi.",
   ex: ".#.#.#\n...##.\n#....#\n..#...\n#.#..#\n####..",
   kind: "life",
-  p: {"s1":4,"s2":7,"ico":["🚀","🛰️","🪐"],"tg":"🚀"},
+  p: { s1: 4, s2: 7, ico: ["🚀", "🛰️", "🪐"], tg: "🚀" },
   insp: "Planet of Discord",
 });
 DAYEN[24] = {
@@ -21,5 +21,5 @@ DAYHELP[24] = [
   "Luci accese",
   "Lights on",
   "Luci accese (angoli fissi)",
-  "Lights on (fixed corners)"
+  "Lights on (fixed corners)",
 ];

@@ -4,7 +4,7 @@ registerDay(1, {
   d: "Il lucchetto della macchina mostra una fila di cifre disposte in cerchio. <b>P1:</b> somma le cifre uguali alla cifra successiva (la lista è circolare). <b>P2:</b> somma le cifre uguali a quella dall'altra parte del cerchio.",
   ex: "1122",
   kind: "digits",
-  p: {"ico":["🔧","🔩","⚙️"],"tg":"🔧"},
+  p: { ico: ["🔧", "🔩", "⚙️"], tg: "🔧" },
   insp: "Inverse Captcha",
 });
 DAYEN[1] = {
@@ -21,5 +21,5 @@ DAYHELP[1] = [
   "Somma con la cifra successiva",
   "Sum with the next digit",
   "Somma con la cifra opposta",
-  "Sum with the opposite digit"
+  "Sum with the opposite digit",
 ];

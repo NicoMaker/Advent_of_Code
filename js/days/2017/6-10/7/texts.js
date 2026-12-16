@@ -4,7 +4,7 @@ registerDay(7, {
   d: "Nel circo ogni torre ha un peso: sommare le cartelle di torri rivela chi regge tutto. Ogni riga è un file: <code>cartella/sottocartella/nome dimensione</code>. La dimensione di una cartella include tutto ciò che contiene. <b>P1:</b> somma le dimensioni delle cartelle (la radice esclusa) che non superano 100. <b>P2:</b> il disco può contenere al massimo 200: dimensione della cartella più piccola da cancellare per rientrare nel limite.",
   ex: "docs/a.txt 15\ndocs/b/c.txt 70\nimg/d.png 200\nimg/e.png 90",
   kind: "files",
-  p: {"lim":100,"keep":200,"ico":["🔧","🔩","⚙️"],"tg":"🔧"},
+  p: { lim: 100, keep: 200, ico: ["🔧", "🔩", "⚙️"], tg: "🔧" },
   insp: "Recursive Circus",
 });
 DAYEN[7] = {
@@ -21,5 +21,5 @@ DAYHELP[7] = [
   "Somma delle cartelle piccole",
   "Sum of small folders",
   "Cartella da cancellare",
-  "Folder to delete"
+  "Folder to delete",
 ];

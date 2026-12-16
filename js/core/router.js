@@ -11,11 +11,7 @@ function route() {
     calendarMatch = /^#y(\d{4})$/.exec(location.hash),
     legacyMatch = /^#d(\d+)$/.exec(location.hash),
     n = dayMatch ? +dayMatch[2] : legacyMatch ? +legacyMatch[1] : null;
-  YEAR = dayMatch
-    ? +dayMatch[1]
-    : calendarMatch
-      ? +calendarMatch[1]
-      : 2026;
+  YEAR = dayMatch ? +dayMatch[1] : calendarMatch ? +calendarMatch[1] : 2026;
   const validYear = YEARS.includes(YEAR),
     count = YEAR_INFO[YEAR]?.dayCount ?? 25,
     app = document.getElementById("app"),

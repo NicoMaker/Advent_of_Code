@@ -4,7 +4,7 @@ registerDay(4, {
   d: "La password del contenitore è una fila di cifre con regole di ripetizione. <b>P1:</b> somma le cifre uguali alla cifra successiva (la lista è circolare). <b>P2:</b> somma le cifre uguali a quella dall'altra parte del cerchio.",
   ex: "12131415",
   kind: "digits",
-  p: {"ico":["🛰️","🪐","🚀"],"tg":"🛰️"},
+  p: { ico: ["🛰️", "🪐", "🚀"], tg: "🛰️" },
   insp: "Secure Container",
 });
 DAYEN[4] = {
@@ -21,5 +21,5 @@ DAYHELP[4] = [
   "Somma con la cifra successiva",
   "Sum with the next digit",
   "Somma con la cifra opposta",
-  "Sum with the opposite digit"
+  "Sum with the opposite digit",
 ];

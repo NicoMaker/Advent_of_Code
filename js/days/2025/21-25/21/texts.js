@@ -4,7 +4,7 @@ registerDay(21, {
   d: "La macchina della cioccolata deve raggiungere la temperatura giusta senza sprecare ingredienti. Interpreta le letture e calibra il riscaldatore. Una lista di misure. <b>P1:</b> quante volte una misura supera la precedente. <b>P2:</b> quante volte la somma di 3 misure consecutive supera la somma della finestra precedente.",
   ex: "5\n7\n6\n9\n12\n11\n15",
   kind: "window",
-  p: {"k":3,"ico":["🔬","🧪","⚗️"],"tg":"🔬"},
+  p: { k: 3, ico: ["🔬", "🧪", "⚗️"], tg: "🔬" },
   extra: true,
 });
 DAYEN[21] = {
@@ -21,5 +21,5 @@ DAYHELP[21] = [
   "Aumenti singoli",
   "Single increases",
   "Aumenti sulle finestre",
-  "Window increases"
+  "Window increases",
 ];

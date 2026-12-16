@@ -4,7 +4,7 @@ registerDay(21, {
   d: "Ogni riga elenca ingredienti: confronta il valore più alto e più basso. <b>P1:</b> per ogni riga calcola massimo − minimo e somma le righe. <b>P2:</b> per ogni riga trova i due numeri uno divisibile per l'altro e somma i quozienti.",
   ex: "12 3 7\n40 8 5 20\n6 9",
   kind: "spread",
-  p: {"ico":["📦","🚚","🗃️"],"tg":"📦"},
+  p: { ico: ["📦", "🚚", "🗃️"], tg: "📦" },
   insp: "Allergen Assessment",
 });
 DAYEN[21] = {
@@ -21,5 +21,5 @@ DAYHELP[21] = [
   "Somma degli scarti",
   "Sum of the spreads",
   "Somma dei quozienti",
-  "Sum of the quotients"
+  "Sum of the quotients",
 ];

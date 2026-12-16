@@ -4,7 +4,7 @@ registerDay(5, {
   d: "Una catena di lettere va scorsa finché compare la prima serie di segni distinti. Un segnale è una fila di lettere. <b>P1:</b> a quale posizione (contando da 1) finisce la prima serie di 4 lettere tutte diverse. <b>P2:</b> lo stesso con 8 lettere diverse.",
   ex: "bvwbjplbgvbhsrlpgdmjqwftvncz",
   kind: "marker",
-  p: {"k1":4,"k2":8,"ico":["🧰","🔨","🪚"],"tg":"🧰"},
+  p: { k1: 4, k2: 8, ico: ["🧰", "🔨", "🪚"], tg: "🧰" },
   insp: "Alchemical Reduction",
 });
 DAYEN[5] = {
@@ -21,5 +21,5 @@ DAYHELP[5] = [
   "Fine della prima serie",
   "End of the first run",
   "Fine della seconda serie",
-  "End of the second run"
+  "End of the second run",
 ];

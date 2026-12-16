@@ -4,7 +4,7 @@ registerDay(6, {
   d: "Le barche del villaggio gareggiano: quanti modi per battere il record? Ogni gara ha un tempo e un record di distanza. Tieni premuto il pulsante h millisecondi: la barca poi corre h mm/ms per il tempo che resta. <b>P1:</b> moltiplica il numero di modi per battere il record in ogni gara. <b>P2:</b> unisci tutti i tempi in un unico numero (e le distanze) e conta i modi.",
   ex: "7 9\n15 40\n30 200",
   kind: "race",
-  p: {"ico":["💡","🏘️","🕯️"],"tg":"💡"},
+  p: { ico: ["💡", "🏘️", "🕯️"], tg: "💡" },
   insp: "Wait For It",
 });
 DAYEN[6] = {
@@ -21,5 +21,5 @@ DAYHELP[6] = [
   "Prodotto dei modi",
   "Product of ways",
   "Modi nella gara unica",
-  "Ways in the single race"
+  "Ways in the single race",
 ];

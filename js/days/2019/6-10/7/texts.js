@@ -4,7 +4,7 @@ registerDay(7, {
   d: "Il segnale si amplifica giorno dopo giorno attraverso gli amplificatori. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 15 giorni. <b>P2:</b> dopo 70 giorni.",
   ex: "3\n4\n3\n1\n2",
   kind: "growth",
-  p: {"d1":15,"d2":70,"ico":["🛰️","🪐","🚀"],"tg":"🛰️"},
+  p: { d1: 15, d2: 70, ico: ["🛰️", "🪐", "🚀"], tg: "🛰️" },
   insp: "Amplification Circuit",
 });
 DAYEN[7] = {
@@ -21,5 +21,5 @@ DAYHELP[7] = [
   "Creature al giorno della Parte 1",
   "Creatures on the Part 1 day",
   "Creature al giorno della Parte 2",
-  "Creatures on the Part 2 day"
+  "Creatures on the Part 2 day",
 ];

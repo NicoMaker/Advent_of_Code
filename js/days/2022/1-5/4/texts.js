@@ -4,7 +4,7 @@ registerDay(4, {
   d: "Gli elfi puliscono il campo a turni: quanti turni si sovrappongono? Ogni riga assegna due turni (intervalli di numeri) a due elfi. <b>P1:</b> in quante coppie un turno è contenuto interamente nell'altro. <b>P2:</b> in quante coppie i turni si sovrappongono almeno in parte.",
   ex: "2-4 6-8\n2-3 4-5\n5-7 7-9\n2-8 3-7\n6-6 4-6\n2-6 4-8",
   kind: "overlap",
-  p: {"ico":["🧭","⛺","❄️"],"tg":"🧭"},
+  p: { ico: ["🧭", "⛺", "❄️"], tg: "🧭" },
   insp: "Camp Cleanup",
 });
 DAYEN[4] = {
@@ -21,5 +21,5 @@ DAYHELP[4] = [
   "Turni contenuti",
   "Contained shifts",
   "Turni sovrapposti",
-  "Overlapping shifts"
+  "Overlapping shifts",
 ];

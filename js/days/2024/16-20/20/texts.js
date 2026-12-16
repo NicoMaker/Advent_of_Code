@@ -4,7 +4,7 @@ registerDay(20, {
   d: "I robot corrono su un circuito: qual è il percorso più rapido? Mappa di altezze 0–9 con partenza <code>S</code> (altezza 0) e arrivo <code>E</code> (altezza 9). A ogni passo vai in una casella vicina al massimo 1 più in alto (scendere è libero). <b>P1:</b> passi minimi da S a E. <b>P2:</b> passi minimi partendo da una qualsiasi casella di altezza 0.",
   ex: "S12\n543\n678\n99E",
   kind: "hill",
-  p: {"ico":["🦌","✉️","📮"],"tg":"🦌"},
+  p: { ico: ["🦌", "✉️", "📮"], tg: "🦌" },
   insp: "Race Condition",
 });
 DAYEN[20] = {
@@ -21,5 +21,5 @@ DAYHELP[20] = [
   "Passi minimi da S",
   "Fewest steps from S",
   "Passi minimi da quota 0",
-  "Fewest steps from height 0"
+  "Fewest steps from height 0",
 ];

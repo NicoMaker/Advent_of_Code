@@ -4,7 +4,7 @@ registerDay(11, {
   d: "I sassi plutoniani si dividono a ogni battito. Ogni sasso ha un numero. A ogni battito: 0 diventa 1; un numero con cifre pari si divide a metà (le cifre di sinistra e di destra); altrimenti il numero è moltiplicato per 2024. <b>P1:</b> quanti sassi dopo 6 battiti. <b>P2:</b> dopo 25 battiti.",
   ex: "125\n17",
   kind: "stones",
-  p: {"n1":6,"n2":25,"ico":["🦌","✉️","📮"],"tg":"🦌"},
+  p: { n1: 6, n2: 25, ico: ["🦌", "✉️", "📮"], tg: "🦌" },
   insp: "Plutonian Pebbles",
 });
 DAYEN[11] = {
@@ -21,5 +21,5 @@ DAYHELP[11] = [
   "Sassi dopo i battiti della Parte 1",
   "Stones after the Part 1 blinks",
   "Sassi dopo i battiti della Parte 2",
-  "Stones after the Part 2 blinks"
+  "Stones after the Part 2 blinks",
 ];

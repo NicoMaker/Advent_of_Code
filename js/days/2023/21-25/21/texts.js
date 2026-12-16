@@ -4,7 +4,7 @@ registerDay(21, {
   d: "Il giardiniere conta le luci accese passo dopo passo. Le luci di una griglia si accendono e spengono insieme. Una luce accesa resta accesa con 2 o 3 vicine accese (8 direzioni); una spenta si accende con esattamente 3. <b>P1:</b> luci accese dopo 5 passi. <b>P2:</b> dopo 9 passi, con i quattro angoli sempre accesi.",
   ex: ".#.#.#\n...##.\n#....#\n..#...\n#.#..#\n####..",
   kind: "life",
-  p: {"s1":5,"s2":9,"ico":["💡","🏘️","🕯️"],"tg":"💡"},
+  p: { s1: 5, s2: 9, ico: ["💡", "🏘️", "🕯️"], tg: "💡" },
   insp: "Step Counter",
 });
 DAYEN[21] = {
@@ -21,5 +21,5 @@ DAYHELP[21] = [
   "Luci accese",
   "Lights on",
   "Luci accese (angoli fissi)",
-  "Lights on (fixed corners)"
+  "Lights on (fixed corners)",
 ];

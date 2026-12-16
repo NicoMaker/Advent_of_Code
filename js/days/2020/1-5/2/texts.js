@@ -4,7 +4,7 @@ registerDay(2, {
   d: "Le password del deposito seguono regole sui caratteri ripetuti. Ogni riga è una frase di parole. <b>P1:</b> quante righe non hanno parole ripetute. <b>P2:</b> quante righe non hanno nemmeno due parole che siano anagrammi.",
   ex: "abcde fghij\nabcde xyz ecdab\na ab abc abd abf abj\niiii oiii ooii oooi oooo\noiii ioii iioi iiio",
   kind: "words",
-  p: {"ico":["🗃️","📦","🚚"],"tg":"🗃️"},
+  p: { ico: ["🗃️", "📦", "🚚"], tg: "🗃️" },
   insp: "Password Philosophy",
 });
 DAYEN[2] = {
@@ -21,5 +21,5 @@ DAYHELP[2] = [
   "Righe senza ripetizioni",
   "Rows without repeats",
   "Righe senza anagrammi",
-  "Rows without anagrams"
+  "Rows without anagrams",
 ];

@@ -4,7 +4,7 @@ registerDay(17, {
   d: "Il crogiolo sposta lava tra punti bassi e bacini. Mappa di altezze (0–9). Un <i>punto basso</i> è più basso di tutti i vicini (su, giù, sinistra, destra). <b>P1:</b> somma (altezza + 1) di tutti i punti bassi. <b>P2:</b> un <i>bacino</i> è un gruppo di caselle collegate senza i 9: moltiplica le dimensioni dei tre bacini più grandi.",
   ex: "1234\n2993\n1239",
   kind: "basins",
-  p: {"ico":["🕯️","💡","🏘️"],"tg":"🕯️"},
+  p: { ico: ["🕯️", "💡", "🏘️"], tg: "🕯️" },
   insp: "Clumsy Crucible",
 });
 DAYEN[17] = {
@@ -21,5 +21,5 @@ DAYHELP[17] = [
   "Rischio totale dei punti bassi",
   "Total risk of low points",
   "Prodotto dei 3 bacini maggiori",
-  "Product of the 3 largest basins"
+  "Product of the 3 largest basins",
 ];

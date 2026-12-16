@@ -4,7 +4,7 @@ registerDay(14, {
   d: "La catena di polimeri cresce a ogni passo e viene firmata con un hash. <i>HASH</i> di un testo: parti da 0 e per ogni carattere somma il suo codice ASCII, moltiplica per 17 e prendi il resto della divisione per 256. <b>P1:</b> somma gli HASH di tutti i passi. <b>P2:</b> <code>etichetta=n</code> mette una lente di potenza n nella scatola HASH(etichetta) (sostituendola se c'è), <code>etichetta-</code> la toglie: somma (n. scatola + 1) × (posizione nella scatola) × potenza di ogni lente.",
   ex: "rn=1\ncm-\nqp=3\ncm=2\nqp-\npc=4\not=9\nab=5\npc-\npc=6\not=7",
   kind: "hash",
-  p: {"ico":["🏭","🧸","🪀"],"tg":"🏭"},
+  p: { ico: ["🏭", "🧸", "🪀"], tg: "🏭" },
   insp: "Extended Polymerization",
 });
 DAYEN[14] = {
@@ -21,5 +21,5 @@ DAYHELP[14] = [
   "Somma degli HASH",
   "Sum of the HASHes",
   "Potenza di focalizzazione",
-  "Focusing power"
+  "Focusing power",
 ];

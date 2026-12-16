@@ -4,7 +4,7 @@ registerDay(10, {
   d: "Il nastro viene annodato con un hash: i passi dicono come stringerlo. <i>HASH</i> di un testo: parti da 0 e per ogni carattere somma il suo codice ASCII, moltiplica per 17 e prendi il resto della divisione per 256. <b>P1:</b> somma gli HASH di tutti i passi. <b>P2:</b> <code>etichetta=n</code> mette una lente di potenza n nella scatola HASH(etichetta) (sostituendola se c'è), <code>etichetta-</code> la toglie: somma (n. scatola + 1) × (posizione nella scatola) × potenza di ogni lente.",
   ex: "ab=3\ncd=4\nab-\nab=8",
   kind: "hash",
-  p: {"ico":["🔧","🔩","⚙️"],"tg":"🔧"},
+  p: { ico: ["🔧", "🔩", "⚙️"], tg: "🔧" },
   insp: "Knot Hash",
 });
 DAYEN[10] = {
@@ -21,5 +21,5 @@ DAYHELP[10] = [
   "Somma degli HASH",
   "Sum of the HASHes",
   "Potenza di focalizzazione",
-  "Focusing power"
+  "Focusing power",
 ];

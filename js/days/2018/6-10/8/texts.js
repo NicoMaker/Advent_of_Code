@@ -4,7 +4,7 @@ registerDay(8, {
   d: "Un albero di numeri porta a una cima: conta partenze e percorsi. Mappa di altezze (0–9). Un <i>sentiero</i> parte da una casella 0 e sale di 1 a ogni passo (su, giù, sinistra, destra) fino a un 9. <b>P1:</b> il <i>punteggio</i> di una partenza è quanti 9 diversi raggiunge: somma i punteggi. <b>P2:</b> la <i>valutazione</i> è quanti sentieri distinti partono da lì: somma le valutazioni.",
   ex: "0123\n1234\n8765\n9876",
   kind: "trail",
-  p: {"ico":["🧰","🔨","🪚"],"tg":"🧰"},
+  p: { ico: ["🧰", "🔨", "🪚"], tg: "🧰" },
   insp: "Memory Maneuver",
 });
 DAYEN[8] = {
@@ -21,5 +21,5 @@ DAYHELP[8] = [
   "Somma dei punteggi",
   "Sum of scores",
   "Somma delle valutazioni",
-  "Sum of ratings"
+  "Sum of ratings",
 ];

@@ -4,7 +4,7 @@ registerDay(22, {
   d: "La mappa si segue con comandi di avanzamento e svolta. Il sommergibile riceve ordini <code>forward</code>, <code>down</code>, <code>up</code>. <b>P1:</b> down/up cambiano la profondità: moltiplica avanzamento × profondità. <b>P2:</b> down/up cambiano l'inclinazione e forward scende di inclinazione × passi: stesso prodotto.",
   ex: "forward 3\ndown 4\nforward 6\nup 2\nforward 1",
   kind: "dive",
-  p: {"ico":["🧭","⛺","❄️"],"tg":"🧭"},
+  p: { ico: ["🧭", "⛺", "❄️"], tg: "🧭" },
   insp: "Monkey Map",
 });
 DAYEN[22] = {
@@ -21,5 +21,5 @@ DAYHELP[22] = [
   "Avanzamento × profondità",
   "Position × depth",
   "Con l'inclinazione",
-  "With aim"
+  "With aim",
 ];

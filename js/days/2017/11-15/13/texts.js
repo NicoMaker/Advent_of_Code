@@ -4,7 +4,7 @@ registerDay(13, {
   d: "Gli scanner girano su un quadrante: servono gli istanti in cui tutti guardano lo zero. Un quadrante ha i numeri da 0 a 11 in cerchio e parte da 3. Ogni riga lo gira a sinistra (<code>L</code>) o a destra (<code>R</code>) di un certo numero di scatti. <b>P1:</b> quante volte il quadrante si <i>ferma</i> su 0 dopo una rotazione. <b>P2:</b> quante volte passa da 0 in totale, anche durante le rotazioni.",
   ex: "R10\nL60\nR50\nL100",
   kind: "dial",
-  p: {"size":12,"start":3,"ico":["🔧","🔩","⚙️"],"tg":"🔧"},
+  p: { size: 12, start: 3, ico: ["🔧", "🔩", "⚙️"], tg: "🔧" },
   insp: "Packet Scanners",
 });
 DAYEN[13] = {
@@ -21,5 +21,5 @@ DAYHELP[13] = [
   "Fermate su 0",
   "Stops on 0",
   "Passaggi da 0",
-  "Passes through 0"
+  "Passes through 0",
 ];

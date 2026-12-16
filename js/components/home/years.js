@@ -9,7 +9,13 @@ customElements.define(
           <p class="sub">${tr("chooseYear")}</p>
         </header>
         <div class="year-grid">
-          ${YEARS.slice().reverse().map((year) => `<button class="card year-card${year == current ? " current" : ""}" type="button" data-year="${year}"><span class="year-symbol" aria-hidden="true">${year == 2026 ? "✨" : "🎄"}</span><strong>${year}</strong><span class="year-name">${YEAR_INFO[year].name[LANG]}</span><span>${tr("enterYear")}</span></button>`).join("")}
+          ${YEARS.slice()
+            .reverse()
+            .map(
+              (year) =>
+                `<button class="card year-card${year == current ? " current" : ""}" type="button" data-year="${year}"><span class="year-symbol" aria-hidden="true">${year == 2026 ? "✨" : "🎄"}</span><strong>${year}</strong><span class="year-name">${YEAR_INFO[year].name[LANG]}</span><span>${tr("enterYear")}</span></button>`,
+            )
+            .join("")}
         </div>
         <aoc-links home></aoc-links>
       </section>`;

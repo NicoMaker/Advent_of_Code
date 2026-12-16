@@ -4,7 +4,7 @@ registerDay(8, {
   d: "Nel deserto ogni nodo porta ad altri due: conta i percorsi. Una mappa di luoghi collegati (<code>a-b</code>, si va nei due sensi) con un <code>start</code> e un <code>end</code>. I luoghi in minuscolo si possono visitare una volta sola, quelli in MAIUSCOLO quante volte vuoi. <b>P1:</b> quanti percorsi diversi vanno da start a end. <b>P2:</b> come prima, ma un solo luogo in minuscolo (non start/end) può essere visitato due volte.",
   ex: "start-x\nx-end\nstart-Y\nY-end",
   kind: "paths",
-  p: {"ico":["🕯️","💡","🏘️"],"tg":"🕯️"},
+  p: { ico: ["🕯️", "💡", "🏘️"], tg: "🕯️" },
   insp: "Haunted Wasteland",
 });
 DAYEN[8] = {
@@ -21,5 +21,5 @@ DAYHELP[8] = [
   "Percorsi diversi",
   "Different paths",
   "Percorsi con una visita doppia",
-  "Paths with one double visit"
+  "Paths with one double visit",
 ];

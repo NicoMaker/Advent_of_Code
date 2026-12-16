@@ -4,7 +4,7 @@ registerDay(4, {
   d: "I passaporti hanno campi richiesti e campi trovati: conta le corrispondenze. Ogni carta ha numeri vincenti e numeri tuoi. <b>P1:</b> la carta vale 1 punto per la prima corrispondenza e raddoppia a ogni altra: somma i punti. <b>P2:</b> ogni corrispondenza vince una copia delle carte successive: quante carte hai alla fine.",
   ex: "1 2 3 | 3 4 5\n9 8 | 1 2",
   kind: "scratch",
-  p: {"ico":["🚚","🗃️","📦"],"tg":"🚚"},
+  p: { ico: ["🚚", "🗃️", "📦"], tg: "🚚" },
   insp: "Passport Processing",
 });
 DAYEN[4] = {
@@ -21,5 +21,5 @@ DAYHELP[4] = [
   "Punti totali",
   "Total points",
   "Carte totali",
-  "Total cards"
+  "Total cards",
 ];

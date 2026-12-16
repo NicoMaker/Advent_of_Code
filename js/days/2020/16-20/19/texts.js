@@ -4,7 +4,7 @@ registerDay(19, {
   d: "I mostri scrivono messaggi con regole strane: somma i prodotti validi. Un messaggio rovinato contiene istruzioni <code>mul(a,b)</code> valide (solo numeri e senza spazi) mescolate a rumore. <b>P1:</b> somma tutti i prodotti a×b. <b>P2:</b> <code>don't()</code> disattiva le moltiplicazioni successive e <code>do()</code> le riattiva: somma solo quelle attive.",
   ex: "mul(3,3)don't()mul(5,5)do()mul(2,2)",
   kind: "mul",
-  p: {"ico":["🚚","🗃️","📦"],"tg":"🚚"},
+  p: { ico: ["🚚", "🗃️", "📦"], tg: "🚚" },
   insp: "Monster Messages",
 });
 DAYEN[19] = {
@@ -21,5 +21,5 @@ DAYHELP[19] = [
   "Somma di tutte le moltiplicazioni",
   "Sum of all multiplications",
   "Somma delle moltiplicazioni attive",
-  "Sum of the active multiplications"
+  "Sum of the active multiplications",
 ];

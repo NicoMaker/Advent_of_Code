@@ -6,6 +6,10 @@ const UI = {
     chooseYear: "Scegli un anno per entrare nel relativo calendario.",
     enterYear: "Apri il calendario",
     yearReady: "Calendario completo · tutti i {0} giorni sono disponibili",
+    yearsTitle: "Anni",
+    loading: "Carico i giorni dell'anno…",
+    inspired: "Versione originale ispirata a «{0}» di Advent of Code {1}.",
+    editDay: "Personalizza titolo e contesto",
     archiveTitle: "Giorno {0}",
     archiveDescription:
       "Scheda personalizzabile del {1} dicembre {0}. Apri il puzzle ufficiale oppure scegli un'icona per riconoscerlo nel calendario.",
@@ -91,6 +95,10 @@ const UI = {
     chooseYear: "Choose a year to open its calendar.",
     enterYear: "Open calendar",
     yearReady: "Full calendar · all {0} days are available",
+    yearsTitle: "Years",
+    loading: "Loading the days of the year…",
+    inspired: "Original version inspired by “{0}” from Advent of Code {1}.",
+    editDay: "Customize title and context",
     archiveTitle: "Day {0}",
     archiveDescription:
       "Customizable page for December {1}, {0}. Open the official puzzle or choose an icon to recognize it in the calendar.",

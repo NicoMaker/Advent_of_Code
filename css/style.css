@@ -40,7 +40,7 @@
 
 /* 5 · day: pagina di un giorno */
 @import url("./components/day/day.css");
-@import url("./components/day/archive-day.css");
+@import url("./components/day/day-edit.css");
 @import url("./components/day/statement.css");
 
 /* 6 · effects: atmosfera (cielo, neve, luci, aurora, scintille) */

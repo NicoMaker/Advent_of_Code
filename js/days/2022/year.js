@@ -9,7 +9,7 @@ registerYear(2022, {
     "Calorie Counting","Rock Paper Scissors","Rucksack Reorganization","Camp Cleanup","Supply Stacks",
     "Tuning Trouble","No Space Left On Device","Treetop Tree House","Rope Bridge","Cathode-Ray Tube",
     "Monkey in the Middle","Hill Climbing Algorithm","Distress Signal","Regolith Reservoir",
-    "Beacon Exclusion Zone","Proboscis Volcano","Pyroclastic Flow","Boiling Boulders","Not Enough Minerals",
+    "Beacon Exclusion Zone","Proboscis Volcanium","Pyroclastic Flow","Boiling Boulders","Not Enough Minerals",
     "Grove Positioning System","Monkey Math","Monkey Map","Unstable Diffusion","Blizzard Basin","Full of Hot Air",
   ],
 });

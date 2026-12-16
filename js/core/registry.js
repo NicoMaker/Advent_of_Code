@@ -1,5 +1,22 @@
 /* Registro dei giorni, stato e animazioni */
-const D = [];
+/* Ogni anno ha i suoi giorni. Durante il caricamento di un anno (LOAD_YEAR) i registri
+   scrivono in quell'anno; poi leggono/scrivono nell'anno aperto (YEAR). */
+let LOAD_YEAR = null;
+const ctxYear = () => LOAD_YEAR ?? YEAR;
+function byYear(init) {
+  const store = {},
+    bucket = () => (store[ctxYear()] ??= init());
+  return new Proxy(
+    {},
+    {
+      get: (_, k) => bucket()[k],
+      set: (_, k, v) => ((bucket()[k] = v), true),
+      has: (_, k) => k in bucket(),
+      deleteProperty: (_, k) => delete bucket()[k],
+    },
+  );
+}
+const D = byYear(() => []);
 const YEAR_INFO = {};
 
 function registerYear(year, info) {
@@ -7,7 +24,7 @@ function registerYear(year, info) {
 }
 
 // riempito dai file js/days/<anno>/<gruppo>/N/texts.js
-const DAYTEXT = {};
+const DAYTEXT = byYear(() => ({}));
 
 /* ogni file di un giorno (texts, solver, view) aggiunge i suoi pezzi alla stessa voce */
 function registerDay(n, def) {
@@ -21,7 +38,6 @@ const dayState = (n) => {
   const at = new Date(YEAR, 11, n);
   const count = YEAR_INFO[YEAR]?.dayCount ?? 25;
   if (n > count) return { at, s: "wait" };
-  if (YEAR < 2026) return { at, s: "ready" };
   return {
     at,
     s: n <= D.length ? "ready" : Date.now() >= +at ? "dev" : "wait",
@@ -77,7 +93,10 @@ function pop(el, v) {
 /* i dati inseriti restano salvati nel browser (un giorno alla volta) */
 const saved = (n) => {
   try {
-    return localStorage.getItem("aoc-data-" + n);
+    return (
+      localStorage.getItem(`aoc-data-${YEAR}-${n}`) ??
+      (YEAR == 2026 ? localStorage.getItem("aoc-data-" + n) : null)
+    );
   } catch (e) {
     return null;
   }
@@ -85,7 +104,7 @@ const saved = (n) => {
 const save = (n, t) => {
   try {
     t == null
-      ? localStorage.removeItem("aoc-data-" + n)
-      : localStorage.setItem("aoc-data-" + n, t);
+      ? localStorage.removeItem(`aoc-data-${YEAR}-${n}`)
+      : localStorage.setItem(`aoc-data-${YEAR}-${n}`, t);
   } catch (e) {}
 };

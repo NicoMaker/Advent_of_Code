@@ -8,7 +8,7 @@ registerYear(2025, {
   },
   titles: [
     "Secret Entrance","Gift Shop","Lobby","Printing Department","Cafeteria","Trash Compactor",
-    "Laboratories","Playground","Movie Theater","Reactor","Fallout","Christmas Tree Farm",
+    "Laboratories","Playground","Movie Theater","Factory","Reactor","Christmas Tree Farm",
   ],
   extraDays: [
     {

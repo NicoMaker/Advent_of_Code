@@ -1,0 +1,1 @@
+/* segnala la fine del caricamento dei giorni di un anno */

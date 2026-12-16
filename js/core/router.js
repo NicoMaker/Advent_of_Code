@@ -1,4 +1,11 @@
 /* router, navigazione e avvio */
+/* titolo della scheda: "Advent of Code · Anni" nella scelta dell'anno, con l'anno solo nelle pagine di un anno */
+function pageTitle(tag) {
+  return tag == "aoc-years"
+    ? `${tr("title")} · ${tr("yearsTitle")}`
+    : `${tr("title")} ${YEAR}`;
+}
+const DAYS_LOADED = new Set();
 function route() {
   const dayMatch = /^#y(\d{4})d(\d+)$/.exec(location.hash),
     calendarMatch = /^#y(\d{4})$/.exec(location.hash),
@@ -11,30 +18,34 @@ function route() {
       : 2026;
   const validYear = YEARS.includes(YEAR),
     count = YEAR_INFO[YEAR]?.dayCount ?? 25,
-    tag = !validYear
+    app = document.getElementById("app"),
+    isYears = !validYear || (n == null && !calendarMatch);
+  /* i giorni di un anno si caricano solo quando lo apri */
+  if (!isYears && !DAYS_LOADED.has(YEAR)) {
+    const y = YEAR;
+    document.title = `${tr("title")} ${y}`;
+    app.innerHTML = `<p class="note" role="status">❄️ ${tr("loading")}</p>`;
+    loadYearDays(y, () => {
+      DAYS_LOADED.add(y);
+      route();
+    });
+    return;
+  }
+  const tag = isYears
       ? "aoc-years"
-      : n == null
-        ? calendarMatch
-          ? "aoc-tree"
-          : "aoc-years"
-        : n < 1 || n > count
-          ? "aoc-tree"
-          : YEAR < 2026
-            ? "aoc-archive-day"
-            : n <= D.length
-              ? "aoc-day"
-              : "aoc-locked",
+      : n == null || n < 1 || n > count
+        ? "aoc-tree"
+        : n <= D.length
+          ? "aoc-day"
+          : "aoc-locked",
     e = document.createElement(tag);
-  document.title = `${tr("title")} ${YEAR}`;
-  if (tag == "aoc-day" || tag == "aoc-locked" || tag == "aoc-archive-day")
-    e.setAttribute("n", n);
-  if (tag == "aoc-years")
-    document.getElementById("app").style.setProperty("--dx", "0px");
-  if (tag == "aoc-tree")
-    document.getElementById("app").style.setProperty("--dx", "0px");
-  if (tag == "aoc-years") e.setAttribute("year", YEAR);
-  if (tag == "aoc-tree") e.setAttribute("year", YEAR);
-  document.getElementById("app").replaceChildren(e);
+  document.title = pageTitle(tag);
+  if (tag == "aoc-day" || tag == "aoc-locked") e.setAttribute("n", n);
+  if (tag == "aoc-years" || tag == "aoc-tree") {
+    app.style.setProperty("--dx", "0px");
+    e.setAttribute("year", YEAR);
+  }
+  app.replaceChildren(e);
 }
 function go(n) {
   const count = YEAR_INFO[YEAR]?.dayCount ?? 25;

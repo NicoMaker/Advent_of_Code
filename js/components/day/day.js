@@ -5,7 +5,11 @@ customElements.define(
     connectedCallback() {
       const n = (this.n = +this.getAttribute("n")),
         q = D[n - 1],
-        x = LANG == "en" ? DAYEN[n] : q,
+        base = LANG == "en" ? DAYEN[n] : q,
+        x = {
+          t: dayDetail(n, "title_" + LANG, base.t),
+          d: dayDetail(n, "description_" + LANG, base.d),
+        },
         ex = LANG == "en" && q.exen ? q.exen : q.ex,
         /* se i dati sono ancora l'esempio dell'altra lingua, mostra quello della lingua attuale (Roma a Milano ⇄ Rome to Milan) */
         text = [q.ex, q.exen].includes(DAYTEXT[n])
@@ -13,7 +17,7 @@ customElements.define(
           : (DAYTEXT[n] ?? saved(n) ?? ex),
         guide = DAYVIS[n]?.[LANG] ?? "";
       this.innerHTML = `<aoc-nav n="${n}"></aoc-nav>
-  <section class="card day-intro"><aoc-status n="${n}"></aoc-status><aoc-natale></aoc-natale><h2>🎁 ${tr("day")} ${n}: ${x.t}</h2><p>${x.d}</p><p class="note">${tr("orig")}</p><aoc-links n="${n}"></aoc-links>
+  <section class="card day-intro"><aoc-status n="${n}"></aoc-status><aoc-natale></aoc-natale><h2>${dayIcon(n)} ${tr("day")} ${n}: ${x.t}</h2><p>${x.d}</p><p class="note">${tr("orig")}</p><label class="icon-picker">${tr("chooseIcon", `${tr("day")} ${n}`)}<select aria-label="${tr("chooseIcon", `${tr("day")} ${n}`)}">${iconOptions(dayIcon(n))}</select></label><details class="day-edit-box"><summary class="note">✏️ ${tr("editDay")}</summary><form class="day-edit"><label>${tr("editTitle")}<input name="title" maxlength="80" required></label><label>${tr("editDescription")}<textarea name="description" rows="5" maxlength="1200" required></textarea></label><button class="btn" type="submit">${tr("saveDetails")}</button><span class="save-status" role="status" aria-live="polite"></span></form></details><aoc-links n="${n}"></aoc-links>
    <button class="back statement-open" type="button" aria-haspopup="dialog">📝 ${tr("summary")}</button>
    <dialog class="statement-dialog" aria-labelledby="statement-title">
     <form method="dialog"><button class="back statement-close" aria-label="${tr("close")}">×</button></form>
@@ -25,7 +29,7 @@ customElements.define(
     ${
       q.extra
         ? `<p class="note">✨ ${tr("extraDay")}</p>`
-        : `<p class="note">${tr("summaryNote")}</p>
+        : `<p class="note">${q.insp ? tr("inspired", q.insp, YEAR) + " " : ""}${tr("summaryNote")}</p>
     <a class="statement-link" href="https://adventofcode.com/${YEAR}/day/${n}" target="_blank" rel="noopener noreferrer">${tr("summaryLink")}</a>`
     }
    </dialog></section>
@@ -40,6 +44,22 @@ customElements.define(
         ta = $("textarea"),
         form = $("aoc-form"),
         statement = $("dialog.statement-dialog");
+      const ed = $(".day-edit");
+      ed.elements.title.value = x.t;
+      ed.elements.description.value = x.d;
+      ed.onsubmit = (event) => {
+        event.preventDefault();
+        const t = ed.elements.title.value.trim(),
+          de = ed.elements.description.value.trim();
+        if (!t || !de) return;
+        setDayDetail(n, "title_" + LANG, t);
+        setDayDetail(n, "description_" + LANG, de);
+        route();
+      };
+      $(".icon-picker select").onchange = (event) => {
+        setDayIcon(n, event.target.value);
+        route();
+      };
       $(".statement-open").onclick = () => statement.showModal();
       statement.addEventListener("click", (event) => {
         if (event.target === statement) statement.close();

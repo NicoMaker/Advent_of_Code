@@ -50,6 +50,9 @@ aoc-tree > .tree-legend {
   color: var(--mut);
   font-size: 0.9rem;
 }
+.year-back {
+  align-self: flex-start;
+}
 
 /* "Mancano X giorni a Natale" (Home e scheda del giorno) */
 aoc-natale {

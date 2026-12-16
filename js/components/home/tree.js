@@ -4,6 +4,25 @@ const TREE_TIERS = [
   [2, 3, 4],
   [5, 5],
 ];
+function treeTiers(count) {
+  if (count == 12) return [[1, 2, 3], [2, 2], [2]];
+  if (count < 25) {
+    const rows = [];
+    let left = count;
+    for (let t = 0; t < 3; t++) {
+      const tierCount = t == 2 ? left : Math.min(left, t == 0 ? 6 : 9);
+      const rowCount = Math.ceil(tierCount / 5);
+      rows.push(
+        Array.from({ length: rowCount }, (_, i) =>
+          i == rowCount - 1 ? tierCount - i * 5 : 5,
+        ).filter((size) => size > 0),
+      );
+      left -= tierCount;
+    }
+    return rows;
+  }
+  return TREE_TIERS;
+}
 /* sagoma da vero abete: rami a zig-zag sui lati e bordo inferiore a "frange" */
 function branchy(t) {
   const e = DECOR[t].edge,
@@ -45,8 +64,10 @@ customElements.define(
   class extends HTMLElement {
     connectedCallback() {
       let n = 1,
-        h = `<header class="hero"><h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr("pick", D.length, 25 - D.length)}</p>${D.length < 25 ? `<div class="nextbox">${tr("nextday")} ${D.length + 1} · <aoc-status n="${D.length + 1}"></aoc-status></div>` : ""}<aoc-natale home></aoc-natale><aoc-links home></aoc-links></header><div class="xtree"><div class="star">⭐</div>`;
-      TREE_TIERS.forEach((rows, t) => {
+        count = YEAR_INFO[YEAR]?.dayCount ?? 25,
+        tiers = treeTiers(count),
+        h = `<header class="hero"><button class="back year-back" type="button">← ${tr("years")}</button><h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr(D.length >= count ? "yearReady" : "pick", D.length, count - D.length)}</p>${D.length < count ? `<div class="nextbox">${tr("nextday")} ${D.length + 1} · <aoc-status n="${D.length + 1}"></aoc-status></div>` : ""}<aoc-natale home></aoc-natale><aoc-links home></aoc-links></header><div class="xtree"><div class="star">⭐</div>`;
+      tiers.forEach((rows, t) => {
         h += `<div class="tier t${t}"><aoc-decor t="${t}"></aoc-decor>`;
         for (const c of rows) {
           h += '<div class="row">';
@@ -62,6 +83,9 @@ customElements.define(
       this.querySelectorAll(".tier").forEach(
         (e, t) => (e.style.clipPath = branchy(t)),
       );
+      this.querySelector(".year-back").onclick = () => {
+        location.hash = "";
+      };
     }
   },
 );

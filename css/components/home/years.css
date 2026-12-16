@@ -1,0 +1,55 @@
+aoc-years {
+  display: block;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.year-picker {
+  display: grid;
+  gap: var(--sp-5);
+}
+.year-picker .hero {
+  padding: var(--sp-5) 0 0;
+}
+.year-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: var(--sp-3);
+}
+.year-card {
+  display: grid;
+  justify-items: center;
+  gap: var(--sp-2);
+  min-height: 145px;
+  color: var(--text);
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+.year-card:hover,
+.year-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: var(--gold);
+}
+.year-card.current {
+  border-color: var(--gold);
+  box-shadow: 0 0 18px #ffd16633;
+}
+.year-card strong {
+  font: 700 1.8rem var(--display, var(--font));
+}
+.year-card > span:last-child {
+  color: var(--mut);
+  font-size: 0.85rem;
+}
+.year-name {
+  color: var(--text);
+  font-size: 0.9rem;
+}
+.year-symbol {
+  font-size: 1.5rem;
+}
+.year-picker > .links {
+  justify-content: center;
+}

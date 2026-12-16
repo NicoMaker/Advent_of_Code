@@ -1,0 +1,64 @@
+.archive-page {
+  display: grid;
+  justify-items: center;
+  gap: var(--sp-3);
+  margin-top: var(--sp-5);
+}
+.archive-page h2 {
+  margin: 0;
+}
+.archive-page p {
+  max-width: 58ch;
+}
+.archive-editor {
+  display: grid;
+  gap: var(--sp-3);
+  width: min(100%, 560px);
+  text-align: left;
+}
+.archive-editor label {
+  display: grid;
+  gap: var(--sp-1);
+}
+.archive-editor input,
+.archive-editor textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  color: var(--text);
+  font: inherit;
+  border: 1px solid #ffffff30;
+  border-radius: 0.6rem;
+  background: #10251d;
+}
+.archive-editor textarea {
+  resize: vertical;
+}
+.save-status {
+  min-height: 1.4em;
+  color: var(--gold);
+}
+.icon-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-2);
+  color: var(--mut);
+}
+.icon-picker select {
+  min-width: 5rem;
+  padding: 0.45rem 0.7rem;
+  color: var(--text);
+  font: inherit;
+  border: 1px solid #ffffff30;
+  border-radius: 0.6rem;
+  background: #10251d;
+  cursor: pointer;
+}
+.archive-page .year-back {
+  align-self: center;
+}
+.day-emblem {
+  font-size: 2rem;
+  line-height: 1;
+}

@@ -1,0 +1,24 @@
+/* modulo per personalizzare titolo e contesto di un giorno */
+.day-edit {
+  display: grid;
+  gap: var(--sp-3);
+  width: min(100%, 560px);
+  text-align: left;
+}
+.day-edit label {
+  display: grid;
+  gap: var(--sp-1);
+}
+.day-edit input,
+.day-edit textarea {
+  width: 100%;
+  padding: 0.65rem 0.8rem;
+  color: var(--text);
+  font: inherit;
+  border: 1px solid #ffffff30;
+  border-radius: 0.6rem;
+  background: #10251d;
+}
+.day-edit textarea {
+  resize: vertical;
+}

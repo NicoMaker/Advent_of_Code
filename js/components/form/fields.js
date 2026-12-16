@@ -8,7 +8,11 @@ const mk = (tag, cls, txt) => {
 
 function loadIconPrefs(n) {
   try {
-    const prefs = JSON.parse(localStorage.getItem("aoc-icons-" + n) || "{}");
+    const prefs = JSON.parse(
+      localStorage.getItem(`aoc-icons-${YEAR}-${n}`) ||
+        (YEAR == 2026 ? localStorage.getItem("aoc-icons-" + n) : null) ||
+        "{}",
+    );
     return prefs && typeof prefs == "object" && !Array.isArray(prefs)
       ? prefs
       : {};
@@ -19,7 +23,10 @@ function loadIconPrefs(n) {
 
 function saveIconPrefs(form) {
   try {
-    localStorage.setItem("aoc-icons-" + form.n, JSON.stringify(form.iconPrefs));
+    localStorage.setItem(
+      `aoc-icons-${YEAR}-${form.n}`,
+      JSON.stringify(form.iconPrefs),
+    );
   } catch (e) {}
 }
 

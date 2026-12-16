@@ -11,9 +11,12 @@ customElements.define(
         this.innerHTML = `<div class="links">${a(AOC, "🌐 " + AOC)}</div>`;
         return;
       }
-      const puzzle = D[n - 1]?.extra
-        ? `<span class="note">✨ ${tr("extraDay")}</span>`
-        : a(AOC + YEAR + "/day/" + n, "📜 " + AOC + YEAR + "/day/" + n);
+      const puzzle =
+        D[n - 1]?.extra ||
+        n >
+          (YEAR_INFO[YEAR]?.officialDayCount ?? YEAR_INFO[YEAR]?.dayCount ?? 25)
+          ? `<span class="note">✨ ${tr("extraDay")}</span>`
+          : a(AOC + YEAR + "/day/" + n, "📜 " + AOC + YEAR + "/day/" + n);
       this.innerHTML = `<div class="links">${puzzle}</div>`;
     }
   },

@@ -1,7 +1,9 @@
-/* Registri dei testi per giorno: ogni giorno li riempie da days/<gruppo>/N/texts.js e form.js */
+/* Registri dei testi per giorno: si riempiono da data/days/<anno>.json */
 const DAYEN = byYear(() => ({})), // titolo e descrizione in inglese
   DAYVIS = byYear(() => ({})), // guida al grafico (it/en)
   DAYHELP = byYear(() => ({})); // aiuti e etichette dei risultati
+
+const FORM_EN = AOC_DATA["form-en"]; // data/form-en.json
 
 /* aggiunge testi all’interfaccia: addUI({ it: {...}, en: {...} }) */
 const addUI = (o) => {

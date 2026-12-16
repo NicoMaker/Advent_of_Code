@@ -1,0 +1,707 @@
+{
+  "days": {
+    "1": {
+      "t": "La scansione del sonar",
+      "d": "Il sonar della fabbrica misura la profondità del nastro trasportatore. Una lista di misure. <b>P1:</b> quante volte una misura supera la precedente. <b>P2:</b> quante volte la somma di 3 misure consecutive supera la somma della finestra precedente.",
+      "ex": "199\n200\n208\n210\n200\n207\n240\n269\n260\n263",
+      "kind": "window",
+      "p": {
+        "k": 3,
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Sonar Sweep",
+      "en": {
+        "t": "Sonar Sweep",
+        "d": "The factory sonar measures the depth of the conveyor belt. A list of readings. <b>P1:</b> how many times a reading exceeds the previous one. <b>P2:</b> how many times the sum of 3 consecutive readings exceeds the previous window's sum."
+      },
+      "vis": {
+        "it": "Linea azzurra: le misure; gialla tratteggiata: la somma mobile.",
+        "en": "Blue line: the readings; dashed yellow: the sliding sum."
+      },
+      "help": [
+        "Una misura per riga.",
+        "One reading per row.",
+        "Aumenti singoli",
+        "Single increases",
+        "Aumenti sulle finestre",
+        "Window increases"
+      ]
+    },
+    "2": {
+      "t": "Tuffati!",
+      "d": "Il sommergibile giocattolo riceve ordini di avanzamento, discesa e risalita. Il sommergibile riceve ordini <code>forward</code>, <code>down</code>, <code>up</code>. <b>P1:</b> down/up cambiano la profondità: moltiplica avanzamento × profondità. <b>P2:</b> down/up cambiano l'inclinazione e forward scende di inclinazione × passi: stesso prodotto.",
+      "ex": "forward 5\ndown 5\nforward 8\nup 3\ndown 8\nforward 2",
+      "kind": "dive",
+      "p": {
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Dive!",
+      "en": {
+        "t": "Dive!",
+        "d": "The toy submarine receives orders to move forward, dive and rise. The submarine gets orders <code>forward</code>, <code>down</code>, <code>up</code>. <b>P1:</b> down/up change depth: multiply horizontal position × depth. <b>P2:</b> down/up change the aim and forward dives by aim × steps: same product."
+      },
+      "vis": {
+        "it": "Giallo: percorso della Parte 1; azzurro tratteggiato: percorso con l'inclinazione (Parte 2).",
+        "en": "Yellow: Part 1 route; dashed blue: route with aim (Part 2)."
+      },
+      "help": [
+        "Una riga per ordine: scegli la direzione e di quanto.",
+        "One row per order: choose the direction and how much.",
+        "Avanzamento × profondità",
+        "Position × depth",
+        "Con l'inclinazione",
+        "With aim"
+      ]
+    },
+    "3": {
+      "t": "La diagnostica binaria",
+      "d": "Il rapporto di diagnosi è una pila di numeri binari da leggere per colonne. Ogni riga è un numero binario. <b>P1:</b> in ogni colonna il bit più comune forma <i>gamma</i>, il meno comune <i>epsilon</i>: moltiplicali. <b>P2:</b> filtra le righe colonna per colonna tenendo il bit più comune (parità = 1) per <i>ossigeno</i> e il meno comune (parità = 0) per <i>CO₂</i>: moltiplicali.",
+      "ex": "00100\n11110\n10110\n10111\n10101\n01111\n00111\n11100\n10000\n11001\n00010\n01010",
+      "kind": "bits",
+      "p": {
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Binary Diagnostic",
+      "en": {
+        "t": "Binary Diagnostic",
+        "d": "The diagnostic report is a stack of binary numbers to read column by column. Each row is a binary number. <b>P1:</b> in each column the most common bit builds <i>gamma</i>, the least common <i>epsilon</i>: multiply them. <b>P2:</b> filter rows column by column keeping the most common bit (tie = 1) for <i>oxygen</i> and the least common (tie = 0) for <i>CO₂</i>: multiply them."
+      },
+      "vis": {
+        "it": "Ogni colonna mostra quanti bit 1 ci sono: sopra metà delle righe vince l'1 per gamma.",
+        "en": "Each column shows how many 1 bits there are: above half of the rows, 1 wins for gamma."
+      },
+      "help": [
+        "Una riga per numero: scrivi solo 0 e 1.",
+        "One row per number: type only 0 and 1.",
+        "Gamma × epsilon",
+        "Gamma × epsilon",
+        "Ossigeno × CO₂",
+        "Oxygen × CO₂"
+      ]
+    },
+    "4": {
+      "t": "Il calamaro gigante",
+      "d": "Il calamaro gioca a tombola: ogni scheda ha numeri vincenti. Ogni carta ha numeri vincenti e numeri tuoi. <b>P1:</b> la carta vale 1 punto per la prima corrispondenza e raddoppia a ogni altra: somma i punti. <b>P2:</b> ogni corrispondenza vince una copia delle carte successive: quante carte hai alla fine.",
+      "ex": "41 48 83 86 17 | 83 86 6 31 17 9 48 53\n13 32 20 16 61 | 61 30 68 82 17 32 24 19\n1 21 53 59 44 | 69 82 63 72 16 21 14 1\n41 92 73 84 69 | 59 84 76 51 58 5 54 83",
+      "kind": "scratch",
+      "p": {
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Giant Squid",
+      "en": {
+        "t": "The Giant Squid",
+        "d": "The squid plays bingo: every card has winning numbers. Each card has winning numbers and your numbers. <b>P1:</b> a card is worth 1 point for the first match and doubles for each further match: add up the points. <b>P2:</b> each match wins a copy of the following cards: how many cards do you end up with."
+      },
+      "vis": {
+        "it": "Ogni colonna è il numero di corrispondenze di una carta.",
+        "en": "Each column is the number of matches of a card."
+      },
+      "help": [
+        "Una riga per carta: numeri vincenti, poi i tuoi.",
+        "One row per card: winning numbers, then yours.",
+        "Punti totali",
+        "Total points",
+        "Carte totali",
+        "Total cards"
+      ]
+    },
+    "5": {
+      "t": "Un'avventura idrotermale",
+      "d": "Le bocche idrotermali coprono intervalli: conta le sovrapposizioni. Ogni riga è un intervallo di numeri interi, estremi compresi (inizio e fine). <b>P1:</b> quanti numeri interi diversi sono coperti da almeno un intervallo. <b>P2:</b> quanti intervalli si sovrappongono al massimo nello stesso punto.",
+      "ex": "1 4\n3 6\n8 9",
+      "kind": "intervals",
+      "p": {
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Hydrothermal Venture",
+      "en": {
+        "t": "Hydrothermal Venture",
+        "d": "The hydrothermal vents cover ranges: count the overlaps. Each row is a range of whole numbers, ends included (start and end). <b>P1:</b> how many different whole numbers are covered by at least one range. <b>P2:</b> the largest number of ranges overlapping at the same point."
+      },
+      "vis": {
+        "it": "Ogni barra è un intervallo; la linea sotto conta quanti intervalli coprono ogni punto.",
+        "en": "Each bar is a range; the line below counts how many ranges cover each point."
+      },
+      "help": [
+        "Una riga per intervallo: dove inizia e dove finisce.",
+        "One row per range: where it starts and ends.",
+        "Numeri coperti",
+        "Numbers covered",
+        "Massima sovrapposizione",
+        "Maximum overlap"
+      ]
+    },
+    "6": {
+      "t": "I pesci lanterna",
+      "d": "I pesci lanterna si riproducono ogni giorno: conta quanti sono. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 18 giorni. <b>P2:</b> dopo 80 giorni.",
+      "ex": "3\n4\n3\n1\n2",
+      "kind": "growth",
+      "p": {
+        "d1": 18,
+        "d2": 80,
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Lanternfish",
+      "en": {
+        "t": "Lanternfish",
+        "d": "The lanternfish reproduce every day: count how many there are. Each creature has a timer (0–8). Every day it drops by 1; at 0 a new one is born with timer 8 and the parent restarts at 6. <b>P1:</b> how many creatures after 18 days. <b>P2:</b> after 80 days."
+      },
+      "vis": {
+        "it": "La curva è il numero di creature giorno dopo giorno: cresce sempre più in fretta.",
+        "en": "The curve is the number of creatures day by day: it grows faster and faster."
+      },
+      "help": [
+        "Un timer per riga (da 0 a 8).",
+        "One timer per row (0 to 8).",
+        "Creature al giorno della Parte 1",
+        "Creatures on the Part 1 day",
+        "Creature al giorno della Parte 2",
+        "Creatures on the Part 2 day"
+      ]
+    },
+    "7": {
+      "t": "Il tradimento delle balene",
+      "d": "Le sonde si allineano sulla stessa posizione e consumano carburante. Ogni slitta deve fermarsi sulla stessa posizione. <b>P1:</b> ogni passo costa 1: carburante minimo totale. <b>P2:</b> il passo n costa n (1, 2, 3…): carburante minimo totale.",
+      "ex": "16\n1\n2\n0\n4\n2\n7\n1\n2\n14",
+      "kind": "fuel",
+      "p": {
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "The Treachery of Whales",
+      "en": {
+        "t": "The Treachery of Whales",
+        "d": "The probes line up on the same position and burn fuel. Every sleigh must stop at the same position. <b>P1:</b> each step costs 1: minimum total fuel. <b>P2:</b> the n-th step costs n (1, 2, 3…): minimum total fuel."
+      },
+      "vis": {
+        "it": "Ogni punto è il costo totale se tutte si fermano lì; il minimo è la risposta.",
+        "en": "Each point is the total cost if everyone stops there; the minimum is the answer."
+      },
+      "help": [
+        "Una posizione per riga.",
+        "One position per row.",
+        "Carburante minimo",
+        "Minimum fuel",
+        "Carburante minimo (costo crescente)",
+        "Minimum fuel (growing cost)"
+      ]
+    },
+    "8": {
+      "t": "La ricerca a sette segmenti",
+      "d": "Un display a sette segmenti mostra lettere: trova la prima finestra senza ripetizioni. Un segnale è una fila di lettere. <b>P1:</b> a quale posizione (contando da 1) finisce la prima serie di 5 lettere tutte diverse. <b>P2:</b> lo stesso con 9 lettere diverse.",
+      "ex": "mjqjpqmgbljsphdztnvjfqwrcgsmlb",
+      "kind": "marker",
+      "p": {
+        "k1": 5,
+        "k2": 9,
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Seven Segment Search",
+      "en": {
+        "t": "Seven Segment Search",
+        "d": "A seven-segment display shows letters: find the first window with no repeats. A signal is a row of letters. <b>P1:</b> at which position (counting from 1) the first run of 5 all-different letters ends. <b>P2:</b> the same with 9 different letters."
+      },
+      "vis": {
+        "it": "La striscia gialla è la prima finestra senza lettere ripetute (Parte 1).",
+        "en": "The yellow strip is the first window with no repeated letters (Part 1)."
+      },
+      "help": [
+        "Scrivi o incolla le lettere del segnale.",
+        "Type or paste the signal letters.",
+        "Fine della prima serie",
+        "End of the first run",
+        "Fine della seconda serie",
+        "End of the second run"
+      ]
+    },
+    "9": {
+      "t": "Il bacino del fumo",
+      "d": "Il fumo si raccoglie nei punti bassi della grotta e forma bacini. Mappa di altezze (0–9). Un <i>punto basso</i> è più basso di tutti i vicini (su, giù, sinistra, destra). <b>P1:</b> somma (altezza + 1) di tutti i punti bassi. <b>P2:</b> un <i>bacino</i> è un gruppo di caselle collegate senza i 9: moltiplica le dimensioni dei tre bacini più grandi.",
+      "ex": "2199943210\n3987894921\n9856789892\n8767896789\n9899965678",
+      "kind": "basins",
+      "p": {
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Smoke Basin",
+      "en": {
+        "t": "Smoke Basin",
+        "d": "Smoke gathers in the low points of the cave and forms basins. A map of heights (0–9). A <i>low point</i> is lower than all its neighbours (up, down, left, right). <b>P1:</b> add (height + 1) for every low point. <b>P2:</b> a <i>basin</i> is a group of connected cells without the 9s: multiply the sizes of the three largest basins."
+      },
+      "vis": {
+        "it": "I riquadri evidenziati sono i punti bassi; l'istogramma mostra le dimensioni dei bacini.",
+        "en": "Highlighted cells are low points; the histogram shows basin sizes."
+      },
+      "help": [
+        "Scrivi una cifra (0–9) in ogni casella della mappa.",
+        "Type a digit (0–9) in each map cell.",
+        "Rischio totale dei punti bassi",
+        "Total risk of low points",
+        "Prodotto dei 3 bacini maggiori",
+        "Product of the 3 largest basins"
+      ]
+    },
+    "10": {
+      "t": "Il punteggio della sintassi",
+      "d": "Il sistema di navigazione ha righe di parentesi sbagliate o incomplete. Ogni riga è una sequenza di parentesi <code>( ) [ ] { }</code>. Una riga <i>corrotta</i> chiude una parentesi con quella sbagliata: la prima chiusura errata vale 3 per <code>)</code>, 57 per <code>]</code>, 1197 per <code>}</code>. <b>P1:</b> somma i punti delle righe corrotte. <b>P2:</b> le righe <i>incomplete</i> si completano chiudendo tutto: il punteggio parte da 0 e per ogni chiusura aggiunta diventa ×5 + (1 per <code>)</code>, 2 per <code>]</code>, 3 per <code>}</code>); il risultato è il valore mediano.",
+      "ex": "([{}])\n(]\n{[(\n[({(",
+      "kind": "brackets",
+      "p": {
+        "w": {
+          ")": 3,
+          "]": 57,
+          "}": 1197
+        },
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Syntax Scoring",
+      "en": {
+        "t": "Syntax Scoring",
+        "d": "The navigation system has rows of wrong or incomplete brackets. Each row is a sequence of brackets <code>( ) [ ] { }</code>. A <i>corrupted</i> row closes a bracket with the wrong one: the first wrong closing is worth 3 for <code>)</code>, 57 for <code>]</code>, 1197 for <code>}</code>. <b>P1:</b> add up the points of the corrupted rows. <b>P2:</b> <i>incomplete</i> rows are completed by closing everything: the score starts at 0 and for every closing added becomes ×5 + (1 for <code>)</code>, 2 for <code>]</code>, 3 for <code>}</code>); the result is the median value."
+      },
+      "vis": {
+        "it": "Le barre rosse sono le righe corrotte (punti di errore), le verdi quelle incomplete (punti di completamento).",
+        "en": "Red bars are corrupted rows (error points), green ones are incomplete rows (completion points)."
+      },
+      "help": [
+        "Tocca le parentesi per scrivere ogni riga.",
+        "Tap the brackets to write each row.",
+        "Punti degli errori",
+        "Error points",
+        "Punteggio mediano di completamento",
+        "Median completion score"
+      ]
+    },
+    "11": {
+      "t": "Il polpo Dumbo",
+      "d": "I polpi si illuminano uno dopo l'altro come in un gioco di luci. Le luci di una griglia si accendono e spengono insieme. Una luce accesa resta accesa con 2 o 3 vicine accese (8 direzioni); una spenta si accende con esattamente 3. <b>P1:</b> luci accese dopo 4 passi. <b>P2:</b> dopo 5 passi, con i quattro angoli sempre accesi.",
+      "ex": ".#.#.#\n...##.\n#....#\n..#...\n#.#..#\n####..",
+      "kind": "life",
+      "p": {
+        "s1": 4,
+        "s2": 5,
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Dumbo Octopus",
+      "en": {
+        "t": "Dumbo Octopus",
+        "d": "The octopuses light up one after the other like in a game of lights. The lights of a grid switch on and off together. A lit light stays lit with 2 or 3 lit neighbours (8 directions); an unlit one lights up with exactly 3. <b>P1:</b> lights on after 4 steps. <b>P2:</b> after 5 steps, with the four corners always lit."
+      },
+      "vis": {
+        "it": "La mappa è lo stato dopo i passi della Parte 1; la curva conta le luci accese passo dopo passo.",
+        "en": "The map is the state after the Part 1 steps; the curve counts lit lights step by step."
+      },
+      "help": [
+        "Tocca le caselle per accendere o spegnere le luci.",
+        "Tap cells to switch lights on or off.",
+        "Luci accese",
+        "Lights on",
+        "Luci accese (angoli fissi)",
+        "Lights on (fixed corners)"
+      ]
+    },
+    "12": {
+      "t": "Percorsi tra le grotte",
+      "d": "Le grotte sono collegate da passaggi: conta i percorsi diversi. Una mappa di luoghi collegati (<code>a-b</code>, si va nei due sensi) con un <code>start</code> e un <code>end</code>. I luoghi in minuscolo si possono visitare una volta sola, quelli in MAIUSCOLO quante volte vuoi. <b>P1:</b> quanti percorsi diversi vanno da start a end. <b>P2:</b> come prima, ma un solo luogo in minuscolo (non start/end) può essere visitato due volte.",
+      "ex": "start-A\nstart-b\nA-c\nA-b\nb-d\nA-end\nb-end",
+      "kind": "paths",
+      "p": {
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Passage Pathing",
+      "en": {
+        "t": "Passage Pathing",
+        "d": "The caves are linked by passages: count the different paths. A map of linked places (<code>a-b</code>, travel works both ways) with a <code>start</code> and an <code>end</code>. Lowercase places can be visited only once, UPPERCASE ones as often as you like. <b>P1:</b> how many different paths go from start to end. <b>P2:</b> as before, but a single lowercase place (not start/end) may be visited twice."
+      },
+      "vis": {
+        "it": "Ogni barra è il numero di collegamenti di un luogo.",
+        "en": "Each bar is the number of links of a place."
+      },
+      "help": [
+        "Una riga per strada: i nomi dei due luoghi collegati.",
+        "One row per road: the names of the two linked places.",
+        "Percorsi diversi",
+        "Different paths",
+        "Percorsi con una visita doppia",
+        "Paths with one double visit"
+      ]
+    },
+    "13": {
+      "t": "L'origami trasparente",
+      "d": "Un foglio trasparente è coperto di lettere: trova le formazioni piegando la griglia. Una griglia di lettere. <b>P1:</b> quante volte compare <code>XMAS</code>, in orizzontale, verticale o diagonale, anche al contrario. <b>P2:</b> quante volte due <code>MAS</code> si incrociano a forma di X (in diagonale, in qualunque verso) con la <code>A</code> al centro.",
+      "ex": "XMAS\n.MM.\nSAAS\nM..M",
+      "kind": "xmas",
+      "p": {
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Transparent Origami",
+      "en": {
+        "t": "Transparent Origami",
+        "d": "A transparent sheet is covered with letters: find the patterns by folding the grid. A grid of letters. <b>P1:</b> how many times <code>XMAS</code> appears, horizontally, vertically or diagonally, even backwards. <b>P2:</b> how many times two <code>MAS</code> cross in an X shape (diagonally, either direction) sharing the <code>A</code> in the middle."
+      },
+      "vis": {
+        "it": "Le lettere luminose fanno parte di almeno un XMAS.",
+        "en": "Glowing letters belong to at least one XMAS."
+      },
+      "help": [
+        "Scrivi o incolla la griglia di lettere (X, M, A, S).",
+        "Type or paste the letter grid (X, M, A, S).",
+        "Quanti XMAS",
+        "How many XMAS",
+        "Quante X di MAS",
+        "How many X-shaped MAS"
+      ]
+    },
+    "14": {
+      "t": "La polimerizzazione estesa",
+      "d": "La catena di polimeri cresce a ogni passo e viene firmata con un hash. <i>HASH</i> di un testo: parti da 0 e per ogni carattere somma il suo codice ASCII, moltiplica per 17 e prendi il resto della divisione per 256. <b>P1:</b> somma gli HASH di tutti i passi. <b>P2:</b> <code>etichetta=n</code> mette una lente di potenza n nella scatola HASH(etichetta) (sostituendola se c'è), <code>etichetta-</code> la toglie: somma (n. scatola + 1) × (posizione nella scatola) × potenza di ogni lente.",
+      "ex": "rn=1\ncm-\nqp=3\ncm=2\nqp-\npc=4\not=9\nab=5\npc-\npc=6\not=7",
+      "kind": "hash",
+      "p": {
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Extended Polymerization",
+      "en": {
+        "t": "Extended Polymerization",
+        "d": "The polymer chain grows at every step and is signed with a hash. The <i>HASH</i> of a text: start at 0 and for each character add its ASCII code, multiply by 17 and take the remainder of the division by 256. <b>P1:</b> add up the HASH of all steps. <b>P2:</b> <code>label=n</code> puts a lens of power n in box HASH(label) (replacing it if present), <code>label-</code> removes it: add (box number + 1) × (slot position) × power for every lens."
+      },
+      "vis": {
+        "it": "Ogni barra è il valore HASH di un passo.",
+        "en": "Each bar is the HASH value of a step."
+      },
+      "help": [
+        "Un passo per riga: etichetta=numero oppure etichetta-",
+        "One step per row: label=number or label-",
+        "Somma degli HASH",
+        "Sum of the HASHes",
+        "Potenza di focalizzazione",
+        "Focusing power"
+      ]
+    },
+    "15": {
+      "t": "Il tritone di cavolo",
+      "d": "Il sommergibile cerca il percorso più breve tra grotte con altezze diverse. Mappa di altezze 0–9 con partenza <code>S</code> (altezza 0) e arrivo <code>E</code> (altezza 9). A ogni passo vai in una casella vicina al massimo 1 più in alto (scendere è libero). <b>P1:</b> passi minimi da S a E. <b>P2:</b> passi minimi partendo da una qualsiasi casella di altezza 0.",
+      "ex": "S12\n543\n678\n99E",
+      "kind": "hill",
+      "p": {
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Chiton",
+      "en": {
+        "t": "Chiton",
+        "d": "The submarine looks for the shortest path between caves of different heights. A height map 0–9 with start <code>S</code> (height 0) and end <code>E</code> (height 9). Each step goes to a neighbouring cell at most 1 higher (going down is free). <b>P1:</b> fewest steps from S to E. <b>P2:</b> fewest steps starting from any height-0 cell."
+      },
+      "vis": {
+        "it": "Le caselle più chiare sono più alte; il numero in ogni casella è la distanza da S.",
+        "en": "Lighter cells are higher; the number in each cell is the distance from S."
+      },
+      "help": [
+        "Tocca le caselle per cambiare altezza; usa S per la partenza ed E per l'arrivo.",
+        "Tap cells to change height; use S for the start and E for the end.",
+        "Passi minimi da S",
+        "Fewest steps from S",
+        "Passi minimi da quota 0",
+        "Fewest steps from height 0"
+      ]
+    },
+    "16": {
+      "t": "Il decodificatore di pacchetti",
+      "d": "I pacchetti arrivano come bit: leggili colonna per colonna. Ogni riga è un numero binario. <b>P1:</b> in ogni colonna il bit più comune forma <i>gamma</i>, il meno comune <i>epsilon</i>: moltiplicali. <b>P2:</b> filtra le righe colonna per colonna tenendo il bit più comune (parità = 1) per <i>ossigeno</i> e il meno comune (parità = 0) per <i>CO₂</i>: moltiplicali.",
+      "ex": "101\n110\n011\n111\n100",
+      "kind": "bits",
+      "p": {
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Packet Decoder",
+      "en": {
+        "t": "Packet Decoder",
+        "d": "Packets arrive as bits: read them column by column. Each row is a binary number. <b>P1:</b> in each column the most common bit builds <i>gamma</i>, the least common <i>epsilon</i>: multiply them. <b>P2:</b> filter rows column by column keeping the most common bit (tie = 1) for <i>oxygen</i> and the least common (tie = 0) for <i>CO₂</i>: multiply them."
+      },
+      "vis": {
+        "it": "Ogni colonna mostra quanti bit 1 ci sono: sopra metà delle righe vince l'1 per gamma.",
+        "en": "Each column shows how many 1 bits there are: above half of the rows, 1 wins for gamma."
+      },
+      "help": [
+        "Una riga per numero: scrivi solo 0 e 1.",
+        "One row per number: type only 0 and 1.",
+        "Gamma × epsilon",
+        "Gamma × epsilon",
+        "Ossigeno × CO₂",
+        "Oxygen × CO₂"
+      ]
+    },
+    "17": {
+      "t": "Il tiro perfetto",
+      "d": "La sonda viene lanciata: segui la crescita della sua traiettoria. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 12 giorni. <b>P2:</b> dopo 30 giorni.",
+      "ex": "2\n3\n2\n0\n1",
+      "kind": "growth",
+      "p": {
+        "d1": 12,
+        "d2": 30,
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Trick Shot",
+      "en": {
+        "t": "Trick Shot",
+        "d": "The probe is launched: follow the growth of its trajectory. Each creature has a timer (0–8). Every day it drops by 1; at 0 a new one is born with timer 8 and the parent restarts at 6. <b>P1:</b> how many creatures after 12 days. <b>P2:</b> after 30 days."
+      },
+      "vis": {
+        "it": "La curva è il numero di creature giorno dopo giorno: cresce sempre più in fretta.",
+        "en": "The curve is the number of creatures day by day: it grows faster and faster."
+      },
+      "help": [
+        "Un timer per riga (da 0 a 8).",
+        "One timer per row (0 to 8).",
+        "Creature al giorno della Parte 1",
+        "Creatures on the Part 1 day",
+        "Creature al giorno della Parte 2",
+        "Creatures on the Part 2 day"
+      ]
+    },
+    "18": {
+      "t": "Il pesce lumaca",
+      "d": "I numeri del pesce lumaca si sommano riga dopo riga. Ogni riga è una sequenza di misure. Calcola le differenze tra numeri vicini, ripeti fino a ottenere tutti zeri, poi risali. <b>P1:</b> somma dei valori successivi previsti. <b>P2:</b> somma dei valori precedenti previsti.",
+      "ex": "0 3 6 9 12 15\n1 3 6 10 15 21\n10 13 16 21 30 45",
+      "kind": "extrap",
+      "p": {
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Snailfish",
+      "en": {
+        "t": "Snailfish",
+        "d": "The snailfish numbers are added up row after row. Each row is a sequence of readings. Take differences of neighbours, repeat until all zeros, then climb back. <b>P1:</b> sum of the predicted next values. <b>P2:</b> sum of the predicted previous values."
+      },
+      "vis": {
+        "it": "Ogni colonna è il valore successivo previsto per una riga.",
+        "en": "Each column is the predicted next value of a row."
+      },
+      "help": [
+        "Una riga per sequenza: numeri separati da spazio.",
+        "One row per sequence: numbers separated by spaces.",
+        "Somma dei valori successivi",
+        "Sum of next values",
+        "Somma dei valori precedenti",
+        "Sum of previous values"
+      ]
+    },
+    "19": {
+      "t": "Lo scanner di fari",
+      "d": "Gli scanner trovano fari nell'acqua e li collegano con cavi corti. Ogni riga è la posizione (x, y) di una lampadina da collegare con un cavo. Si collegano le coppie dalla più vicina alla più lontana. <b>P1:</b> dopo le prime 5 coppie considerate, moltiplica le dimensioni dei tre gruppi più grandi. <b>P2:</b> continua finché tutte le lampadine formano un gruppo solo: moltiplica le coordinate x delle due lampadine dell'ultimo cavo.",
+      "ex": "1 1\n2 1\n8 7\n9 8\n5 5\n20 3\n21 4",
+      "kind": "mst",
+      "p": {
+        "k": 5,
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Beacon Scanner",
+      "en": {
+        "t": "Beacon Scanner",
+        "d": "The scanners find beacons in the water and link them with short cables. Each row is the position (x, y) of a bulb to link with a cable. Pairs are linked from the closest to the farthest. <b>P1:</b> after the first 5 pairs considered, multiply the sizes of the three largest groups. <b>P2:</b> keep going until all bulbs form a single group: multiply the x coordinates of the two bulbs of the last cable."
+      },
+      "vis": {
+        "it": "Le linee sono i cavi che servono per collegare tutto (i più corti possibile).",
+        "en": "Lines are the cables needed to link everything (as short as possible)."
+      },
+      "help": [
+        "Una riga per lampadina: coordinate x e y.",
+        "One row per bulb: x and y coordinates.",
+        "Prodotto dei 3 gruppi maggiori",
+        "Product of the 3 largest groups",
+        "Prodotto delle x dell'ultimo cavo",
+        "Product of the last cable's x values"
+      ]
+    },
+    "20": {
+      "t": "La mappa della trincea",
+      "d": "L'immagine della trincea ha zone luminose: conta le regioni. Una mappa con caselle piene (<code>#</code>) e vuote. <b>P1:</b> quante caselle sono piene. <b>P2:</b> quante <i>regioni</i> ci sono, cioè gruppi di caselle piene collegate in su, giù, sinistra o destra.",
+      "ex": "#.#\n###\n...",
+      "kind": "regions",
+      "p": {
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Trench Map",
+      "en": {
+        "t": "Trench Map",
+        "d": "The trench image has bright areas: count the regions. A map with filled (<code>#</code>) and empty cells. <b>P1:</b> how many cells are filled. <b>P2:</b> how many <i>regions</i> there are, meaning groups of filled cells connected up, down, left or right."
+      },
+      "vis": {
+        "it": "Ogni regione ha un colore diverso; le barre sono le dimensioni delle regioni.",
+        "en": "Each region has a different colour; bars are region sizes."
+      },
+      "help": [
+        "Tocca le caselle per riempirle o svuotarle.",
+        "Tap cells to fill or empty them.",
+        "Caselle piene",
+        "Filled cells",
+        "Regioni",
+        "Regions"
+      ]
+    },
+    "21": {
+      "t": "I dadi di Dirac",
+      "d": "Due giocatori sfidano i dadi di Dirac: calcola i punteggi dei round. Ogni round: la mossa dell'avversario (A sasso, B carta, C forbice) e la tua risposta X/Y/Z. Punti: 1/2/3 per sasso/carta/forbice + 0 sconfitta, 3 pareggio, 6 vittoria. <b>P1:</b> X, Y, Z sono le tue mosse (sasso, carta, forbice). <b>P2:</b> X, Y, Z sono l'esito voluto (perdere, pareggiare, vincere).",
+      "ex": "A X\nA Y\nB Z\nC Y",
+      "kind": "rps",
+      "p": {
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Dirac Dice",
+      "en": {
+        "t": "Dirac Dice",
+        "d": "Two players challenge Dirac dice: work out the round scores. Each round: the opponent's move (A rock, B paper, C scissors) and your reply X/Y/Z. Points: 1/2/3 for rock/paper/scissors + 0 loss, 3 draw, 6 win. <b>P1:</b> X, Y, Z are your moves (rock, paper, scissors). <b>P2:</b> X, Y, Z are the wanted outcome (lose, draw, win)."
+      },
+      "vis": {
+        "it": "Le barre sono i punti di ogni round con le due letture.",
+        "en": "Bars are the points of each round under the two readings."
+      },
+      "help": [
+        "Una riga per round: mossa dell'avversario e tua risposta.",
+        "One row per round: opponent's move and your reply.",
+        "Punteggio con le mosse",
+        "Score reading moves",
+        "Punteggio con gli esiti",
+        "Score reading outcomes"
+      ]
+    },
+    "22": {
+      "t": "Il riavvio del reattore",
+      "d": "Il reattore accende cubi di tre colori: verifica quelli possibili. Ogni riga è una partita: il massimo di cubi rossi, verdi e blu visti. <b>P1:</b> somma i numeri delle partite possibili con un sacco da 12 rossi, 13 verdi e 14 blu. <b>P2:</b> per ogni partita moltiplica i tre massimi (la «potenza») e somma.",
+      "ex": "4 2 6\n1 3 4\n20 8 6\n3 3 6\n6 3 2",
+      "kind": "cubes",
+      "p": {
+        "r": 12,
+        "g": 13,
+        "b": 14,
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Reactor Reboot",
+      "en": {
+        "t": "Reactor Reboot",
+        "d": "The reactor lights cubes of three colours: check the possible ones. Each row is a game: the most red, green and blue cubes seen. <b>P1:</b> add up the numbers of the games possible with a bag of 12 red, 13 green and 14 blue. <b>P2:</b> for each game multiply the three maxima (the \"power\") and add up."
+      },
+      "vis": {
+        "it": "Ogni barra è la potenza di una partita; verde = partita possibile, rosso = impossibile.",
+        "en": "Each bar is a game's power; green = possible game, red = impossible."
+      },
+      "help": [
+        "Una riga per partita: massimo di rossi, verdi e blu.",
+        "One row per game: maximum reds, greens and blues.",
+        "Somma dei numeri delle partite possibili",
+        "Sum of possible game numbers",
+        "Somma delle potenze",
+        "Sum of powers"
+      ]
+    },
+    "23": {
+      "t": "Gli anfipodi",
+      "d": "Gli anfipodi si spostano nel corridoio seguendo mosse in fila. Una corda di nodi: la testa si muove (R destra, L sinistra, U su, D giù) e ogni nodo segue quello davanti se si allontana di più di una casella (anche in diagonale). <b>P1:</b> quante caselle diverse tocca l'ultimo nodo con una corda di 2 nodi. <b>P2:</b> con 7 nodi.",
+      "ex": "R 5\nU 8\nL 8\nD 3\nR 17\nD 10\nL 25\nU 20",
+      "kind": "rope",
+      "p": {
+        "k1": 2,
+        "k2": 7,
+        "ico": ["🏭", "🧸", "🪀"],
+        "tg": "🏭"
+      },
+      "insp": "Amphipod",
+      "en": {
+        "t": "Amphipod",
+        "d": "The amphipods move down the corridor following moves in a row. A rope of knots: the head moves (R right, L left, U up, D down) and each knot follows the one ahead if it gets more than one cell away (diagonals included). <b>P1:</b> how many different cells the last knot touches with a rope of 2 knots. <b>P2:</b> with 7 knots."
+      },
+      "vis": {
+        "it": "La linea è il cammino dell'ultimo nodo (Parte 2).",
+        "en": "The line is the path of the last knot (Part 2)."
+      },
+      "help": [
+        "Una riga per movimento: direzione e passi.",
+        "One row per move: direction and steps.",
+        "Caselle toccate (corda corta)",
+        "Cells touched (short rope)",
+        "Caselle toccate (corda lunga)",
+        "Cells touched (long rope)"
+      ]
+    },
+    "24": {
+      "t": "L'unità logico-aritmetica",
+      "d": "Una piccola ALU esegue istruzioni sui suoi registri. Una macchina ha un registro <code>X</code> = 1. <code>noop</code> dura 1 ciclo; <code>addx n</code> dura 2 cicli e alla fine somma n a X. <b>P1:</b> somma X × ciclo (X durante il ciclo) ai cicli 4, 10, 16… fino al 50. <b>P2:</b> lo schermo è largo 8 e a ogni ciclo accende il pixel della colonna corrente (da 0) se è a distanza ≤ 1 da X: quanti pixel si accendono in tutto.",
+      "ex": "addx 15\naddx -11\naddx 6\naddx -3\naddx 5\nnoop\naddx 1\naddx 5\nnoop\naddx -4\naddx 2\naddx 7\nnoop\naddx 3\naddx -2\nnoop\naddx 4\naddx 1\nnoop\naddx 6\naddx -8\naddx 3\nnoop\naddx 2\naddx 5",
+      "kind": "cpu",
+      "p": {
+        "first": 4,
+        "every": 6,
+        "last": 50,
+        "w": 8,
+        "ico": ["🧸", "🪀", "🏭"],
+        "tg": "🧸"
+      },
+      "insp": "Arithmetic Logic Unit",
+      "en": {
+        "t": "The Arithmetic Logic Unit",
+        "d": "A small ALU runs instructions on its registers. A machine has a register <code>X</code> = 1. <code>noop</code> lasts 1 cycle; <code>addx n</code> lasts 2 cycles and adds n to X at the end. <b>P1:</b> add X × cycle (X during the cycle) at cycles 4, 10, 16… up to 50. <b>P2:</b> the screen is 8 wide and each cycle lights the pixel of the current column (from 0) if it is within 1 of X: how many pixels light up in total."
+      },
+      "vis": {
+        "it": "La linea è il valore di X a ogni ciclo.",
+        "en": "The line is the value of X at every cycle."
+      },
+      "help": [
+        "Una riga per istruzione: scegli noop oppure addx con un numero.",
+        "One row per instruction: choose noop or addx with a number.",
+        "Somma dei segnali",
+        "Sum of signals",
+        "Pixel accesi",
+        "Lit pixels"
+      ]
+    },
+    "25": {
+      "t": "Il cetriolo di mare",
+      "d": "I cetrioli avanzano sul fondale seguendo sentieri a salire. Mappa di altezze (0–9). Un <i>sentiero</i> parte da una casella 0 e sale di 1 a ogni passo (su, giù, sinistra, destra) fino a un 9. <b>P1:</b> il <i>punteggio</i> di una partenza è quanti 9 diversi raggiunge: somma i punteggi. <b>P2:</b> la <i>valutazione</i> è quanti sentieri distinti partono da lì: somma le valutazioni.",
+      "ex": "89010123\n78121874\n87430965\n96549874\n45678903\n32019012\n01329801\n10456732",
+      "kind": "trail",
+      "p": {
+        "ico": ["🪀", "🏭", "🧸"],
+        "tg": "🪀"
+      },
+      "insp": "Sea Cucumber",
+      "en": {
+        "t": "Sea Cucumber",
+        "d": "The cucumbers advance along the seabed following uphill trails. A height map (0–9). A <i>trail</i> starts at a 0 and rises by 1 at each step (up, down, left, right) up to a 9. <b>P1:</b> a trailhead's <i>score</i> is how many different 9s it reaches: add up the scores. <b>P2:</b> its <i>rating</i> is how many distinct trails start there: add up the ratings."
+      },
+      "vis": {
+        "it": "Le caselle luminose sono le partenze (altezza 0).",
+        "en": "Glowing cells are the trailheads (height 0)."
+      },
+      "help": [
+        "Scrivi una cifra (0–9) in ogni casella.",
+        "Type a digit (0–9) in each cell.",
+        "Somma dei punteggi",
+        "Sum of scores",
+        "Somma delle valutazioni",
+        "Sum of ratings"
+      ]
+    }
+  },
+  "ui": {
+    "it": {},
+    "en": {}
+  }
+}

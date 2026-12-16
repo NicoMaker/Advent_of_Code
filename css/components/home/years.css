@@ -15,7 +15,18 @@ aoc-years {
   grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
   gap: var(--sp-3);
 }
+.year-item {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  justify-items: center;
+  gap: var(--sp-2);
+}
+.year-link {
+  padding-inline: 8px;
+  font-size: 0.72rem;
+}
 .year-card {
+  width: 100%;
   display: grid;
   justify-items: center;
   gap: var(--sp-2);

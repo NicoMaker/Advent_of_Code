@@ -1,21 +1,21 @@
-/* Caricatore: carica gli script nell'ordine giusto.
+/* Caricatore: legge i dati (data/*.json) e poi gli script, nell'ordine giusto.
    Niente moduli né build: funziona anche aprendo index.html dal disco.
-   I contenuti sono organizzati in days/<anno>/<gruppo>/N.
+   I testi sono in data/, la logica in js/days/<anno>/<gruppo>/N.
    I giorni di ogni anno si caricano solo quando apri quell'anno (loadYearDays). */
 (() => {
+  window.AOC_DATA = {};
   const YEARS = Array.from({ length: 10 }, (_, i) => 2017 + i),
-    /* quanti giorni sono pronti: 25 per gli anni passati, 15 per il 2026 */
-    READY = { 2026: 16 },
-    daysOf = (y) => READY[y] ?? 25,
-    PARTS = ["texts", "solver", "form", "view"],
+    /* giorni con la logica pronta: "ready" in data/years.json, altrimenti 25 */
+    daysOf = (y) => AOC_DATA.years[y].ready ?? 25,
+    PARTS = ["solver", "form", "view"],
     group = (n) => {
       const lo = Math.floor((n - 1) / 5) * 5 + 1;
       return `${lo}-${lo + 4}`;
     },
-    add = (src, text) => {
+    add = (src, year) => {
       const s = document.createElement("script");
-      if (text) s.textContent = text;
-      else s.src = "js/" + src + ".js";
+      s.src = src.startsWith("data/") ? src : "js/" + src + ".js";
+      if (year) s.dataset.year = year;
       s.async = false; // mantiene l'ordine
       document.body.append(s);
       return s;
@@ -26,10 +26,7 @@
       "core/render",
       "core/registry",
       "core/charts",
-      ...YEARS.map((year) => `days/${year}/year`),
       /* testi e lingua */
-      "i18n/ui",
-      "i18n/form-en",
       "i18n/registry",
       "i18n/lang",
       /* moduli guidati e meccaniche dei puzzle */
@@ -67,21 +64,49 @@
       "main",
     ],
     loaded = {};
+  /* un file di dati: il JSON dal server; aprendo dal disco il browser non può
+     leggerlo, quindi si usa la copia in data/offline/ */
+  const getData = (name) =>
+    location.protocol == "file:"
+      ? new Promise((resolve, reject) => {
+          const s = add(`data/offline/${name}.js`);
+          s.onload = resolve;
+          s.onerror = reject;
+        })
+      : fetch(`data/${name}.json`)
+          .then((r) => {
+            if (!r.ok) throw new Error(`${r.status} ${name}`);
+            return r.json();
+          })
+          .then((json) => (AOC_DATA[name] = json));
+  const fail = (error) => {
+    console.error(error);
+    document.getElementById("app").textContent =
+      "Impossibile caricare i dati / Could not load the data. Ricarica la pagina / Reload the page.";
+  };
+
   /* carica i giorni di un anno (una volta sola) e poi chiama done */
   window.loadYearDays = (year, done) => {
-    if (loaded[year]) return loaded[year].then(done);
-    loaded[year] = new Promise((resolve) => {
-      add(null, `LOAD_YEAR = ${year};`);
-      Array.from({ length: daysOf(year) }, (_, i) =>
-        PARTS.map((p) => `days/${year}/${group(i + 1)}/${i + 1}/${p}`),
-      )
-        .flat()
-        .forEach((f) => add(f));
-      const end = add(null, "LOAD_YEAR = null;");
-      /* uno script inline non genera "load": uso un ultimo file vuoto */
-      add("core/loaded").onload = resolve;
+    loaded[year] ??= getData(`days/${year}`).then(
+      () =>
+        new Promise((resolve) => {
+          applyDays(year, AOC_DATA[`days/${year}`]);
+          Array.from({ length: daysOf(year) }, (_, i) =>
+            PARTS.map((p) => `days/${year}/${group(i + 1)}/${i + 1}/${p}`),
+          )
+            .flat()
+            .forEach((f) => add(f, year));
+          /* un ultimo file vuoto segnala che i precedenti sono stati eseguiti */
+          add("core/loaded").onload = resolve;
+        }),
+    );
+    return loaded[year].then(done, (error) => {
+      delete loaded[year];
+      fail(error);
     });
-    return loaded[year].then(done);
   };
-  list.forEach((f) => add(f));
+  Promise.all(["years", "ui", "form-en"].map(getData)).then(
+    () => list.forEach((f) => add(f)),
+    fail,
+  );
 })();

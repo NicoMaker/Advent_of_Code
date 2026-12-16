@@ -41,7 +41,7 @@ customElements.define(
   <section class="card visualization-card day-viz"><b class="step"><span class="step-n">3</span>${tr("draw")}</b><div class="chart-guide"><strong>${tr("chartReading")}</strong><p>${guide}</p></div><div class="viz"></div></section>
   <aoc-foot n="${n}"></aoc-foot>`;
       const $ = (s) => this.querySelector(s),
-        ta = $("textarea"),
+        ta = $(".day-data details textarea"),
         form = $("aoc-form"),
         statement = $("dialog.statement-dialog");
       const ed = $(".day-edit");
@@ -96,7 +96,7 @@ customElements.define(
     }
     run() {
       const q = D[this.n - 1],
-        s = this.querySelector("textarea").value,
+        s = this.querySelector(".day-data details textarea").value,
         $ = (x) => this.querySelector(x);
       const F = FORMS[this.n];
       if (!F.grid && !s.trim()) {

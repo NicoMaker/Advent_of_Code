@@ -1,4 +1,5 @@
 /* Lingua corrente e funzioni di traduzione */
+const UI = AOC_DATA.ui; // testi dell’interfaccia: data/ui.json
 let LANG = (() => {
   try {
     const s = localStorage.getItem("aoc-lang");

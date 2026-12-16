@@ -8,7 +8,9 @@ customElements.define(
         a = (u, t, className = "") =>
           `<a class="ext ${className}" href="${u}" target="_blank" rel="noopener noreferrer">${t}</a>`;
       if (this.hasAttribute("home")) {
-        this.innerHTML = `<div class="links">${a(AOC, "🌐 " + AOC)}</div>`;
+        const year = this.getAttribute("year"),
+          url = year ? AOC + year : AOC;
+        this.innerHTML = `<div class="links">${a(url, "🌐 " + url)}</div>`;
         return;
       }
       const puzzle =

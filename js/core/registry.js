@@ -1,8 +1,9 @@
 /* Registro dei giorni, stato e animazioni */
-/* Ogni anno ha i suoi giorni. Durante il caricamento di un anno (LOAD_YEAR) i registri
-   scrivono in quell'anno; poi leggono/scrivono nell'anno aperto (YEAR). */
-let LOAD_YEAR = null;
-const ctxYear = () => LOAD_YEAR ?? YEAR;
+/* Ogni anno ha i suoi giorni. I file di un giorno hanno data-year (vedi loader.js) e scrivono
+   in quell'anno; tutto il resto legge/scrive nell'anno aperto (YEAR). */
+let DATA_YEAR = null;
+const ctxYear = () =>
+  DATA_YEAR ?? (Number(document.currentScript?.dataset.year) || YEAR);
 function byYear(init) {
   const store = {},
     bucket = () => (store[ctxYear()] ??= init());
@@ -17,21 +18,31 @@ function byYear(init) {
   );
 }
 const D = byYear(() => []);
-const YEAR_INFO = {};
+const YEAR_INFO = AOC_DATA.years;
 
-function registerYear(year, info) {
-  YEAR_INFO[year] = info;
-}
-
-// riempito dai file js/days/<anno>/<gruppo>/N/texts.js
+// esempio o dati correnti di ogni giorno
 const DAYTEXT = byYear(() => ({}));
 
-/* ogni file di un giorno (texts, solver, view) aggiunge i suoi pezzi alla stessa voce */
+/* testi e file di un giorno (solver, view) aggiungono i suoi pezzi alla stessa voce */
 function registerDay(n, def) {
   D[n - 1] = Object.assign(D[n - 1] || {}, def);
 }
 
-// dati inseriti dall’utente per giorno
+/* mette nei registri i testi di un anno letti da data/days/<anno>.json */
+function applyDays(year, data) {
+  DATA_YEAR = year;
+  try {
+    for (const [n, { en, vis, help, ...def }] of Object.entries(data.days)) {
+      registerDay(+n, def);
+      DAYEN[n] = en;
+      DAYVIS[n] = vis;
+      DAYHELP[n] = help;
+    }
+    addUI(data.ui);
+  } finally {
+    DATA_YEAR = null;
+  }
+}
 
 /* stato di un giorno: ready (pronto) · dev (sbloccato ma in sviluppo) · wait (non ancora aperto) */
 const dayState = (n) => {

@@ -1,0 +1,711 @@
+{
+  "days": {
+    "1": {
+      "t": "Il codice a cerchio",
+      "d": "Il lucchetto della macchina mostra una fila di cifre disposte in cerchio. <b>P1:</b> somma le cifre uguali alla cifra successiva (la lista è circolare). <b>P2:</b> somma le cifre uguali a quella dall'altra parte del cerchio.",
+      "ex": "1122",
+      "kind": "digits",
+      "p": {
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "Inverse Captcha",
+      "en": {
+        "t": "The Circular Code",
+        "d": "The machine's lock shows a row of digits arranged in a circle. <b>P1:</b> add up the digits equal to the next digit (the list is circular). <b>P2:</b> add up the digits equal to the one halfway around the circle."
+      },
+      "vis": {
+        "it": "Le caselle gialle sono uguali alla cifra successiva; sotto vedi quante volte compare ogni cifra.",
+        "en": "Yellow cells equal the next digit; below you see how often each digit appears."
+      },
+      "help": [
+        "Scrivi la sequenza di cifre senza spazi (es. 1122).",
+        "Type the digits with no spaces (e.g. 1122).",
+        "Somma con la cifra successiva",
+        "Sum with the next digit",
+        "Somma con la cifra opposta",
+        "Sum with the opposite digit"
+      ]
+    },
+    "2": {
+      "t": "Il registro dei contatori",
+      "d": "Ogni riga del registro elenca le letture di un contatore a ingranaggi. <b>P1:</b> per ogni riga calcola massimo − minimo e somma le righe. <b>P2:</b> per ogni riga trova i due numeri uno divisibile per l'altro e somma i quozienti.",
+      "ex": "5 1 9 5\n7 5 3\n2 4 6 8",
+      "kind": "spread",
+      "p": {
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "Corruption Checksum",
+      "en": {
+        "t": "The Counter Ledger",
+        "d": "Each ledger row lists the readings of a gear counter. <b>P1:</b> for each row take max − min and add the rows up. <b>P2:</b> in each row find the two numbers where one divides the other and add up the quotients."
+      },
+      "vis": {
+        "it": "Ogni barra è lo scarto massimo − minimo di una riga; la linea mostra il totale progressivo.",
+        "en": "Each bar is the max − min spread of a row; the line shows the running total."
+      },
+      "help": [
+        "Una riga per ogni gruppo: scrivi i numeri separati da spazio.",
+        "One row per group: type the numbers separated by spaces.",
+        "Somma degli scarti",
+        "Sum of the spreads",
+        "Somma dei quozienti",
+        "Sum of the quotients"
+      ]
+    },
+    "3": {
+      "t": "La memoria a spirale",
+      "d": "I nastri della macchina sono avvolti a spirale attorno a un perno centrale. I numeri vengono scritti a spirale quadrata, dal centro (1) verso l'esterno. <b>P1:</b> distanza di Manhattan del numero dal centro. <b>P2:</b> riscrivi la spirale sommando i vicini già scritti: primo valore maggiore del numero.",
+      "ex": "1024",
+      "kind": "spiral",
+      "p": {
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Spiral Memory",
+      "en": {
+        "t": "Spiral Memory",
+        "d": "The machine's tapes are wound in a spiral around a central pin. Numbers are written on a square spiral, from the center (1) outwards. <b>P1:</b> Manhattan distance of the number from the center. <b>P2:</b> rewrite the spiral summing the neighbours already written: first value larger than the number."
+      },
+      "vis": {
+        "it": "La linea è la spirale: il punto verde è il centro, il rosso la posizione del numero.",
+        "en": "The line is the spiral: the green dot is the center, the red one is the number's position."
+      },
+      "help": [
+        "Scrivi un solo numero (da 1 in su).",
+        "Type a single number (1 or more).",
+        "Distanza dal centro",
+        "Distance from the center",
+        "Primo valore più grande",
+        "First larger value"
+      ]
+    },
+    "4": {
+      "t": "Le parole d'ordine",
+      "d": "Per accendere la macchina serve una frase d'ordine senza ripetizioni. Ogni riga è una frase di parole. <b>P1:</b> quante righe non hanno parole ripetute. <b>P2:</b> quante righe non hanno nemmeno due parole che siano anagrammi.",
+      "ex": "aa bb cc dd ee\naa bb cc dd aa\naa bb cc dd aaa",
+      "kind": "words",
+      "p": {
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "High-Entropy Passphrases",
+      "en": {
+        "t": "The Passphrases",
+        "d": "To switch the machine on you need a passphrase with no repeats. Each row is a phrase of words. <b>P1:</b> how many rows have no repeated word. <b>P2:</b> how many rows have no two words that are anagrams."
+      },
+      "vis": {
+        "it": "Verde: riga valida; rosso: riga non valida per la regola della Parte 2.",
+        "en": "Green: valid row; red: invalid row under the Part 2 rule."
+      },
+      "help": [
+        "Una riga per frase: scrivi le parole separate da spazio.",
+        "One row per phrase: type the words separated by spaces.",
+        "Righe senza ripetizioni",
+        "Rows without repeats",
+        "Righe senza anagrammi",
+        "Rows without anagrams"
+      ]
+    },
+    "5": {
+      "t": "I trampolini storti",
+      "d": "Una fila di trampolini molleggia l'elfo avanti e indietro, e cambia a ogni salto. Ogni numero dice di quanti posti saltare; dopo il salto il numero cambia. <b>P1:</b> passi per uscire se ogni numero aumenta di 1. <b>P2:</b> come prima, ma se il numero è almeno 3 diminuisce di 1.",
+      "ex": "2\n3\n0\n3\n-1\n0\n1\n-2",
+      "kind": "jumps",
+      "p": {
+        "lim": 3,
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "A Maze of Twisty Trampolines, All Alike",
+      "en": {
+        "t": "The Twisty Trampolines",
+        "d": "A row of trampolines bounces the elf back and forth, changing with every jump. Each number says how far to jump; after the jump it changes. <b>P1:</b> steps to get out if every number grows by 1. <b>P2:</b> the same, but if the number is at least 3 it decreases by 1."
+      },
+      "vis": {
+        "it": "La linea mostra la posizione a ogni passo (Parte 1); quando scende sotto 0 o supera la fine sei fuori.",
+        "en": "The line shows the position at each step (Part 1); once it leaves the list you are out."
+      },
+      "help": [
+        "Un salto per riga: scrivi il numero (anche negativo).",
+        "One jump per row: type the number (negatives allowed).",
+        "Passi per uscire",
+        "Steps to get out",
+        "Passi con la nuova regola",
+        "Steps with the new rule"
+      ]
+    },
+    "6": {
+      "t": "Le scatole degli ingranaggi",
+      "d": "Gli ingranaggi vengono ridistribuiti tra le scatole finché la disposizione si ripete. Ogni ciclo si prende la scatola più piena e i suoi oggetti vengono distribuiti uno a uno nelle scatole successive (in cerchio). <b>P1:</b> cicli prima di rivedere una disposizione già vista. <b>P2:</b> lunghezza del ciclo che si ripete.",
+      "ex": "0\n2\n7\n0",
+      "kind": "banks",
+      "p": {
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Memory Reallocation",
+      "en": {
+        "t": "The Gear Boxes",
+        "d": "The gears are redistributed between boxes until the arrangement repeats. Every cycle the fullest box is emptied and its items are handed out one by one to the next boxes (in a circle). <b>P1:</b> cycles before an arrangement is seen again. <b>P2:</b> length of the repeating loop."
+      },
+      "vis": {
+        "it": "La linea è il contenuto della scatola più piena a ogni ciclo.",
+        "en": "The line is the content of the fullest box at every cycle."
+      },
+      "help": [
+        "Una scatola per riga: scrivi quanti oggetti contiene.",
+        "One box per row: type how many items it holds.",
+        "Cicli prima della ripetizione",
+        "Cycles before a repeat",
+        "Lunghezza del ciclo",
+        "Loop length"
+      ]
+    },
+    "7": {
+      "t": "Le torri del circo",
+      "d": "Nel circo ogni torre ha un peso: sommare le cartelle di torri rivela chi regge tutto. Ogni riga è un file: <code>cartella/sottocartella/nome dimensione</code>. La dimensione di una cartella include tutto ciò che contiene. <b>P1:</b> somma le dimensioni delle cartelle (la radice esclusa) che non superano 100. <b>P2:</b> il disco può contenere al massimo 200: dimensione della cartella più piccola da cancellare per rientrare nel limite.",
+      "ex": "docs/a.txt 15\ndocs/b/c.txt 70\nimg/d.png 200\nimg/e.png 90",
+      "kind": "files",
+      "p": {
+        "lim": 100,
+        "keep": 200,
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "Recursive Circus",
+      "en": {
+        "t": "The Circus Towers",
+        "d": "In the circus every tower has a weight: adding up the folders of towers reveals who holds it all. Each row is a file: <code>folder/subfolder/name size</code>. A folder's size includes everything inside it. <b>P1:</b> add up the sizes of folders (root excluded) not larger than 100. <b>P2:</b> the disk can hold at most 200: size of the smallest folder to delete to fit within the limit."
+      },
+      "vis": {
+        "it": "Le barre sono le dimensioni delle cartelle; in giallo quelle che contano per la Parte 1.",
+        "en": "Bars are folder sizes; yellow ones count for Part 1."
+      },
+      "help": [
+        "Una riga per file: percorso e dimensione (es. a/b/x.txt 40).",
+        "One row per file: path and size (e.g. a/b/x.txt 40).",
+        "Somma delle cartelle piccole",
+        "Sum of small folders",
+        "Cartella da cancellare",
+        "Folder to delete"
+      ]
+    },
+    "8": {
+      "t": "I registri impazziti",
+      "d": "Un piccolo processore cambia i suoi registri con istruzioni semplici. Una macchina ha un registro <code>X</code> = 1. <code>noop</code> dura 1 ciclo; <code>addx n</code> dura 2 cicli e alla fine somma n a X. <b>P1:</b> somma X × ciclo (X durante il ciclo) ai cicli 4, 12, 20… fino al 60. <b>P2:</b> lo schermo è largo 8 e a ogni ciclo accende il pixel della colonna corrente (da 0) se è a distanza ≤ 1 da X: quanti pixel si accendono in tutto.",
+      "ex": "noop\naddx 3\naddx -5\naddx 8\nnoop\naddx 4\naddx 2\nnoop\naddx -3\naddx 6\nnoop\naddx 1\naddx 2\naddx 5\nnoop\nnoop\naddx 3\naddx -1\nnoop\naddx 7\naddx -2\nnoop\naddx 4\naddx 1\naddx 2\nnoop\naddx 3",
+      "kind": "cpu",
+      "p": {
+        "first": 4,
+        "every": 8,
+        "last": 60,
+        "w": 8,
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "I Heard You Like Registers",
+      "en": {
+        "t": "The Wild Registers",
+        "d": "A small processor changes its registers with simple instructions. A machine has a register <code>X</code> = 1. <code>noop</code> lasts 1 cycle; <code>addx n</code> lasts 2 cycles and adds n to X at the end. <b>P1:</b> add X × cycle (X during the cycle) at cycles 4, 12, 20… up to 60. <b>P2:</b> the screen is 8 wide and each cycle lights the pixel of the current column (from 0) if it is within 1 of X: how many pixels light up in total."
+      },
+      "vis": {
+        "it": "La linea è il valore di X a ogni ciclo.",
+        "en": "The line is the value of X at every cycle."
+      },
+      "help": [
+        "Una riga per istruzione: scegli noop oppure addx con un numero.",
+        "One row per instruction: choose noop or addx with a number.",
+        "Somma dei segnali",
+        "Sum of signals",
+        "Pixel accesi",
+        "Lit pixels"
+      ]
+    },
+    "9": {
+      "t": "Il nastro dei gruppi",
+      "d": "Il flusso di dati arriva a gruppi annidati: alcuni sono rovinati, altri a metà. Ogni riga è una sequenza di parentesi <code>( ) [ ] { }</code>. Una riga <i>corrotta</i> chiude una parentesi con quella sbagliata: la prima chiusura errata vale 3 per <code>)</code>, 57 per <code>]</code>, 1197 per <code>}</code>. <b>P1:</b> somma i punti delle righe corrotte. <b>P2:</b> le righe <i>incomplete</i> si completano chiudendo tutto: il punteggio parte da 0 e per ogni chiusura aggiunta diventa ×5 + (1 per <code>)</code>, 2 per <code>]</code>, 3 per <code>}</code>); il risultato è il valore mediano.",
+      "ex": "(()\n{[}]\n[[{}]]",
+      "kind": "brackets",
+      "p": {
+        "w": {
+          ")": 3,
+          "]": 57,
+          "}": 1197
+        },
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Stream Processing",
+      "en": {
+        "t": "The Stream of Groups",
+        "d": "The data stream arrives in nested groups: some are damaged, others half-finished. Each row is a sequence of brackets <code>( ) [ ] { }</code>. A <i>corrupted</i> row closes a bracket with the wrong one: the first wrong closing is worth 3 for <code>)</code>, 57 for <code>]</code>, 1197 for <code>}</code>. <b>P1:</b> add up the points of the corrupted rows. <b>P2:</b> <i>incomplete</i> rows are completed by closing everything: the score starts at 0 and for every closing added becomes ×5 + (1 for <code>)</code>, 2 for <code>]</code>, 3 for <code>}</code>); the result is the median value."
+      },
+      "vis": {
+        "it": "Le barre rosse sono le righe corrotte (punti di errore), le verdi quelle incomplete (punti di completamento).",
+        "en": "Red bars are corrupted rows (error points), green ones are incomplete rows (completion points)."
+      },
+      "help": [
+        "Tocca le parentesi per scrivere ogni riga.",
+        "Tap the brackets to write each row.",
+        "Punti degli errori",
+        "Error points",
+        "Punteggio mediano di completamento",
+        "Median completion score"
+      ]
+    },
+    "10": {
+      "t": "Il nodo del nastro",
+      "d": "Il nastro viene annodato con un hash: i passi dicono come stringerlo. <i>HASH</i> di un testo: parti da 0 e per ogni carattere somma il suo codice ASCII, moltiplica per 17 e prendi il resto della divisione per 256. <b>P1:</b> somma gli HASH di tutti i passi. <b>P2:</b> <code>etichetta=n</code> mette una lente di potenza n nella scatola HASH(etichetta) (sostituendola se c'è), <code>etichetta-</code> la toglie: somma (n. scatola + 1) × (posizione nella scatola) × potenza di ogni lente.",
+      "ex": "ab=3\ncd=4\nab-\nab=8",
+      "kind": "hash",
+      "p": {
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "Knot Hash",
+      "en": {
+        "t": "The Tape Knot",
+        "d": "The tape is tied with a hash: the steps say how to tighten it. The <i>HASH</i> of a text: start at 0 and for each character add its ASCII code, multiply by 17 and take the remainder of the division by 256. <b>P1:</b> add up the HASH of all steps. <b>P2:</b> <code>label=n</code> puts a lens of power n in box HASH(label) (replacing it if present), <code>label-</code> removes it: add (box number + 1) × (slot position) × power for every lens."
+      },
+      "vis": {
+        "it": "Ogni barra è il valore HASH di un passo.",
+        "en": "Each bar is the HASH value of a step."
+      },
+      "help": [
+        "Un passo per riga: etichetta=numero oppure etichetta-",
+        "One step per row: label=number or label-",
+        "Somma degli HASH",
+        "Sum of the HASHes",
+        "Potenza di focalizzazione",
+        "Focusing power"
+      ]
+    },
+    "11": {
+      "t": "La rotta senza mappa",
+      "d": "Una sonda segue istruzioni di rotta e deve sapere a che distanza finisce. Il sommergibile riceve ordini <code>forward</code>, <code>down</code>, <code>up</code>. <b>P1:</b> down/up cambiano la profondità: moltiplica avanzamento × profondità. <b>P2:</b> down/up cambiano l'inclinazione e forward scende di inclinazione × passi: stesso prodotto.",
+      "ex": "forward 3\ndown 4\nforward 6\nup 2\nforward 1",
+      "kind": "dive",
+      "p": {
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "Hex Ed",
+      "en": {
+        "t": "The Mapless Route",
+        "d": "A probe follows route instructions and must know how far it ends up. The submarine gets orders <code>forward</code>, <code>down</code>, <code>up</code>. <b>P1:</b> down/up change depth: multiply horizontal position × depth. <b>P2:</b> down/up change the aim and forward dives by aim × steps: same product."
+      },
+      "vis": {
+        "it": "Giallo: percorso della Parte 1; azzurro tratteggiato: percorso con l'inclinazione (Parte 2).",
+        "en": "Yellow: Part 1 route; dashed blue: route with aim (Part 2)."
+      },
+      "help": [
+        "Una riga per ordine: scegli la direzione e di quanto.",
+        "One row per order: choose the direction and how much.",
+        "Avanzamento × profondità",
+        "Position × depth",
+        "Con l'inclinazione",
+        "With aim"
+      ]
+    },
+    "12": {
+      "t": "L'idraulico digitale",
+      "d": "I tubi della macchina collegano stanze in gruppi che non comunicano tra loro. Ogni riga collega due numeri (due stanze, due lampade, due paesi). I collegamenti funzionano nei due sensi. <b>P1:</b> quanti numeri sono collegati (direttamente o no) al numero più basso. <b>P2:</b> in quanti gruppi separati si dividono tutti i numeri.",
+      "ex": "0 2\n1 1\n2 3\n3 4\n5 6\n6 7",
+      "kind": "components",
+      "p": {
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Digital Plumber",
+      "en": {
+        "t": "The Digital Plumber",
+        "d": "The machine's pipes link rooms into groups that do not talk to each other. Each row links two numbers (two rooms, two lamps, two towns). Links work both ways. <b>P1:</b> how many numbers are linked (directly or not) to the lowest number. <b>P2:</b> into how many separate groups all the numbers split."
+      },
+      "vis": {
+        "it": "Ogni barra è la dimensione di un gruppo collegato; il primo (in giallo) contiene il numero più basso.",
+        "en": "Each bar is the size of a linked group; the first (yellow) contains the lowest number."
+      },
+      "help": [
+        "Una riga per collegamento: i due numeri collegati.",
+        "One row per link: the two linked numbers.",
+        "Dimensione del gruppo del numero più basso",
+        "Size of the lowest number's group",
+        "Numero di gruppi",
+        "Number of groups"
+      ]
+    },
+    "13": {
+      "t": "Gli scanner sincronizzati",
+      "d": "Gli scanner girano su un quadrante: servono gli istanti in cui tutti guardano lo zero. Un quadrante ha i numeri da 0 a 11 in cerchio e parte da 3. Ogni riga lo gira a sinistra (<code>L</code>) o a destra (<code>R</code>) di un certo numero di scatti. <b>P1:</b> quante volte il quadrante si <i>ferma</i> su 0 dopo una rotazione. <b>P2:</b> quante volte passa da 0 in totale, anche durante le rotazioni.",
+      "ex": "R10\nL60\nR50\nL100",
+      "kind": "dial",
+      "p": {
+        "size": 12,
+        "start": 3,
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "Packet Scanners",
+      "en": {
+        "t": "The Synced Scanners",
+        "d": "The scanners spin around a dial: you need the moments when everyone looks at zero. A dial has the numbers 0 to 11 in a circle and starts at 3. Each row turns it left (<code>L</code>) or right (<code>R</code>) by a number of clicks. <b>P1:</b> how many times the dial <i>stops</i> on 0 after a rotation. <b>P2:</b> how many times it passes 0 in total, even during rotations."
+      },
+      "vis": {
+        "it": "La linea è la posizione del quadrante dopo ogni rotazione.",
+        "en": "The line is the dial position after each rotation."
+      },
+      "help": [
+        "Una riga per rotazione: scegli il verso e gli scatti.",
+        "One row per rotation: choose the direction and the clicks.",
+        "Fermate su 0",
+        "Stops on 0",
+        "Passaggi da 0",
+        "Passes through 0"
+      ]
+    },
+    "14": {
+      "t": "Il disco deframmentato",
+      "d": "Sul disco i blocchi pieni formano isole: contarle serve a deframmentarlo. Una mappa con caselle piene (<code>#</code>) e vuote. <b>P1:</b> quante caselle sono piene. <b>P2:</b> quante <i>regioni</i> ci sono, cioè gruppi di caselle piene collegate in su, giù, sinistra o destra.",
+      "ex": "#.#\n###\n...",
+      "kind": "regions",
+      "p": {
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "Disk Defragmentation",
+      "en": {
+        "t": "The Defragmented Disk",
+        "d": "On the disk the used blocks form islands: counting them helps defragment it. A map with filled (<code>#</code>) and empty cells. <b>P1:</b> how many cells are filled. <b>P2:</b> how many <i>regions</i> there are, meaning groups of filled cells connected up, down, left or right."
+      },
+      "vis": {
+        "it": "Ogni regione ha un colore diverso; le barre sono le dimensioni delle regioni.",
+        "en": "Each region has a different colour; bars are region sizes."
+      },
+      "help": [
+        "Tocca le caselle per riempirle o svuotarle.",
+        "Tap cells to fill or empty them.",
+        "Caselle piene",
+        "Filled cells",
+        "Regioni",
+        "Regions"
+      ]
+    },
+    "15": {
+      "t": "I generatori in duello",
+      "d": "Due generatori producono bit e il giudice confronta le colonne. Ogni riga è un numero binario. <b>P1:</b> in ogni colonna il bit più comune forma <i>gamma</i>, il meno comune <i>epsilon</i>: moltiplicali. <b>P2:</b> filtra le righe colonna per colonna tenendo il bit più comune (parità = 1) per <i>ossigeno</i> e il meno comune (parità = 0) per <i>CO₂</i>: moltiplicali.",
+      "ex": "101\n110\n011\n111\n100",
+      "kind": "bits",
+      "p": {
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Dueling Generators",
+      "en": {
+        "t": "The Dueling Generators",
+        "d": "Two generators produce bits and the judge compares the columns. Each row is a binary number. <b>P1:</b> in each column the most common bit builds <i>gamma</i>, the least common <i>epsilon</i>: multiply them. <b>P2:</b> filter rows column by column keeping the most common bit (tie = 1) for <i>oxygen</i> and the least common (tie = 0) for <i>CO₂</i>: multiply them."
+      },
+      "vis": {
+        "it": "Ogni colonna mostra quanti bit 1 ci sono: sopra metà delle righe vince l'1 per gamma.",
+        "en": "Each column shows how many 1 bits there are: above half of the rows, 1 wins for gamma."
+      },
+      "help": [
+        "Una riga per numero: scrivi solo 0 e 1.",
+        "One row per number: type only 0 and 1.",
+        "Gamma × epsilon",
+        "Gamma × epsilon",
+        "Ossigeno × CO₂",
+        "Oxygen × CO₂"
+      ]
+    },
+    "16": {
+      "t": "La danza dei programmi",
+      "d": "Una fila di programmi balla seguendo passi che si ripetono. Una corda di nodi: la testa si muove (R destra, L sinistra, U su, D giù) e ogni nodo segue quello davanti se si allontana di più di una casella (anche in diagonale). <b>P1:</b> quante caselle diverse tocca l'ultimo nodo con una corda di 2 nodi. <b>P2:</b> con 5 nodi.",
+      "ex": "R 4\nU 4\nL 3\nD 1\nR 4\nD 1\nL 5\nR 2",
+      "kind": "rope",
+      "p": {
+        "k1": 2,
+        "k2": 5,
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "Permutation Promenade",
+      "en": {
+        "t": "The Program Dance",
+        "d": "A row of programs dances following repeating steps. A rope of knots: the head moves (R right, L left, U up, D down) and each knot follows the one ahead if it gets more than one cell away (diagonals included). <b>P1:</b> how many different cells the last knot touches with a rope of 2 knots. <b>P2:</b> with 5 knots."
+      },
+      "vis": {
+        "it": "La linea è il cammino dell'ultimo nodo (Parte 2).",
+        "en": "The line is the path of the last knot (Part 2)."
+      },
+      "help": [
+        "Una riga per movimento: direzione e passi.",
+        "One row per move: direction and steps.",
+        "Caselle toccate (corda corta)",
+        "Cells touched (short rope)",
+        "Caselle toccate (corda lunga)",
+        "Cells touched (long rope)"
+      ]
+    },
+    "17": {
+      "t": "Il blocco che gira",
+      "d": "Il blocco gira e ogni giro inserisce nuovi numeri nel buffer. Ogni sasso ha un numero. A ogni battito: 0 diventa 1; un numero con cifre pari si divide a metà (le cifre di sinistra e di destra); altrimenti il numero è moltiplicato per 2024. <b>P1:</b> quanti sassi dopo 4 battiti. <b>P2:</b> dopo 12 battiti.",
+      "ex": "0\n1\n10\n99\n999",
+      "kind": "stones",
+      "p": {
+        "n1": 4,
+        "n2": 12,
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "Spinlock",
+      "en": {
+        "t": "The Spinlock",
+        "d": "The lock turns and every turn inserts new numbers into the buffer. Each stone has a number. At every blink: 0 becomes 1; a number with an even count of digits splits in half (left and right digits); otherwise the number is multiplied by 2024. <b>P1:</b> how many stones after 4 blinks. <b>P2:</b> after 12 blinks."
+      },
+      "vis": {
+        "it": "La curva è il numero di sassi dopo ogni battito.",
+        "en": "The curve is the number of stones after every blink."
+      },
+      "help": [
+        "Un sasso per riga: scrivi il suo numero.",
+        "One stone per row: type its number.",
+        "Sassi dopo i battiti della Parte 1",
+        "Stones after the Part 1 blinks",
+        "Sassi dopo i battiti della Parte 2",
+        "Stones after the Part 2 blinks"
+      ]
+    },
+    "18": {
+      "t": "Il duetto di segnali",
+      "d": "Due processori si scambiano segnali con piccole istruzioni. Una macchina ha un registro <code>X</code> = 1. <code>noop</code> dura 1 ciclo; <code>addx n</code> dura 2 cicli e alla fine somma n a X. <b>P1:</b> somma X × ciclo (X durante il ciclo) ai cicli 3, 10, 17… fino al 50. <b>P2:</b> lo schermo è largo 9 e a ogni ciclo accende il pixel della colonna corrente (da 0) se è a distanza ≤ 1 da X: quanti pixel si accendono in tutto.",
+      "ex": "addx 15\naddx -11\naddx 6\naddx -3\naddx 5\nnoop\naddx 1\naddx 5\nnoop\naddx -4\naddx 2\naddx 7\nnoop\naddx 3\naddx -2\nnoop\naddx 4\naddx 1\nnoop\naddx 6\naddx -8\naddx 3\nnoop\naddx 2\naddx 5",
+      "kind": "cpu",
+      "p": {
+        "first": 3,
+        "every": 7,
+        "last": 50,
+        "w": 9,
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Duet",
+      "en": {
+        "t": "The Signal Duet",
+        "d": "Two processors exchange signals with small instructions. A machine has a register <code>X</code> = 1. <code>noop</code> lasts 1 cycle; <code>addx n</code> lasts 2 cycles and adds n to X at the end. <b>P1:</b> add X × cycle (X during the cycle) at cycles 3, 10, 17… up to 50. <b>P2:</b> the screen is 9 wide and each cycle lights the pixel of the current column (from 0) if it is within 1 of X: how many pixels light up in total."
+      },
+      "vis": {
+        "it": "La linea è il valore di X a ogni ciclo.",
+        "en": "The line is the value of X at every cycle."
+      },
+      "help": [
+        "Una riga per istruzione: scegli noop oppure addx con un numero.",
+        "One row per instruction: choose noop or addx with a number.",
+        "Somma dei segnali",
+        "Sum of signals",
+        "Pixel accesi",
+        "Lit pixels"
+      ]
+    },
+    "19": {
+      "t": "Una serie di tubi",
+      "d": "Un pacchetto scivola lungo una serie di tubi che sale verso l'uscita. Mappa di altezze 0–9 con partenza <code>S</code> (altezza 0) e arrivo <code>E</code> (altezza 9). A ogni passo vai in una casella vicina al massimo 1 più in alto (scendere è libero). <b>P1:</b> passi minimi da S a E. <b>P2:</b> passi minimi partendo da una qualsiasi casella di altezza 0.",
+      "ex": "S1234\n00005\nE8765",
+      "kind": "hill",
+      "p": {
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "A Series of Tubes",
+      "en": {
+        "t": "A Series of Tubes",
+        "d": "A parcel slides along a series of tubes that climbs towards the exit. A height map 0–9 with start <code>S</code> (height 0) and end <code>E</code> (height 9). Each step goes to a neighbouring cell at most 1 higher (going down is free). <b>P1:</b> fewest steps from S to E. <b>P2:</b> fewest steps starting from any height-0 cell."
+      },
+      "vis": {
+        "it": "Le caselle più chiare sono più alte; il numero in ogni casella è la distanza da S.",
+        "en": "Lighter cells are higher; the number in each cell is the distance from S."
+      },
+      "help": [
+        "Tocca le caselle per cambiare altezza; usa S per la partenza ed E per l'arrivo.",
+        "Tap cells to change height; use S for the start and E for the end.",
+        "Passi minimi da S",
+        "Fewest steps from S",
+        "Passi minimi da quota 0",
+        "Fewest steps from height 0"
+      ]
+    },
+    "20": {
+      "t": "Lo sciame di particelle",
+      "d": "Le particelle dello sciame sono punti da collegare con cavi corti. Ogni riga è la posizione (x, y) di una lampadina da collegare con un cavo. Si collegano le coppie dalla più vicina alla più lontana. <b>P1:</b> dopo le prime 4 coppie considerate, moltiplica le dimensioni dei tre gruppi più grandi. <b>P2:</b> continua finché tutte le lampadine formano un gruppo solo: moltiplica le coordinate x delle due lampadine dell'ultimo cavo.",
+      "ex": "1 1\n2 1\n8 7\n9 8\n5 5\n20 3\n21 4",
+      "kind": "mst",
+      "p": {
+        "k": 4,
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "Particle Swarm",
+      "en": {
+        "t": "The Particle Swarm",
+        "d": "The swarm's particles are points to link with short cables. Each row is the position (x, y) of a bulb to link with a cable. Pairs are linked from the closest to the farthest. <b>P1:</b> after the first 4 pairs considered, multiply the sizes of the three largest groups. <b>P2:</b> keep going until all bulbs form a single group: multiply the x coordinates of the two bulbs of the last cable."
+      },
+      "vis": {
+        "it": "Le linee sono i cavi che servono per collegare tutto (i più corti possibile).",
+        "en": "Lines are the cables needed to link everything (as short as possible)."
+      },
+      "help": [
+        "Una riga per lampadina: coordinate x e y.",
+        "One row per bulb: x and y coordinates.",
+        "Prodotto dei 3 gruppi maggiori",
+        "Product of the 3 largest groups",
+        "Prodotto delle x dell'ultimo cavo",
+        "Product of the last cable's x values"
+      ]
+    },
+    "21": {
+      "t": "L'arte frattale",
+      "d": "Le luci di un quadro luminoso si accendono seguendo regole che si ripetono. Le luci di una griglia si accendono e spengono insieme. Una luce accesa resta accesa con 2 o 3 vicine accese (8 direzioni); una spenta si accende con esattamente 3. <b>P1:</b> luci accese dopo 3 passi. <b>P2:</b> dopo 6 passi, con i quattro angoli sempre accesi.",
+      "ex": ".#.#.#\n...##.\n#....#\n..#...\n#.#..#\n####..",
+      "kind": "life",
+      "p": {
+        "s1": 3,
+        "s2": 6,
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Fractal Art",
+      "en": {
+        "t": "The Fractal Art",
+        "d": "The lights of a glowing picture switch on following repeating rules. The lights of a grid switch on and off together. A lit light stays lit with 2 or 3 lit neighbours (8 directions); an unlit one lights up with exactly 3. <b>P1:</b> lights on after 3 steps. <b>P2:</b> after 6 steps, with the four corners always lit."
+      },
+      "vis": {
+        "it": "La mappa è lo stato dopo i passi della Parte 1; la curva conta le luci accese passo dopo passo.",
+        "en": "The map is the state after the Part 1 steps; the curve counts lit lights step by step."
+      },
+      "help": [
+        "Tocca le caselle per accendere o spegnere le luci.",
+        "Tap cells to switch lights on or off.",
+        "Luci accese",
+        "Lights on",
+        "Luci accese (angoli fissi)",
+        "Lights on (fixed corners)"
+      ]
+    },
+    "22": {
+      "t": "Il virus delle spore",
+      "d": "Il virus contagia le caselle e forma colonie separate. Una mappa con caselle piene (<code>#</code>) e vuote. <b>P1:</b> quante caselle sono piene. <b>P2:</b> quante <i>regioni</i> ci sono, cioè gruppi di caselle piene collegate in su, giù, sinistra o destra.",
+      "ex": "##.##\n#..#.\n..#..\n#.###",
+      "kind": "regions",
+      "p": {
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "Sporifica Virus",
+      "en": {
+        "t": "The Spore Virus",
+        "d": "The virus infects cells and forms separate colonies. A map with filled (<code>#</code>) and empty cells. <b>P1:</b> how many cells are filled. <b>P2:</b> how many <i>regions</i> there are, meaning groups of filled cells connected up, down, left or right."
+      },
+      "vis": {
+        "it": "Ogni regione ha un colore diverso; le barre sono le dimensioni delle regioni.",
+        "en": "Each region has a different colour; bars are region sizes."
+      },
+      "help": [
+        "Tocca le caselle per riempirle o svuotarle.",
+        "Tap cells to fill or empty them.",
+        "Caselle piene",
+        "Filled cells",
+        "Regioni",
+        "Regions"
+      ]
+    },
+    "23": {
+      "t": "Il coprocessore in fiamme",
+      "d": "Il coprocessore si surriscalda: i timer vanno contati giorno per giorno. Ogni creatura ha un timer (0–8). A ogni giorno scende di 1; a 0 ne nasce una nuova con timer 8 e la madre riparte da 6. <b>P1:</b> quante creature ci sono dopo 10 giorni. <b>P2:</b> dopo 40 giorni.",
+      "ex": "2\n3\n2\n0\n1",
+      "kind": "growth",
+      "p": {
+        "d1": 10,
+        "d2": 40,
+        "ico": ["🔩", "⚙️", "🔧"],
+        "tg": "🔩"
+      },
+      "insp": "Coprocessor Conflagration",
+      "en": {
+        "t": "The Burning Coprocessor",
+        "d": "The coprocessor overheats: the timers must be counted day by day. Each creature has a timer (0–8). Every day it drops by 1; at 0 a new one is born with timer 8 and the parent restarts at 6. <b>P1:</b> how many creatures after 10 days. <b>P2:</b> after 40 days."
+      },
+      "vis": {
+        "it": "La curva è il numero di creature giorno dopo giorno: cresce sempre più in fretta.",
+        "en": "The curve is the number of creatures day by day: it grows faster and faster."
+      },
+      "help": [
+        "Un timer per riga (da 0 a 8).",
+        "One timer per row (0 to 8).",
+        "Creature al giorno della Parte 1",
+        "Creatures on the Part 1 day",
+        "Creature al giorno della Parte 2",
+        "Creatures on the Part 2 day"
+      ]
+    },
+    "24": {
+      "t": "Il fossato elettromagnetico",
+      "d": "Il ponte sul fossato si costruisce combinando componenti con + e ×. Ogni riga ha un risultato e dei numeri: <code>risultato: a b c</code>. Si possono mettere tra i numeri operatori <code>+</code> e <code>×</code>, valutati da sinistra a destra (senza priorità). <b>P1:</b> somma i risultati delle righe realizzabili. <b>P2:</b> aggiungi l'operatore di concatenazione (12 e 3 → 123).",
+      "ex": "20: 4 5\n21: 3 7\n48: 4 8",
+      "kind": "equations",
+      "p": {
+        "ico": ["⚙️", "🔧", "🔩"],
+        "tg": "⚙️"
+      },
+      "insp": "Electromagnetic Moat",
+      "en": {
+        "t": "The Electromagnetic Moat",
+        "d": "The bridge over the moat is built by combining components with + and ×. Each row has a result and some numbers: <code>result: a b c</code>. Between the numbers you can put <code>+</code> and <code>×</code> operators, evaluated left to right (no precedence). <b>P1:</b> add up the results of the rows that can be made. <b>P2:</b> also allow the concatenation operator (12 and 3 → 123)."
+      },
+      "vis": {
+        "it": "Verde: realizzabile con + e ×; giallo: serve la concatenazione; rosso: impossibile.",
+        "en": "Green: possible with + and ×; yellow: needs concatenation; red: impossible."
+      },
+      "help": [
+        "Una riga per equazione: risultato e numeri.",
+        "One row per equation: result and numbers.",
+        "Somma con + e ×",
+        "Sum with + and ×",
+        "Somma con la concatenazione",
+        "Sum with concatenation"
+      ]
+    },
+    "25": {
+      "t": "Il problema dell'arresto",
+      "d": "La macchina si ferma solo quando il nastro esce dal suo limite. Ogni numero dice di quanti posti saltare; dopo il salto il numero cambia. <b>P1:</b> passi per uscire se ogni numero aumenta di 1. <b>P2:</b> come prima, ma se il numero è almeno 2 diminuisce di 1.",
+      "ex": "0\n3\n0\n1\n-3",
+      "kind": "jumps",
+      "p": {
+        "lim": 2,
+        "ico": ["🔧", "🔩", "⚙️"],
+        "tg": "🔧"
+      },
+      "insp": "The Halting Problem",
+      "en": {
+        "t": "The Halting Problem",
+        "d": "The machine stops only when the tape leaves its limit. Each number says how far to jump; after the jump it changes. <b>P1:</b> steps to get out if every number grows by 1. <b>P2:</b> the same, but if the number is at least 2 it decreases by 1."
+      },
+      "vis": {
+        "it": "La linea mostra la posizione a ogni passo (Parte 1); quando scende sotto 0 o supera la fine sei fuori.",
+        "en": "The line shows the position at each step (Part 1); once it leaves the list you are out."
+      },
+      "help": [
+        "Un salto per riga: scrivi il numero (anche negativo).",
+        "One jump per row: type the number (negatives allowed).",
+        "Passi per uscire",
+        "Steps to get out",
+        "Passi con la nuova regola",
+        "Steps with the new rule"
+      ]
+    }
+  },
+  "ui": {
+    "it": {},
+    "en": {}
+  }
+}

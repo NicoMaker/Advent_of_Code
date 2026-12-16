@@ -243,6 +243,11 @@
           { t: "num", l: "B a", d: "" },
         ],
       }),
+      to: (s) =>
+        s.rows
+          .filter((r) => r.every((v) => String(v ?? "").trim() !== ""))
+          .map(([a, b, c, d]) => `${a}-${b} ${c}-${d}`)
+          .join("\n"),
       from: (t) => ({
         rows: lines(t).map((l) => ints(l).map(Math.abs).slice(0, 4)),
       }),

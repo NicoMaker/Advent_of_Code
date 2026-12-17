@@ -49,10 +49,18 @@ const dayState = (n) => {
   const at = new Date(YEAR, 11, n);
   const count = YEAR_INFO[YEAR]?.dayCount ?? 25;
   if (n > count) return { at, s: "wait" };
+  /* prima della mezzanotte del suo giorno resta chiuso, anche se è già scritto */
   return {
     at,
-    s: n <= D.length ? "ready" : Date.now() >= +at ? "dev" : "wait",
+    s: Date.now() < +at ? "wait" : n <= D.length ? "ready" : "dev",
   };
+};
+
+/* quanti giorni di fila sono aperti adesso */
+const readyCount = () => {
+  let k = 0;
+  while (k < D.length && dayState(k + 1).s == "ready") k++;
+  return k;
 };
 
 const cd = (at) => {

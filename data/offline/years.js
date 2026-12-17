@@ -406,6 +406,6 @@ AOC_DATA["years"] = {
       it: "Completa le sfide del calendario e aiuta a preparare il Natale.",
       en: "Complete the calendar challenges and help get Christmas ready.",
     },
-    ready: 16,
+    ready: 25,
   },
 };

@@ -31,7 +31,7 @@ function route() {
       ? "aoc-years"
       : n == null || n < 1 || n > count
         ? "aoc-tree"
-        : n <= D.length
+        : dayState(n).s == "ready"
           ? "aoc-day"
           : "aoc-locked",
     e = document.createElement(tag);

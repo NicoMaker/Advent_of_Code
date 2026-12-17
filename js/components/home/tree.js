@@ -65,8 +65,9 @@ customElements.define(
     connectedCallback() {
       let n = 1,
         count = YEAR_INFO[YEAR]?.dayCount ?? 25,
+        open = readyCount(),
         tiers = treeTiers(count),
-        h = `<header class="hero"><button class="back year-back" type="button">← ${tr("years")}</button><h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr(D.length >= count ? "yearReady" : "pick", D.length, count - D.length)}</p>${D.length < count ? `<div class="nextbox">${tr("nextday")} ${D.length + 1} · <aoc-status n="${D.length + 1}"></aoc-status></div>` : ""}<aoc-natale home></aoc-natale><aoc-links home year="${YEAR}"></aoc-links></header><div class="xtree"><div class="star">⭐</div>`;
+        h = `<header class="hero"><button class="back year-back" type="button">← ${tr("years")}</button><h1>🎄 ${tr("title")} ${YEAR}</h1><p class="sub">${tr(open >= count ? "yearReady" : "pick", open >= count ? count : open, count - open)}</p>${open < count ? `<div class="nextbox">${tr("nextday")} ${open + 1} · <aoc-status n="${open + 1}"></aoc-status></div>` : ""}<aoc-natale home></aoc-natale><aoc-links home year="${YEAR}"></aoc-links></header><div class="xtree"><div class="star">⭐</div>`;
       tiers.forEach((rows, t) => {
         h += `<div class="tier t${t}"><aoc-decor t="${t}"></aoc-decor>`;
         for (const c of rows) {

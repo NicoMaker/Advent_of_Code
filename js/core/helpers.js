@@ -29,9 +29,44 @@ const DAY_ICONS = [
   "🎉",
 ];
 const EXTRA_ICONS = [
-  "🎶", "🍫", "🥛", "🧣", "🎿", "⛷️", "🐧", "🔥", "❤️", "🚀", "🎮", "💻", "🤖",
-  "🧮", "🔍", "🏆", "🎯", "🔑", "💡", "🧠", "📅", "🗺️", "🧭", "🎲", "🌈", "🌙",
-  "☃️", "🦃", "🥕", "🍊", "🍎", "🧁", "🎂", "🥇", "🐻", "🦊", "🐱", "🐶",
+  "🎶",
+  "🍫",
+  "🥛",
+  "🧣",
+  "🎿",
+  "⛷️",
+  "🐧",
+  "🔥",
+  "❤️",
+  "🚀",
+  "🎮",
+  "💻",
+  "🤖",
+  "🧮",
+  "🔍",
+  "🏆",
+  "🎯",
+  "🔑",
+  "💡",
+  "🧠",
+  "📅",
+  "🗺️",
+  "🧭",
+  "🎲",
+  "🌈",
+  "🌙",
+  "☃️",
+  "🦃",
+  "🥕",
+  "🍊",
+  "🍎",
+  "🧁",
+  "🎂",
+  "🥇",
+  "🐻",
+  "🦊",
+  "🐱",
+  "🐶",
 ];
 const ICON_OPTIONS = [...new Set([...DAY_ICONS, ...EXTRA_ICONS])];
 /* qualsiasi emoji/simbolo va bene: niente spazi né caratteri HTML, max 8 caratteri */
@@ -75,10 +110,12 @@ function iconOptions(selected) {
   const list = ICON_OPTIONS.includes(selected)
     ? ICON_OPTIONS
     : [selected, ...ICON_OPTIONS];
-  return list.map(
-    (icon) =>
-      `<option value="${icon}"${icon == selected ? " selected" : ""}>${icon}</option>`,
-  ).join("");
+  return list
+    .map(
+      (icon) =>
+        `<option value="${icon}"${icon == selected ? " selected" : ""}>${icon}</option>`,
+    )
+    .join("");
 }
 function officialDayTitle(n, year = YEAR) {
   return YEAR_INFO[year]?.titles?.[n - 1] ?? null;

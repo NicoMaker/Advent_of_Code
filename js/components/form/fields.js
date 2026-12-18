@@ -54,7 +54,9 @@ function shiftIconPrefs(form, path, removed) {
 
 /* icona valida per una riga: una della lista oppure QUALSIASI emoji scritta dall'utente */
 const chosenIcon = (form, icons, path) =>
-  icons?.length && validIcon(form.iconPrefs[path]) ? form.iconPrefs[path] : null;
+  icons?.length && validIcon(form.iconPrefs[path])
+    ? form.iconPrefs[path]
+    : null;
 
 /* testo di una riga: icona scelta + numero (es. "🎁 2") */
 function rowTag(form, text, path, icons, index) {
@@ -89,7 +91,8 @@ function iconPicker(form, icons, path, label) {
   other.value = CUSTOM;
   other.title = description;
   const show = (icon) => {
-    if (![...picker.options].some((o) => o.value == icon)) addOption(icon, other);
+    if (![...picker.options].some((o) => o.value == icon))
+      addOption(icon, other);
     picker.value = icon;
   };
   show(chosenIcon(form, icons, path) ?? icons[0]);

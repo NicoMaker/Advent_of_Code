@@ -52,31 +52,49 @@ function shiftIconPrefs(form, path, removed) {
   saveIconPrefs(form);
 }
 
+/* icona valida per una riga: una della lista oppure QUALSIASI emoji scritta dall'utente */
+const chosenIcon = (form, icons, path) =>
+  icons?.length && validIcon(form.iconPrefs[path]) ? form.iconPrefs[path] : null;
+
 /* testo di una riga: icona scelta + numero (es. "🎁 2") */
 function rowTag(form, text, path, icons, index) {
-  const chosen = icons?.includes(form.iconPrefs[path])
-    ? form.iconPrefs[path]
-    : null;
+  const chosen = chosenIcon(form, icons, path);
   if (!text) return `${chosen ?? icons?.[0] ?? "•"} ${index + 1}`;
   return chosen ? text.replace(/^[^\p{L}\p{N}\s]+/u, chosen) : text;
 }
 
 function iconPicker(form, icons, path, label) {
   if (!icons?.length) return null;
-  const picker = mk("select", "field-icon"),
-    description = tr("chooseIcon", label);
+  const wrap = mk("span", "icon-wrap"),
+    picker = mk("select", "field-icon"),
+    custom = mk("input", "field-icon-custom"),
+    description = tr("chooseIcon", label),
+    CUSTOM = "__custom__";
   picker.setAttribute("aria-label", description);
   picker.title = description;
-  icons.forEach((icon) => {
+  custom.type = "text";
+  custom.maxLength = 16;
+  custom.autocomplete = "off";
+  custom.placeholder = "✍️";
+  custom.hidden = true;
+  custom.setAttribute("aria-label", description);
+  const addOption = (icon, before) => {
     const option = mk("option", "", icon);
     option.value = icon;
-    picker.append(option);
-  });
-  picker.value = icons.includes(form.iconPrefs[path])
-    ? form.iconPrefs[path]
-    : icons[0];
-  picker.onchange = () => {
-    form.iconPrefs[path] = picker.value;
+    before ? picker.insertBefore(option, before) : picker.append(option);
+    return option;
+  };
+  icons.forEach((icon) => addOption(icon));
+  const other = addOption("✍️", null);
+  other.value = CUSTOM;
+  other.title = description;
+  const show = (icon) => {
+    if (![...picker.options].some((o) => o.value == icon)) addOption(icon, other);
+    picker.value = icon;
+  };
+  show(chosenIcon(form, icons, path) ?? icons[0]);
+  const apply = (icon) => {
+    form.iconPrefs[path] = icon;
     saveIconPrefs(form);
     /* aggiorna subito il testo della riga collegata a questa icona */
     const tag = picker.closest(".frow")?.querySelector(".tag");
@@ -89,11 +107,38 @@ function iconPicker(form, icons, path, label) {
         +tag.dataset.index,
       );
     if (path == "grid")
-      form
-        .querySelectorAll(".gc.on")
-        .forEach((cell) => (cell.value = picker.value));
+      form.querySelectorAll(".gc.on").forEach((cell) => (cell.value = icon));
   };
-  return picker;
+  picker.onchange = () => {
+    if (picker.value == CUSTOM) {
+      /* "✍️": scrivi o incolla la tua emoji */
+      show(chosenIcon(form, icons, path) ?? icons[0]);
+      custom.hidden = false;
+      custom.value = "";
+      custom.focus();
+      return;
+    }
+    custom.hidden = true;
+    apply(picker.value);
+  };
+  const commit = () => {
+    const icon = custom.value.trim();
+    custom.hidden = true;
+    if (!validIcon(icon)) return;
+    show(icon);
+    apply(icon);
+  };
+  custom.onchange = commit;
+  custom.onblur = () => (custom.hidden = true);
+  custom.onkeydown = (e) => {
+    if (e.key == "Enter") {
+      e.preventDefault();
+      commit();
+    }
+    if (e.key == "Escape") custom.hidden = true;
+  };
+  wrap.append(picker, custom);
+  return wrap;
 }
 
 function fieldLabel(c, form, path, icons = c.icons, fieldId) {

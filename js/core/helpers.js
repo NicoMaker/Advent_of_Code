@@ -28,18 +28,30 @@ const DAY_ICONS = [
   "🛎️",
   "🎉",
 ];
-const ICON_OPTIONS = [...new Set(DAY_ICONS)];
+const EXTRA_ICONS = [
+  "🎶", "🍫", "🥛", "🧣", "🎿", "⛷️", "🐧", "🔥", "❤️", "🚀", "🎮", "💻", "🤖",
+  "🧮", "🔍", "🏆", "🎯", "🔑", "💡", "🧠", "📅", "🗺️", "🧭", "🎲", "🌈", "🌙",
+  "☃️", "🦃", "🥕", "🍊", "🍎", "🧁", "🎂", "🥇", "🐻", "🦊", "🐱", "🐶",
+];
+const ICON_OPTIONS = [...new Set([...DAY_ICONS, ...EXTRA_ICONS])];
+/* qualsiasi emoji/simbolo va bene: niente spazi né caratteri HTML, max 8 caratteri */
+const validIcon = (v) =>
+  typeof v == "string" &&
+  [...v].length > 0 &&
+  [...v].length <= 8 &&
+  !/[\s<>&"'`]/.test(v);
 const dayIconKey = (year, day) => `aoc-icon-${year}-${day}`;
 const dayDetailKey = (year, day, field) => `aoc-${field}-${year}-${day}`;
 function dayIcon(n, year = YEAR) {
   try {
     const savedIcon = localStorage.getItem(dayIconKey(year, n));
-    if (ICON_OPTIONS.includes(savedIcon)) return savedIcon;
+    if (validIcon(savedIcon)) return savedIcon;
   } catch (e) {}
   return DAY_ICONS[(n - 1) % DAY_ICONS.length];
 }
 function setDayIcon(n, icon, year = YEAR) {
-  if (!ICON_OPTIONS.includes(icon)) return;
+  icon = (icon ?? "").trim();
+  if (!validIcon(icon)) return;
   try {
     localStorage.setItem(dayIconKey(year, n), icon);
   } catch (e) {}
@@ -56,8 +68,14 @@ function setDayDetail(n, field, value, year = YEAR) {
     localStorage.setItem(dayDetailKey(year, n, field), value);
   } catch (e) {}
 }
+/* campo "scrivi o incolla la tua emoji" accanto al menu */
+const iconCustomInput = () =>
+  `<input class="icon-custom" type="text" maxlength="16" autocomplete="off" placeholder="✍️ emoji…" aria-label="emoji">`;
 function iconOptions(selected) {
-  return ICON_OPTIONS.map(
+  const list = ICON_OPTIONS.includes(selected)
+    ? ICON_OPTIONS
+    : [selected, ...ICON_OPTIONS];
+  return list.map(
     (icon) =>
       `<option value="${icon}"${icon == selected ? " selected" : ""}>${icon}</option>`,
   ).join("");

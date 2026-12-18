@@ -90,3 +90,7 @@
   margin-top: var(--sp-2);
   font-size: clamp(28px, 7vw, 40px);
 }
+
+.locked-page .icon-picker {
+  margin: var(--sp-2) 0 var(--sp-3);
+}

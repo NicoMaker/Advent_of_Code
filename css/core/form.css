@@ -81,6 +81,23 @@ textarea {
   cursor: pointer;
 }
 
+.icon-wrap {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+}
+.field-icon-custom {
+  width: 3.6rem;
+  min-width: 0;
+  padding: 2px 6px;
+  font-size: 0.95rem;
+  text-align: center;
+}
+.field-icon-custom[hidden] {
+  display: none;
+}
+
 /* una riga del modulo (un viaggio, una coppia, …) */
 .frow {
   display: flex;

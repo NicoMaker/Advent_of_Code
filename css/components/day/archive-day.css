@@ -55,6 +55,16 @@
   background: #10251d;
   cursor: pointer;
 }
+.icon-picker .icon-custom {
+  width: 9rem;
+  padding: 0.45rem 0.7rem;
+  color: var(--text);
+  font: inherit;
+  text-align: center;
+  border: 1px solid #ffffff30;
+  border-radius: 0.6rem;
+  background: #10251d;
+}
 .archive-page .year-back {
   align-self: center;
 }

@@ -13,7 +13,7 @@ function gridCells() {
       inp.maxLength = 2;
       inp.autocomplete = "off";
       inp.value =
-        F.vals.length == 2 && c == "#" && F.icons?.includes(this.iconPrefs.grid)
+        F.vals.length == 2 && c == "#" && (F.icons?.length && validIcon(this.iconPrefs.grid))
           ? this.iconPrefs.grid
           : (F.show?.[c] ?? c);
       if (F.vals.length > 2) inp.style.setProperty("--v", c); // colore in base all’altezza
@@ -26,7 +26,7 @@ function gridCells() {
         inp.value =
           F.vals.length == 2 &&
           v == "#" &&
-          F.icons?.includes(this.iconPrefs.grid)
+          (F.icons?.length && validIcon(this.iconPrefs.grid))
             ? this.iconPrefs.grid
             : (F.show?.[v] ?? v);
         if (F.vals.length > 2) inp.style.setProperty("--v", v);

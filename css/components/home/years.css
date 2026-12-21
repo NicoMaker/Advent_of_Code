@@ -33,6 +33,7 @@ aoc-years {
   min-height: 145px;
   color: var(--text);
   cursor: pointer;
+  text-align: center;
   transition:
     transform 0.2s ease,
     border-color 0.2s ease,
@@ -44,11 +45,12 @@ aoc-years {
   border-color: var(--gold);
 }
 .year-card.current {
-  border-color: var(--gold);
-  box-shadow: 0 0 18px #ffd16633;
+  border-color: color-mix(in srgb, var(--gold) 60%, transparent);
+  background-color: #f6c4530d;
 }
 .year-card strong {
-  font: 700 1.8rem var(--display, var(--font));
+  font: 700 1.7rem var(--font-mono);
+  letter-spacing: -0.04em;
 }
 .year-card > span:last-child {
   color: var(--mut);

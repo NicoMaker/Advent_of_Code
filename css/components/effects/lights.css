@@ -11,6 +11,7 @@ aoc-lights {
   display: flex;
   justify-content: space-around;
   height: 22px;
+  opacity: 0.55;
   pointer-events: none;
 }
 aoc-lights::before {
@@ -23,10 +24,10 @@ aoc-lights::before {
   background: #0008;
 }
 aoc-lights i {
-  width: 9px;
-  height: 12px;
+  width: 6px;
+  height: 8px;
   border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
   background: var(--c);
-  box-shadow: 0 0 10px 3px var(--c);
+  box-shadow: 0 0 8px 2px var(--c);
   animation: blink 1.3s ease-in-out infinite alternate;
 }

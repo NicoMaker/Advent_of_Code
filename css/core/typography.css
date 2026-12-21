@@ -6,7 +6,7 @@ h2,
 h3 {
   margin: 0;
   text-wrap: balance;
-  letter-spacing: 0.01em;
+  letter-spacing: -0.01em;
 }
 p {
   margin: 0 0 var(--sp-2);
@@ -14,23 +14,19 @@ p {
 }
 
 h1 {
-  font: 700 clamp(36px, 9.5vw, 64px) / 1.05 var(--font-display);
+  font: 700 clamp(36px, 9vw, 64px) / 1.04 var(--font-display);
+  letter-spacing: -0.03em;
   text-align: center;
-  background: linear-gradient(
-    180deg,
-    #fff 0%,
-    var(--gold-400) 55%,
-    #e0a32a 100%
-  );
+  background: linear-gradient(180deg, #fff 20%, var(--gold-400) 130%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: transparent;
-  filter: drop-shadow(0 3px 0 #7a0f19) drop-shadow(0 10px 20px #000a);
 }
 
 h2 {
-  font: 700 clamp(24px, 5.6vw, 32px) / 1.2 var(--font-display);
+  font: 700 clamp(22px, 5vw, 30px) / 1.2 var(--font-display);
+  letter-spacing: -0.02em;
   color: var(--snow);
 }
 h3 {
@@ -54,9 +50,10 @@ h3 {
   gap: var(--sp-3);
   margin: 0 0 var(--sp-3);
   font: 700 0.78rem / 1.2 var(--font);
-  letter-spacing: 0.14em;
+  font-family: var(--font-mono);
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #ffc2c8;
+  color: var(--mut);
 }
 .step-n {
   display: inline-grid;
@@ -65,15 +62,11 @@ h3 {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  font: 800 0.85rem/1 var(--font);
+  font: 700 0.8rem/1 var(--font-mono);
   letter-spacing: 0;
-  color: #2b1d00;
-  background: radial-gradient(
-    circle at 30% 30%,
-    var(--gold-300),
-    var(--gold-600)
-  );
-  box-shadow: 0 4px 12px -4px #ffd166aa;
+  color: var(--gold);
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, transparent);
+  background: color-mix(in srgb, var(--gold) 12%, transparent);
 }
 
 /* suggerimento sopra ai campi */
@@ -81,8 +74,8 @@ h3 {
   margin: 0 0 var(--sp-3);
   padding: var(--sp-3) var(--sp-4);
   font-size: 0.95rem;
-  border: 1px solid #d6283933;
-  border-left: 3px solid var(--red-500);
-  border-radius: 6px var(--radius-sm) var(--radius-sm) 6px;
-  background: #d628391a;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--gold);
+  border-radius: 4px var(--radius-sm) var(--radius-sm) 4px;
+  background: color-mix(in srgb, var(--gold) 6%, transparent);
 }

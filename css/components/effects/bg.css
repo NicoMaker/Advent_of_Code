@@ -9,15 +9,22 @@ aoc-bg {
   overflow: hidden;
   pointer-events: none;
 }
+/* griglia di puntini, stile editor */
+aoc-bg {
+  background-image: radial-gradient(#ffffff0f 1px, transparent 1px);
+  background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(180deg, #000 0%, #0004 85%);
+  mask-image: linear-gradient(180deg, #000 0%, #0004 85%);
+}
 /* macchie di luce che si muovono lente */
 aoc-bg::before {
   content: "";
   position: absolute;
   inset: -20%;
   background:
-    radial-gradient(40% 40% at 20% 30%, #e6394622, transparent 70%),
-    radial-gradient(35% 35% at 80% 20%, #ffd16620, transparent 70%),
-    radial-gradient(45% 45% at 60% 80%, #2a9d8f2a, transparent 70%);
+    radial-gradient(40% 40% at 15% 25%, #2fbf7120, transparent 70%),
+    radial-gradient(35% 35% at 85% 15%, #f6c45314, transparent 70%),
+    radial-gradient(45% 45% at 60% 85%, #1f8a5e22, transparent 70%);
   animation: aurora-blobs 18s ease-in-out infinite alternate;
 }
 /* aurora boreale */
@@ -28,9 +35,9 @@ aoc-bg::after {
   background: conic-gradient(
     from 200deg at 50% -20%,
     transparent 0 30%,
-    #2dd4a233 38%,
-    #7c5cff22 46%,
-    #f6c45322 54%,
+    #2dd4a222 38%,
+    #7c5cff14 46%,
+    #f6c45316 54%,
     transparent 62% 100%
   );
   filter: blur(40px);
@@ -55,8 +62,8 @@ aoc-bg::after {
   bottom: -4vmin;
   font-size: 62vmin;
   line-height: 1;
-  opacity: 0.05;
-  filter: blur(1px);
+  opacity: 0.025;
+  filter: blur(2px);
   user-select: none;
 }
 

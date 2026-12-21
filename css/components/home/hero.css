@@ -68,11 +68,11 @@ aoc-natale .note {
   display: inline-block;
   margin: 0 0 var(--sp-3);
   padding: 4px 14px;
-  color: #ffd9dd;
+  color: var(--tx);
   font-weight: 600;
-  border: 1px solid #d6283955;
+  border: 1px solid var(--line-strong);
   border-radius: 999px;
-  background: #d628391f;
+  background: #ffffff0a;
 }
 .hero aoc-natale .note {
   margin: 0;
@@ -116,4 +116,21 @@ aoc-natale .note {
   aoc-tree > .tree-legend {
     align-self: start;
   }
+}
+
+
+/* "Cambia anno": freccia indietro + calendario, ben visibile */
+.year-back {
+  gap: 8px;
+  padding-inline: 14px 18px;
+  color: var(--gold);
+  border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+  background: color-mix(in srgb, var(--gold) 9%, transparent);
+  font-weight: 700;
+}
+.year-back .ico-back {
+  transition: transform 0.25s ease;
+}
+.year-back:hover .ico-back {
+  transform: translateX(-3px);
 }

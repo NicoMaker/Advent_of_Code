@@ -68,3 +68,11 @@ aoc-day > .card:first-of-type {
     grid-area: foot;
   }
 }
+
+/* badge di stato: spazio sotto, così non tocca il titolo */
+.card > aoc-status {
+  margin-bottom: var(--sp-3);
+}
+.card > aoc-status + h2 {
+  margin-top: 0;
+}

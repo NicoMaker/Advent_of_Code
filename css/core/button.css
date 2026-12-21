@@ -12,7 +12,7 @@
   min-height: 44px;
   padding: 10px 20px;
   border-radius: 999px;
-  font: 600 0.95rem/1.2 var(--font);
+  font: 600 0.92rem/1.2 var(--font);
   text-decoration: none;
   transition:
     transform 0.15s,
@@ -21,53 +21,35 @@
     border-color 0.2s;
 }
 
-/* principale: pallina di Natale rossa */
+/* principale: oro pieno, testo scuro */
 .btn {
-  color: #fff;
-  border: 1px solid #ffd16688;
-  background: linear-gradient(180deg, var(--red-400), #b61a2a);
+  color: #1c1400;
+  border: 1px solid #ffe29a;
+  background: var(--accent-grad);
   box-shadow:
-    0 8px 20px -8px var(--red-500),
-    inset 0 1px 0 #ffffff55;
-  text-shadow: 0 1px 2px #0006;
-}
-.btn::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    110deg,
-    transparent 35%,
-    #fff6 50%,
-    transparent 65%
-  );
-  transform: translateX(-120%);
-  transition: transform 0.6s;
-  pointer-events: none;
-}
-.btn:hover::after {
-  transform: translateX(120%);
+    0 6px 18px -8px color-mix(in srgb, var(--gold) 70%, transparent),
+    inset 0 1px 0 #fff8;
 }
 
-/* secondario: vetro verde pino */
+/* secondario: contorno sottile */
 .back {
   color: var(--tx);
-  border: 1px solid #52b78855;
-  background: color-mix(in srgb, var(--pine-500) 30%, transparent);
+  border: 1px solid var(--line-strong);
+  background: #ffffff0a;
 }
 
 .btn:hover:not(:disabled),
 .back:hover:not(:disabled) {
-  transform: translateY(-2px);
+  transform: translateY(-1px);
 }
 .btn:hover:not(:disabled) {
   box-shadow:
-    0 12px 26px -8px var(--red-500),
-    inset 0 1px 0 #ffffff55;
+    0 10px 24px -8px color-mix(in srgb, var(--gold) 80%, transparent),
+    inset 0 1px 0 #fff8;
 }
 .back:hover:not(:disabled) {
-  background: color-mix(in srgb, var(--pine-500) 55%, transparent);
-  box-shadow: 0 10px 24px -10px #2fbf71aa;
+  border-color: color-mix(in srgb, var(--gold) 55%, transparent);
+  background: #ffffff14;
 }
 .btn:active:not(:disabled),
 .back:active:not(:disabled) {
@@ -83,11 +65,12 @@
 .btn.add {
   align-self: flex-start;
   margin-top: var(--sp-2);
-  background: linear-gradient(180deg, var(--pine-400), var(--pine-500));
+  color: #02140b;
+  background: linear-gradient(180deg, #5be39a, var(--pine-400));
   border-color: #b9ffd288;
   box-shadow:
-    0 8px 20px -8px #2fbf71,
-    inset 0 1px 0 #ffffff55;
+    0 6px 18px -8px #2fbf71,
+    inset 0 1px 0 #fff7;
 }
 
 /* ✕ rotondo per togliere una riga */
@@ -114,4 +97,23 @@
   width: 36px;
   height: 36px;
   font-size: 12px;
+}
+
+/* icona calendario: gli anelli si alzano al passaggio, i giorni si accendono */
+.ico-cal .cal-rings {
+  transition: transform 0.25s ease;
+}
+.ico-cal .cal-dots {
+  stroke-width: 2.6;
+}
+:is(.year-back, .chip2.yrs):hover .ico-cal .cal-rings {
+  transform: translateY(-1.5px);
+}
+:is(.year-back, .chip2.yrs):hover .ico-cal .cal-dots {
+  animation: cal-blink 0.9s ease-in-out infinite alternate;
+}
+@keyframes cal-blink {
+  to {
+    opacity: 0.25;
+  }
 }

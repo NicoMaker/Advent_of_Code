@@ -1,31 +1,11 @@
 /* <aoc-decor t="0">: addobbi dentro un piano dell'albero — festoni, luci che lampeggiano, fiocchi, campanelle */
-const DECOR = {
-  0: {
-    f: [0.62, 0.9],
-    edge: (f) => [50 - f * 50, 50 + f * 50],
-    bows: [
-      [22, 88],
-      [78, 88],
-    ],
-  },
-  1: {
-    f: [0.5, 0.85],
-    edge: (f) => [50 - f * 50, 50 + f * 50],
-    bows: [
-      [18, 90],
-      [82, 90],
-    ],
-  },
-  2: {
-    f: [0.38, 0.82],
-    edge: (f) => [16 * (1 - f), 100 - 16 * (1 - f)],
-    bows: [
-      [6, 92],
-      [94, 92],
-    ],
-  },
-};
-const LIGHTS = ["#ffd166", "#ff6b6b", "#6bd6ff", "#b9ff8a", "#ff9ee8"];
+/* data/config.json: edge = [a0, a1, b0, b1] → bordi a x = [a0 + a1·f, b0 + b1·f] */
+const DECOR = AOC_DATA.config.decor,
+  edgeOf = (t, f) => {
+    const [a0, a1, b0, b1] = DECOR[t].edge;
+    return [a0 + a1 * f, b0 + b1 * f];
+  };
+const LIGHTS = AOC_DATA.config.lights;
 customElements.define(
   "aoc-decor",
   class extends HTMLElement {
@@ -35,7 +15,7 @@ customElements.define(
         dots = "",
         k = 0;
       for (const f of c.f) {
-        const [a, b] = c.edge(f),
+        const [a, b] = edgeOf(+this.getAttribute("t"), f),
           x0 = a + 5,
           x1 = b - 5,
           y0 = f * 100,

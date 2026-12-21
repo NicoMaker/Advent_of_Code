@@ -22,12 +22,3 @@ FORMS[10] = {
     ]),
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi una variazione": "+ Add a change",
-  Segno: "Sign",
-  "➕ Sale": "➕ Up",
-  "➖ Scende": "➖ Down",
-  "Di quanto": "By how much",
-});

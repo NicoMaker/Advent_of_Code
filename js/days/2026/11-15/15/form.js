@@ -16,10 +16,3 @@ FORMS[15] = {
     return { head: h || "150", rows: r.map((l) => [l.trim()]) };
   },
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "Litri da versare": "Liters to pour",
-  "+ Aggiungi una botte": "+ Add a barrel",
-  Litri: "Liters",
-});

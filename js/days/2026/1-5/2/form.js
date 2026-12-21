@@ -24,14 +24,3 @@ FORMS[2] = {
     ]),
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi un movimento": "+ Add a move",
-  Direzione: "Direction",
-  "➡ Destra": "➡ Right",
-  "⬅ Sinistra": "⬅ Left",
-  "⬆ Su": "⬆ Up",
-  "⬇ Giù": "⬇ Down",
-  Passi: "Steps",
-});

@@ -22,11 +22,3 @@ FORMS[13] = {
     }),
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi una preferenza": "+ Add a preference",
-  "Chi siede": "Who sits",
-  "Accanto a": "Next to",
-  Felicità: "Happiness",
-});

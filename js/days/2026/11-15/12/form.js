@@ -22,11 +22,3 @@ FORMS[12] = {
     }),
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi una tappa": "+ Add a leg",
-  Da: "From",
-  A: "To",
-  "Distanza (km)": "Distance (km)",
-});

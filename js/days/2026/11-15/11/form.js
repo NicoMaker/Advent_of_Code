@@ -31,12 +31,3 @@ FORMS[11] = {
     return { head: h || "1000", rows: r.map((l) => l.split(" ")) };
   },
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "Durata della gara (secondi)": "Race duration (seconds)",
-  Nome: "Name",
-  "Velocità (km/s)": "Speed (km/s)",
-  "Secondi di corsa": "Seconds running",
-  "Secondi di riposo": "Seconds resting",
-});

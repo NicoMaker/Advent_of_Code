@@ -22,11 +22,3 @@ FORMS[19] = {
     }),
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi un cavo": "+ Add a cable",
-  "Villaggio A": "Village A",
-  "Villaggio B": "Village B",
-  Metri: "Metres",
-});

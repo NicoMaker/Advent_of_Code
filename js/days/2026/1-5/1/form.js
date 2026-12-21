@@ -25,9 +25,3 @@ FORMS[1] = {
       : [[]],
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi un carico": "+ Add a load",
-  Carico: "Load",
-});

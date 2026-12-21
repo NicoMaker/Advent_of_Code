@@ -5,9 +5,3 @@ FORMS[7] = rowsTxt({
     { t: "br", l: "Tocca le parentesi", d: "", icons: ["🧩", "🔗", "🔐"] },
   ],
 });
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi una riga": "+ Add a row",
-  "Tocca le parentesi": "Tap the brackets",
-});

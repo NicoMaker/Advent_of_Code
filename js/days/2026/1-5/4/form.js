@@ -11,10 +11,3 @@ FORMS[4] = {
   to: (s) => s.rows.map((r) => `${r[0]}-${r[1]},${r[2]}-${r[3]}`).join("\n"),
   from: (t) => ({ rows: lines(t).map((l) => l.split(/[-,]/)) }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi una coppia di turni": "+ Add a pair of shifts",
-  "Elfo A da": "Elf A from",
-  "Elfo B da": "Elf B from",
-});

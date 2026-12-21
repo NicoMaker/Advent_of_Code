@@ -32,31 +32,6 @@
       "Punteggio con gli esiti",
       "Score reading outcomes",
     ],
-    ui: {
-      it: {
-        k_rps: "Punti per round",
-        k_r1: "Lettura 1",
-        k_r2: "Lettura 2",
-        axRound: "round",
-      },
-      en: {
-        k_rps: "Points per round",
-        k_r1: "Reading 1",
-        k_r2: "Reading 2",
-        axRound: "round",
-      },
-    },
-    fen: {
-      "+ Aggiungi un round": "+ Add a round",
-      Avversario: "Opponent",
-      "Tua risposta": "Your reply",
-      "A · sasso": "A · rock",
-      "B · carta": "B · paper",
-      "C · forbice": "C · scissors",
-      "X · sasso / perdi": "X · rock / lose",
-      "Y · carta / pareggia": "Y · paper / draw",
-      "Z · forbice / vinci": "Z · scissors / win",
-    },
     f: (s) => {
       const r = rowsOf(s).map((l) => l.trim().split(/\s+/));
       return [
@@ -138,11 +113,6 @@
       "Somma priorità (gruppi di tre)",
       "Priority sum (groups of three)",
     ],
-    ui: {
-      it: { k_ruck: "Priorità della lettera in comune, zaino per zaino" },
-      en: { k_ruck: "Priority of the shared letter, rucksack by rucksack" },
-    },
-    fen: { "+ Aggiungi uno zaino": "+ Add a rucksack", Lettere: "Letters" },
     f: (s) => {
       const r = rowsOf(s).map((l) => l.trim());
       let a = 0,
@@ -201,17 +171,6 @@
       "Turni sovrapposti",
       "Overlapping shifts",
     ],
-    ui: {
-      it: { k_overlap: "Confronto dei turni coppia per coppia" },
-      en: { k_overlap: "Comparing shifts pair by pair" },
-    },
-    fen: {
-      "+ Aggiungi una coppia di turni": "+ Add a pair of shifts",
-      "A da": "A from",
-      "A a": "A to",
-      "B da": "B from",
-      "B a": "B to",
-    },
     f: (s) => {
       const r = rowsInts(s).map((x) => x.map(Math.abs));
       return [
@@ -277,11 +236,6 @@
       "Fine della seconda serie",
       "End of the second run",
     ],
-    ui: {
-      it: { k_marker: "🟡 finestra senza lettere ripetute" },
-      en: { k_marker: "🟡 window with no repeated letters" },
-    },
-    fen: { "+ Aggiungi un segnale": "+ Add a signal", Segnale: "Signal" },
     f: (s, p) => {
       const t = (L(s)[0] || "").trim(),
         find = (k) => {
@@ -357,15 +311,6 @@
       "Cartella da cancellare",
       "Folder to delete",
     ],
-    ui: {
-      it: { k_files: "Dimensione di ogni cartella" },
-      en: { k_files: "Size of each folder" },
-    },
-    fen: {
-      "+ Aggiungi un file": "+ Add a file",
-      Percorso: "Path",
-      Dimensione: "Size",
-    },
     f: (s, p) => {
       const m = dirSizes(s),
         need = m.get("") - p.keep,
@@ -454,19 +399,6 @@
       "Caselle toccate (corda lunga)",
       "Cells touched (long rope)",
     ],
-    ui: {
-      it: { k_rope: "🟢 partenza · 🔴 ultimo nodo alla fine" },
-      en: { k_rope: "🟢 start · 🔴 last knot at the end" },
-    },
-    fen: {
-      "+ Aggiungi un movimento della testa": "+ Add a head move",
-      Direzione: "Direction",
-      Passi: "Steps",
-      "➡ Destra": "➡ Right",
-      "⬅ Sinistra": "⬅ Left",
-      "⬆ Su": "⬆ Up",
-      "⬇ Giù": "⬇ Down",
-    },
     f: (s, p) => [ropeRun(s, p.k1).n, ropeRun(s, p.k2).n],
     v: (s, p) => {
       const t = ropeRun(s, p.k2).trail,
@@ -543,15 +475,6 @@
       "Pixel accesi",
       "Lit pixels",
     ],
-    ui: {
-      it: { k_cpu: "Valore di X ciclo per ciclo", k_cx: "X", axCyc: "ciclo" },
-      en: { k_cpu: "Value of X cycle by cycle", k_cx: "X", axCyc: "cycle" },
-    },
-    fen: {
-      "+ Aggiungi un'istruzione": "+ Add an instruction",
-      Istruzione: "Instruction",
-      Valore: "Value",
-    },
     f: (s, p) => {
       const r = cpuRun(s, p);
       return [r.sig, r.lit];
@@ -619,14 +542,6 @@
       "Somma delle moltiplicazioni attive",
       "Sum of the active multiplications",
     ],
-    ui: {
-      it: { k_mul: "🟢 attiva · ⚪ disattivata" },
-      en: { k_mul: "🟢 active · ⚪ disabled" },
-    },
-    fen: {
-      "+ Aggiungi un pezzo di messaggio": "+ Add a piece of message",
-      Messaggio: "Message",
-    },
     f: (s) => {
       const r = mulParse(s);
       return [
@@ -700,25 +615,6 @@
       "Somma con la concatenazione",
       "Sum with concatenation",
     ],
-    ui: {
-      it: {
-        k_eq: "Equazioni: + e × · serve concatenare · impossibili",
-        k_e1: "Con + e ×",
-        k_e2: "Solo concatenando",
-        k_e3: "Impossibili",
-      },
-      en: {
-        k_eq: "Equations: + and × · needs concatenation · impossible",
-        k_e1: "With + and ×",
-        k_e2: "Only by concatenating",
-        k_e3: "Impossible",
-      },
-    },
-    fen: {
-      "+ Aggiungi un'equazione": "+ Add an equation",
-      Risultato: "Result",
-      Numeri: "Numbers",
-    },
     f: (s) => {
       const r = rowsOf(s).map((l) => ints(l));
       return [
@@ -798,22 +694,6 @@
       "Sassi dopo i battiti della Parte 2",
       "Stones after the Part 2 blinks",
     ],
-    ui: {
-      it: {
-        k_stones: "Sassi dopo ogni battito",
-        k_sc: "Sassi",
-        axBlink: "battito",
-      },
-      en: {
-        k_stones: "Stones after every blink",
-        k_sc: "Stones",
-        axBlink: "blink",
-      },
-    },
-    fen: {
-      "+ Aggiungi un sasso": "+ Add a stone",
-      "Numero sul sasso": "Number on the stone",
-    },
     f: (s, p) => {
       const a = ints(s),
         t = blink(a, p.n2);
@@ -874,11 +754,6 @@
       "Potenza di focalizzazione",
       "Focusing power",
     ],
-    ui: {
-      it: { k_hash: "HASH di ogni passo (0–255)" },
-      en: { k_hash: "HASH of each step (0–255)" },
-    },
-    fen: { "+ Aggiungi un passo": "+ Add a step", Passo: "Step" },
     f: (s) => {
       const st = L(s)
         .join(",")
@@ -957,14 +832,6 @@
       "Punteggio mediano di completamento",
       "Median completion score",
     ],
-    ui: {
-      it: { k_br: "🔴 errore · 🟢 completamento" },
-      en: { k_br: "🔴 error · 🟢 completion" },
-    },
-    fen: {
-      "+ Aggiungi una riga": "+ Add a row",
-      "Tocca le parentesi": "Tap the brackets",
-    },
     f: (s, p) => {
       const r = brRun(s, p.w);
       return [sum(r.errs), r.comps.length ? r.comps[r.comps.length >> 1] : "—"];

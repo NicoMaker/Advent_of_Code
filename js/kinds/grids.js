@@ -13,12 +13,6 @@
     "✍️ Scrivi un numero (0–9) in ogni casella: dopo la cifra passi alla successiva. Frecce ← ↑ → ↓ per muoverti, oppure tocca una casella per cambiare cifra. Più sotto puoi anche incollare tutta la mappa.";
   const dWrite =
     "✍️ Scrivi o incolla la mappa: una riga di cifre per ogni riga (es. 2199943210)";
-  const dEN = {
-    [dHint]:
-      "✍️ Type a number (0–9) in each cell: after each digit you move to the next one. Arrow keys ← ↑ → ↓ to move around, or tap a cell to change its digit. You can also paste the whole map below.",
-    [dWrite]:
-      "✍️ Type or paste the map: one row of digits for each row (e.g. 2199943210)",
-  };
   const digitGrid = (def) =>
     fGrid({ vals: "0123456789", def, hint: dHint, write: dWrite });
 
@@ -79,11 +73,6 @@
       "Prodotto dei 3 bacini maggiori",
       "Product of the 3 largest basins",
     ],
-    ui: {
-      it: { k_basins: "Dimensione dei bacini (dal più grande)" },
-      en: { k_basins: "Basin sizes (largest first)" },
-    },
-    fen: dEN,
     f: (s) => {
       const g = hmap(s),
         b = basinRun(g);
@@ -168,11 +157,6 @@
       "Miglior punteggio panoramico",
       "Best scenic score",
     ],
-    ui: {
-      it: { k_trees: "✨ visibile dall'esterno" },
-      en: { k_trees: "✨ visible from outside" },
-    },
-    fen: dEN,
     f: (s) => {
       const r = treeRun(hmap(s));
       return [r.vis, r.best];
@@ -240,26 +224,6 @@
       "Luci accese (angoli fissi)",
       "Lights on (fixed corners)",
     ],
-    ui: {
-      it: {
-        k_life: "Luci accese a ogni passo",
-        k_l1: "Normale",
-        k_l2: "Angoli accesi",
-        axGen: "passo",
-      },
-      en: {
-        k_life: "Lit lights at each step",
-        k_l1: "Normal",
-        k_l2: "Corners on",
-        axGen: "step",
-      },
-    },
-    fen: {
-      "Tocca una casella per accendere o spegnere la luce 💡, oppure scrivi la mappa (. = spenta, # = accesa).":
-        "Tap a cell to switch the light 💡 on or off, or type the map (. = off, # = on).",
-      "✍️ Scrivi o incolla la mappa: . = spenta, # = accesa":
-        "✍️ Type or paste the map: . = off, # = on",
-    },
     f: (s, p) => {
       const r = rowsOf(s);
       return [lifeRun(r, p.s1, 0).cnt[p.s1], lifeRun(r, p.s2, 1).cnt[p.s2]];
@@ -346,16 +310,6 @@
       "Passi minimi da quota 0",
       "Fewest steps from height 0",
     ],
-    ui: {
-      it: { k_hill: "Distanza da S (— = irraggiungibile)" },
-      en: { k_hill: "Distance from S (— = unreachable)" },
-    },
-    fen: {
-      "Tocca una casella per cambiare altezza (S = partenza, E = arrivo).":
-        "Tap a cell to change height (S = start, E = end).",
-      "✍️ Scrivi o incolla la mappa: cifre 0–9, S e E":
-        "✍️ Type or paste the map: digits 0–9, S and E",
-    },
     f: (s) => {
       const r = rowsOf(s),
         a = hillRun(r, 0).d,
@@ -439,16 +393,6 @@
       "Quante X di MAS",
       "How many X-shaped MAS",
     ],
-    ui: {
-      it: { k_xmas: "✨ lettera di un XMAS" },
-      en: { k_xmas: "✨ letter of an XMAS" },
-    },
-    fen: {
-      "Tocca una casella per cambiare lettera.":
-        "Tap a cell to change the letter.",
-      "✍️ Scrivi o incolla la griglia: lettere X, M, A, S e . per il vuoto":
-        "✍️ Type or paste the grid: letters X, M, A, S and . for empty",
-    },
     f: (s) => {
       const r = xmasRun(rowsOf(s).map((x) => [...x]));
       return [r.a, r.b];
@@ -521,16 +465,6 @@
       "Regioni",
       "Regions",
     ],
-    ui: {
-      it: { k_regions: "Dimensione di ogni regione" },
-      en: { k_regions: "Size of each region" },
-    },
-    fen: {
-      "Tocca una casella per riempirla o svuotarla.":
-        "Tap a cell to fill or empty it.",
-      "✍️ Scrivi o incolla la mappa: . = vuota, # = piena":
-        "✍️ Type or paste the map: . = empty, # = filled",
-    },
     f: (s) => {
       const r = regionRun(rowsOf(s));
       return [r.used, r.n];
@@ -623,11 +557,6 @@
       "Somma delle valutazioni",
       "Sum of ratings",
     ],
-    ui: {
-      it: { k_trail: "✨ partenza del sentiero" },
-      en: { k_trail: "✨ trailhead" },
-    },
-    fen: dEN,
     f: (s) => {
       const r = trailRun(hmap(s));
       return [r.score, r.rating];
@@ -708,16 +637,6 @@
       "Ostacoli che creano un giro",
       "Obstacles that create a loop",
     ],
-    ui: {
-      it: { k_guard: "✨ casella visitata" },
-      en: { k_guard: "✨ visited cell" },
-    },
-    fen: {
-      "Tocca una casella per cambiare: # ostacolo, ^ guardiano.":
-        "Tap a cell to change it: # obstacle, ^ guard.",
-      "✍️ Scrivi o incolla la mappa: . vuoto, # ostacolo, ^ guardiano":
-        "✍️ Type or paste the map: . empty, # obstacle, ^ guard",
-    },
     f: (s) => {
       const r = guardRun(
         rowsOf(s).map((x) => [...x]),

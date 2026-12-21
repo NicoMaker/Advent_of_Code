@@ -11,10 +11,3 @@ FORMS[3] = rowsTxt({
     },
   ],
 });
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi una parola": "+ Add a word",
-  Parola: "Word",
-  "es. regalo": "e.g. gift",
-});

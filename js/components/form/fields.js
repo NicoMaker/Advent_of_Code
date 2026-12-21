@@ -10,7 +10,9 @@ function loadIconPrefs(n) {
   try {
     const prefs = JSON.parse(
       localStorage.getItem(`aoc-icons-${YEAR}-${n}`) ||
-        (YEAR == 2026 ? localStorage.getItem("aoc-icons-" + n) : null) ||
+        (YEAR == DEFAULT_YEAR
+          ? localStorage.getItem("aoc-icons-" + n)
+          : null) ||
         "{}",
     );
     return prefs && typeof prefs == "object" && !Array.isArray(prefs)

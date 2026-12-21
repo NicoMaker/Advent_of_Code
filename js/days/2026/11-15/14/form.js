@@ -35,14 +35,3 @@ FORMS[14] = {
     }),
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi un ingrediente": "+ Add an ingredient",
-  Ingrediente: "Ingredient",
-  Capacità: "Capacity",
-  Durabilità: "Durability",
-  Sapore: "Flavor",
-  Consistenza: "Texture",
-  Calorie: "Calories",
-});

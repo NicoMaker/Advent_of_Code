@@ -1,9 +1,5 @@
 /* <aoc-tree>: la Home — albero di Natale a 3 piani, max 5 palline per riga (piani: 1,2,3 · 2,3,4 · 5,5) */
-const TREE_TIERS = [
-  [1, 2, 3],
-  [2, 3, 4],
-  [5, 5],
-];
+const TREE_TIERS = AOC_DATA.config.tree.tiers; // data/config.json
 function treeTiers(count) {
   if (count == 12) return [[1, 2, 3], [2, 2], [2]];
   if (count < 25) {
@@ -25,7 +21,7 @@ function treeTiers(count) {
 }
 /* sagoma da vero abete: rami a zig-zag sui lati e bordo inferiore a "frange" */
 function branchy(t) {
-  const e = DECOR[t].edge,
+  const e = (f) => edgeOf(t, f),
     L = [],
     R = [],
     N = 8;

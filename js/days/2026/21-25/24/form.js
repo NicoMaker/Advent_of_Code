@@ -10,6 +10,3 @@ FORMS[24] = {
       .join("\n"),
   from: (t) => ({ rows: lines(t).map((l) => [l.trim()]) }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({ "+ Aggiungi un pacco": "+ Add a parcel", Peso: "Weight" });

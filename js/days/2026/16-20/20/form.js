@@ -16,10 +16,3 @@ FORMS[20] = {
     return { head: h || "3", rows: r.map((l) => [l]) };
   },
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  Chiave: "Key",
-  "+ Aggiungi una riga": "+ Add a line",
-  "Testo cifrato": "Coded text",
-});

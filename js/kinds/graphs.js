@@ -22,23 +22,6 @@
       "Massima sovrapposizione",
       "Maximum overlap",
     ],
-    ui: {
-      it: {
-        k_int: "Intervalli che coprono ogni punto",
-        k_ic: "Sovrapposti",
-        axPt: "punto",
-      },
-      en: {
-        k_int: "Ranges covering each point",
-        k_ic: "Overlapping",
-        axPt: "point",
-      },
-    },
-    fen: {
-      "+ Aggiungi un intervallo": "+ Add a range",
-      Inizio: "Start",
-      Fine: "End",
-    },
     f: (s) => {
       const r = intRows(s),
         pts = covers(r);
@@ -117,11 +100,6 @@
       "Numero di gruppi",
       "Number of groups",
     ],
-    ui: {
-      it: { k_comp: "Dimensione dei gruppi" },
-      en: { k_comp: "Group sizes" },
-    },
-    fen: { "+ Aggiungi un collegamento": "+ Add a link", Da: "From", A: "To" },
     f: (s) => {
       const r = rowsInts(s),
         g = groups(r),
@@ -214,11 +192,6 @@
       "Prodotto delle x dell'ultimo cavo",
       "Product of the last cable's x values",
     ],
-    ui: {
-      it: { k_mst: "Cavi che collegano tutte le lampadine" },
-      en: { k_mst: "Cables linking all the bulbs" },
-    },
-    fen: { "+ Aggiungi una lampadina": "+ Add a bulb" },
     f: (s, p) => {
       const pts = rowsInts(s);
       if (pts.length < 2) return ["—", "—"];
@@ -287,25 +260,6 @@
       "Passaggi da 0",
       "Passes through 0",
     ],
-    ui: {
-      it: {
-        k_dial: "Posizione dopo ogni rotazione",
-        k_dpos: "Posizione",
-        axRot: "rotazione",
-      },
-      en: {
-        k_dial: "Position after each rotation",
-        k_dpos: "Position",
-        axRot: "rotation",
-      },
-    },
-    fen: {
-      "+ Aggiungi una rotazione": "+ Add a rotation",
-      Verso: "Direction",
-      Scatti: "Clicks",
-      "↺ Sinistra (L)": "↺ Left (L)",
-      "↻ Destra (R)": "↻ Right (R)",
-    },
     f: (s, p) => {
       const r = dialRun(s, p.size, p.start);
       return [r.z1, r.z2];
@@ -386,11 +340,6 @@
       "Area massima senza piastrelle dentro",
       "Largest area with no tiles inside",
     ],
-    ui: {
-      it: { k_rect: "🔴 piastrelle · 🟦 tappeto P1 · 🟨 tappeto P2" },
-      en: { k_rect: "🔴 tiles · 🟦 rug P1 · 🟨 rug P2" },
-    },
-    fen: { "+ Aggiungi una piastrella": "+ Add a tile" },
     f: (s) => {
       const pts = rowsInts(s);
       if (pts.length < 2) return ["—", "—"];
@@ -472,15 +421,6 @@
       "Percorsi con una visita doppia",
       "Paths with one double visit",
     ],
-    ui: {
-      it: { k_paths: "Collegamenti di ogni luogo" },
-      en: { k_paths: "Links of each place" },
-    },
-    fen: {
-      "+ Aggiungi una strada": "+ Add a road",
-      "Luogo 1": "Place 1",
-      "Luogo 2": "Place 2",
-    },
     f: (s) => {
       const r = pathRun(
         L(s)

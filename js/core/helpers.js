@@ -1,73 +1,11 @@
 /* Costanti e parsing dell’input */
-let YEAR = 2026;
-const YEARS = Array.from({ length: 10 }, (_, i) => 2017 + i);
-const DAY_ICONS = [
-  "🎄",
-  "🎁",
-  "⭐",
-  "🦌",
-  "⛄",
-  "🔔",
-  "🧦",
-  "❄️",
-  "🍬",
-  "🕯️",
-  "🛷",
-  "🧤",
-  "🧸",
-  "🍪",
-  "☕",
-  "🧝",
-  "🎅",
-  "🪵",
-  "🏠",
-  "🌟",
-  "🪄",
-  "🧩",
-  "📦",
-  "🛎️",
-  "🎉",
-];
-const EXTRA_ICONS = [
-  "🎶",
-  "🍫",
-  "🥛",
-  "🧣",
-  "🎿",
-  "⛷️",
-  "🐧",
-  "🔥",
-  "❤️",
-  "🚀",
-  "🎮",
-  "💻",
-  "🤖",
-  "🧮",
-  "🔍",
-  "🏆",
-  "🎯",
-  "🔑",
-  "💡",
-  "🧠",
-  "📅",
-  "🗺️",
-  "🧭",
-  "🎲",
-  "🌈",
-  "🌙",
-  "☃️",
-  "🦃",
-  "🥕",
-  "🍊",
-  "🍎",
-  "🧁",
-  "🎂",
-  "🥇",
-  "🐻",
-  "🦊",
-  "🐱",
-  "🐶",
-];
+/* anno predefinito e anni disponibili: data/config.json e data/years.json */
+const DEFAULT_YEAR = AOC_DATA.config.defaultYear;
+let YEAR = DEFAULT_YEAR;
+const YEARS = Object.keys(AOC_DATA.years).map(Number);
+const DAY_ICONS = AOC_DATA.icons.day, // data/icons.json
+  EXTRA_ICONS = AOC_DATA.icons.extra;
+
 const ICON_OPTIONS = [...new Set([...DAY_ICONS, ...EXTRA_ICONS])];
 /* qualsiasi emoji/simbolo va bene: niente spazi né caratteri HTML, max 8 caratteri */
 const validIcon = (v) =>

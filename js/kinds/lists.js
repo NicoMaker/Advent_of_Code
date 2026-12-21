@@ -22,13 +22,6 @@
       "Somma con la cifra opposta",
       "Sum with the opposite digit",
     ],
-    ui: {
-      it: {
-        k_digits: "🟡 cifra uguale alla successiva · istogramma delle cifre",
-      },
-      en: { k_digits: "🟡 digit equals the next one · digit histogram" },
-    },
-    fen: { "+ Aggiungi una sequenza": "+ Add a sequence", Cifre: "Digits" },
     f: (s) => {
       const d = (L(s)[0] || "").replace(/\D/g, "").split("").map(Number),
         n = d.length,
@@ -90,20 +83,6 @@
       "Somma dei quozienti",
       "Sum of the quotients",
     ],
-    ui: {
-      it: {
-        k_spread: "Scarto (max − min) per riga",
-        k_spread_l: "Totale progressivo",
-      },
-      en: {
-        k_spread: "Spread (max − min) per row",
-        k_spread_l: "Running total",
-      },
-    },
-    fen: {
-      "+ Aggiungi un gruppo": "+ Add a group",
-      "Numeri (separati da spazio)": "Numbers (space separated)",
-    },
     f: (s) => {
       let a = 0,
         b = 0;
@@ -159,11 +138,6 @@
       "Primo valore più grande",
       "First larger value",
     ],
-    ui: {
-      it: { k_spiral: "🟢 centro · 🔴 posizione del numero" },
-      en: { k_spiral: "🟢 center · 🔴 position of the number" },
-    },
-    fen: { "+ Aggiungi un numero": "+ Add a number", Numero: "Number" },
     f: (s) => {
       const n = ints(s)[0];
       if (!(n >= 1) || n > 3e5) throw 0;
@@ -250,21 +224,6 @@
       "Righe senza anagrammi",
       "Rows without anagrams",
     ],
-    ui: {
-      it: {
-        k_words: "Righe valide per ciascuna regola",
-        k_w1: "Senza ripetizioni",
-        k_w2: "Senza anagrammi",
-        k_w3: "Non valide",
-      },
-      en: {
-        k_words: "Valid rows for each rule",
-        k_w1: "No repeats",
-        k_w2: "No anagrams",
-        k_w3: "Invalid",
-      },
-    },
-    fen: { "+ Aggiungi una frase": "+ Add a phrase", Parole: "Words" },
     f: (s) => {
       const r = L(s)
         .filter(Boolean)
@@ -339,19 +298,6 @@
       "Passi con la nuova regola",
       "Steps with the new rule",
     ],
-    ui: {
-      it: {
-        k_jumps: "Posizione a ogni passo (Parte 1)",
-        k_jpos: "Posizione",
-        axStepN: "passo",
-      },
-      en: {
-        k_jumps: "Position at each step (Part 1)",
-        k_jpos: "Position",
-        axStepN: "step",
-      },
-    },
-    fen: { "+ Aggiungi un salto": "+ Add a jump", Salto: "Jump" },
     f: (s, p) => {
       const a = ints(s);
       return [
@@ -421,19 +367,6 @@
       "Lunghezza del ciclo",
       "Loop length",
     ],
-    ui: {
-      it: {
-        k_banks: "Scatola più piena a ogni ciclo",
-        k_bmax: "Massimo",
-        axCycle: "ciclo",
-      },
-      en: {
-        k_banks: "Fullest box at every cycle",
-        k_bmax: "Maximum",
-        axCycle: "cycle",
-      },
-    },
-    fen: { "+ Aggiungi una scatola": "+ Add a box", Oggetti: "Items" },
     f: (s) => {
       const r = bankRun(ints(s));
       return [r.c, r.loop];
@@ -497,28 +430,6 @@
       "Con l'inclinazione",
       "With aim",
     ],
-    ui: {
-      it: {
-        k_dive: "Profondità lungo il percorso",
-        k_dp1: "Parte 1",
-        k_dp2: "Parte 2",
-        axFwd: "avanti",
-      },
-      en: {
-        k_dive: "Depth along the route",
-        k_dp1: "Part 1",
-        k_dp2: "Part 2",
-        axFwd: "forward",
-      },
-    },
-    fen: {
-      "+ Aggiungi un ordine": "+ Add an order",
-      Ordine: "Order",
-      Quantità: "Amount",
-      Avanti: "Forward",
-      Giù: "Down",
-      Su: "Up",
-    },
     f: (s) => {
       const r = diveRun(s);
       return [r.h * r.d, r.h * r.d2];
@@ -611,14 +522,6 @@
       "Ossigeno × CO₂",
       "Oxygen × CO₂",
     ],
-    ui: {
-      it: { k_bits: "Quanti 1 per colonna (da sinistra a destra)" },
-      en: { k_bits: "How many 1s per column (left to right)" },
-    },
-    fen: {
-      "+ Aggiungi un numero binario": "+ Add a binary number",
-      "Bit (0 e 1)": "Bits (0 and 1)",
-    },
     f: (s) => {
       const r = bitsRun(s),
         b = (x) => parseInt(x, 2);
@@ -675,19 +578,6 @@
       "Creature al giorno della Parte 2",
       "Creatures on the Part 2 day",
     ],
-    ui: {
-      it: {
-        k_growth: "Creature giorno dopo giorno",
-        k_gcount: "Creature",
-        axDay: "giorno",
-      },
-      en: {
-        k_growth: "Creatures day by day",
-        k_gcount: "Creatures",
-        axDay: "day",
-      },
-    },
-    fen: { "+ Aggiungi una creatura": "+ Add a creature", Timer: "Timer" },
     f: (s, p) => [growRun(ints(s), p.d1)[p.d1], growRun(ints(s), p.d2)[p.d2]],
     v: (s, p) =>
       trend(
@@ -749,21 +639,6 @@
       "Carburante minimo (costo crescente)",
       "Minimum fuel (growing cost)",
     ],
-    ui: {
-      it: {
-        k_fuel: "Costo se tutte si fermano alla posizione",
-        k_f1: "Costo fisso",
-        k_f2: "Costo crescente",
-        axPos: "posizione",
-      },
-      en: {
-        k_fuel: "Cost if all stop at the position",
-        k_f1: "Flat cost",
-        k_f2: "Growing cost",
-        axPos: "position",
-      },
-    },
-    fen: { "+ Aggiungi una slitta": "+ Add a sleigh", Posizione: "Position" },
     f: (s) => {
       const a = ints(s);
       return [
@@ -812,21 +687,6 @@
       "Punteggio di somiglianza",
       "Similarity score",
     ],
-    ui: {
-      it: {
-        k_pairs: "Distanza tra le coppie ordinate",
-        k_pdist: "Distanza totale",
-      },
-      en: {
-        k_pairs: "Distance between sorted pairs",
-        k_pdist: "Total distance",
-      },
-    },
-    fen: {
-      "+ Aggiungi una coppia": "+ Add a pair",
-      Sinistra: "Left",
-      Destra: "Right",
-    },
     f: (s) => {
       const r = rowsInts(s),
         a = r.map((x) => x[0]).sort((x, y) => x - y),
@@ -893,21 +753,6 @@
       "Sicuri con una tolleranza",
       "Safe with one tolerance",
     ],
-    ui: {
-      it: {
-        k_reports: "Rapporti: sicuri · sicuri con tolleranza · non sicuri",
-        k_rs1: "Sicuri",
-        k_rs2: "Con tolleranza",
-        k_rs3: "Non sicuri",
-      },
-      en: {
-        k_reports: "Reports: safe · safe with tolerance · unsafe",
-        k_rs1: "Safe",
-        k_rs2: "With tolerance",
-        k_rs3: "Unsafe",
-      },
-    },
-    fen: { "+ Aggiungi un rapporto": "+ Add a report", Livelli: "Levels" },
     f: (s) => {
       const r = rowsInts(s);
       return [r.filter(safe).length, r.filter(safe2).length];
@@ -971,14 +816,6 @@
       "Somma dei valori precedenti",
       "Sum of previous values",
     ],
-    ui: {
-      it: { k_extrap: "Valore successivo previsto per ogni riga" },
-      en: { k_extrap: "Predicted next value for each row" },
-    },
-    fen: {
-      "+ Aggiungi una sequenza di misure": "+ Add a sequence of readings",
-      Misure: "Readings",
-    },
     f: (s) => {
       const e = rowsInts(s).map(extra);
       return [sum(e.map((x) => x[0])), sum(e.map((x) => x[1]))];
@@ -1023,16 +860,6 @@
       "Somma delle potenze",
       "Sum of powers",
     ],
-    ui: {
-      it: { k_cubes: "🟢 partita possibile · 🔴 impossibile" },
-      en: { k_cubes: "🟢 possible game · 🔴 impossible" },
-    },
-    fen: {
-      "+ Aggiungi una partita": "+ Add a game",
-      Rossi: "Red",
-      Verdi: "Green",
-      Blu: "Blue",
-    },
     f: (s, p) => {
       const r = rowsInts(s);
       return [
@@ -1099,15 +926,6 @@
       "Modi nella gara unica",
       "Ways in the single race",
     ],
-    ui: {
-      it: { k_race: "Modi per battere il record, gara per gara" },
-      en: { k_race: "Ways to beat the record, race by race" },
-    },
-    fen: {
-      "+ Aggiungi una gara": "+ Add a race",
-      Tempo: "Time",
-      Record: "Record",
-    },
     f: (s) => {
       const r = rowsInts(s);
       return [
@@ -1155,15 +973,6 @@
       "Carte totali",
       "Total cards",
     ],
-    ui: {
-      it: { k_scratch: "Corrispondenze per carta" },
-      en: { k_scratch: "Matches per card" },
-    },
-    fen: {
-      "+ Aggiungi una carta": "+ Add a card",
-      "Numeri vincenti": "Winning numbers",
-      "I tuoi numeri": "Your numbers",
-    },
     f: (s) => {
       const m = scratchM(s),
         c = m.map(() => 1);
@@ -1235,24 +1044,6 @@
       "Aumenti sulle finestre",
       "Window increases",
     ],
-    ui: {
-      it: {
-        k_window: "Misure e somma mobile",
-        k_wr: "Misura",
-        k_ws: "Somma mobile",
-        axRd: "misura",
-      },
-      en: {
-        k_window: "Readings and sliding sum",
-        k_wr: "Reading",
-        k_ws: "Sliding sum",
-        axRd: "reading",
-      },
-    },
-    fen: {
-      "+ Aggiungi una misura di sonda": "+ Add a probe reading",
-      Misura: "Reading",
-    },
     f: (s, p) => {
       const a = ints(s),
         w = a

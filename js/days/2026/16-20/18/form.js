@@ -29,12 +29,3 @@ FORMS[18] = {
     };
   },
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "Peso massimo": "Maximum weight",
-  "+ Aggiungi un regalo": "+ Add a gift",
-  Regalo: "Gift",
-  Peso: "Weight",
-  Gioia: "Joy",
-});

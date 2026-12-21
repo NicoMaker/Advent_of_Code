@@ -16,10 +16,3 @@ FORMS[23] = {
     return { head: h || "3", rows: r.map((l) => [l]) };
   },
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "Numero K": "Number K",
-  "+ Aggiungi un folletto": "+ Add an elf",
-  Nome: "Name",
-});

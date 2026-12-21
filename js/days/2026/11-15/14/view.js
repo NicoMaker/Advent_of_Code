@@ -1,6 +1,6 @@
 /* Giorno 14 — visualizzazione: grafici e disegno */
-const COOKIE_COLORS = ["#ffd166", "#2a9d8f", "#e63946", "#9be7ff", "#c77dff"],
-  PROP_COLORS = ["#ffd166", "#2a9d8f", "#e63946", "#9be7ff"];
+const COOKIE_COLORS = PAL.slice(0, 5),
+  PROP_COLORS = PAL.slice(0, 4);
 
 const cookieRecipe = (I, r) =>
   barChart(

@@ -3,7 +3,15 @@
 const fs = require("fs"),
   path = require("path");
 const data = path.join(__dirname, "..", "data");
-const names = ["years", "ui", "form-en"].concat(
+const names = [
+  "years",
+  "ui",
+  "form-en",
+  "config",
+  "icons",
+  "flags",
+  "carols",
+].concat(
   fs.readdirSync(path.join(data, "days")).map((f) => "days/" + f.slice(0, -5)),
 );
 for (const name of names) {

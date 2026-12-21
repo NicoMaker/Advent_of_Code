@@ -4,7 +4,8 @@
    I giorni di ogni anno si caricano solo quando apri quell'anno (loadYearDays). */
 (() => {
   window.AOC_DATA = {};
-  const YEARS = Array.from({ length: 10 }, (_, i) => 2017 + i),
+  /* file di dati comuni a tutta l'app (data/<nome>.json) */
+  const DATA = ["years", "ui", "form-en", "config", "icons", "flags", "carols"],
     /* giorni con la logica pronta: "ready" in data/years.json, altrimenti 25 */
     daysOf = (y) => AOC_DATA.years[y].ready ?? 25,
     PARTS = ["solver", "form", "view"],
@@ -105,8 +106,5 @@
       fail(error);
     });
   };
-  Promise.all(["years", "ui", "form-en"].map(getData)).then(
-    () => list.forEach((f) => add(f)),
-    fail,
-  );
+  Promise.all(DATA.map(getData)).then(() => list.forEach((f) => add(f)), fail);
 })();

@@ -7,11 +7,3 @@ FORMS[22] = {
   hint: "✍️ Scrivi quanti pacchetti (0–9) ci sono in ogni casella.",
   write: "✍️ Scrivi o incolla la mappa: una riga di cifre per ogni riga",
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "✍️ Scrivi quanti pacchetti (0–9) ci sono in ogni casella.":
-    "✍️ Type how many parcels (0–9) are in each cell.",
-  "✍️ Scrivi o incolla la mappa: una riga di cifre per ogni riga":
-    "✍️ Type or paste the map: one row of digits per line",
-});

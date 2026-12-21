@@ -7,11 +7,3 @@ FORMS[25] = {
   hint: "Tocca una casella per cambiare: . cielo, # tempesta, S slitta, C casa.",
   write: "✍️ Scrivi o incolla la mappa: . cielo, # tempesta, S slitta, C casa",
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "Tocca una casella per cambiare: . cielo, # tempesta, S slitta, C casa.":
-    "Tap a cell to change it: . sky, # storm, S sleigh, C house.",
-  "✍️ Scrivi o incolla la mappa: . cielo, # tempesta, S slitta, C casa":
-    "✍️ Type or paste the map: . sky, # storm, S sleigh, C house",
-});

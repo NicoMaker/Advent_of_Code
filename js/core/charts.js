@@ -1,5 +1,5 @@
 /* Grafici SVG riutilizzabili: lineChart, barChart, colChart, donut, rangeChart */
-const PAL = ["#ffd166", "#2a9d8f", "#e63946", "#9be7ff", "#c77dff", "#ffa94d"];
+const PAL = AOC_DATA.config.chartPalette; // data/config.json
 let CHN = 0;
 const tk = (mn, mx, n = 4) => {
   const r = mx - mn || 1,

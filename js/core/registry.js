@@ -114,7 +114,7 @@ const saved = (n) => {
   try {
     return (
       localStorage.getItem(`aoc-data-${YEAR}-${n}`) ??
-      (YEAR == 2026 ? localStorage.getItem("aoc-data-" + n) : null)
+      (YEAR == DEFAULT_YEAR ? localStorage.getItem("aoc-data-" + n) : null)
     );
   } catch (e) {
     return null;

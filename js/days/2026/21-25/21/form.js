@@ -22,11 +22,3 @@ FORMS[21] = {
     }),
   }),
 };
-
-/* etichette del modulo in inglese */
-addFormEN({
-  "+ Aggiungi una consegna": "+ Add a delivery",
-  Famiglia: "Family",
-  Inizio: "Start",
-  Fine: "End",
-});

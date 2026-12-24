@@ -202,3 +202,15 @@ aoc-nav {
     animation: none;
   }
 }
+
+/* in sviluppo: stesse strisce da cantiere dell'albero */
+.chip2.dev,
+.chip2.cur.dev {
+  color: #fff;
+  text-shadow: 0 1px 3px #000, 0 0 3px #000;
+  border: 2px solid #ffd166;
+  background: repeating-linear-gradient(45deg, #b8860b 0 5px, #1d1700 5px 10px);
+}
+.chip2.cur.dev {
+  box-shadow: 0 0 0 2px #fff;
+}

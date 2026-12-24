@@ -122,3 +122,16 @@
   box-shadow: 0 0 0.5em 0.15em #ff2a2acc;
   animation: blink 0.8s ease-in-out infinite alternate;
 }
+
+.deer {
+  display: block;
+  width: 1.15em;
+  height: auto;
+}
+.deer .leg {
+  animation: none;
+}
+.deer .nose {
+  filter: drop-shadow(0 0 5px #ff2a2a);
+  animation: blink 0.8s ease-in-out infinite alternate;
+}

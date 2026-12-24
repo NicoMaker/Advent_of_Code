@@ -76,7 +76,7 @@ customElements.define(
       });
       this.innerHTML =
         h +
-        `<div class="trunk"></div><div class="gifts"><span>🎁</span><span>🎄</span><span>🎁</span></div><span class="side l1">⛄</span><span class="santa-w" title="Ho ho ho!">🎅<em>Ho ho ho!</em></span><span class="rudolph">🦌<b></b></span><span class="side l2">🔔</span><span class="side r1">🦌</span><span class="side r2">🧦</span><span class="side l3">🍬</span><span class="side r3">❄️</span></div><footer class="tree-legend"><div class="lg"><span><i class="ready"></i>${tr("lgR")}</span><span><i class="dev"></i>${tr("lgD")} 🛠</span><span><i class="wait"></i>${tr("lgW")}</span></div><p class="legend">${tr("legend")}</p></footer>`;
+        `<div class="trunk"></div><div class="gifts"><span>🎁</span><span>🎄</span><span>🎁</span></div><span class="side l1">⛄</span><span class="santa-w" title="Ho ho ho!">🎅<em>Ho ho ho!</em></span><span class="rudolph">${lonelyDeer(true)}</span><span class="side l2">🔔</span><span class="side r1">${lonelyDeer(false)}</span><span class="side r2">🧦</span><span class="side l3">🍬</span><span class="side r3">❄️</span></div><footer class="tree-legend"><div class="lg"><span><i class="ready"></i>${tr("lgR")}</span><span><i class="dev"></i>${tr("lgD")} 🚧</span><span><i class="wait"></i>${tr("lgW")}</span></div><p class="legend">${tr("legend")}</p></footer>`;
       this.querySelectorAll(".tier").forEach(
         (e, t) => (e.style.clipPath = branchy(t)),
       );

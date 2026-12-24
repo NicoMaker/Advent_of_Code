@@ -57,3 +57,10 @@
     text-align: left;
   }
 }
+
+.lg i.dev {
+  width: 16px;
+  height: 16px;
+  background: repeating-linear-gradient(45deg, #ffd166 0 3px, #1d1700 3px 6px);
+  border: 1px solid #ffd166;
+}

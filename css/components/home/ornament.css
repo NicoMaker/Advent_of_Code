@@ -168,3 +168,30 @@ aoc-ornament {
       0 0 22px 4px #4cc9f0aa;
   }
 }
+
+/* in sviluppo: strisce da cantiere giallo/nere + cartellino, si riconosce subito */
+.day.dev,
+.day.dev.next {
+  --glow: #ffd166;
+  opacity: 1;
+  filter: none;
+  color: #fff;
+  text-shadow: 0 1px 3px #000, 0 0 3px #000;
+  border: 2px solid #ffd166;
+  background: repeating-linear-gradient(45deg, #ffd166 0 6px, #1d1700 6px 12px);
+  box-shadow: 0 0 14px 2px #ffd166aa;
+}
+.dev-tag {
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  z-index: 2;
+  transform: translateX(-50%);
+  padding: 1px 5px;
+  color: #1c1400;
+  font: 700 9px/1.4 var(--font-mono);
+  text-shadow: none;
+  white-space: nowrap;
+  border-radius: 4px;
+  background: #ffd166;
+}

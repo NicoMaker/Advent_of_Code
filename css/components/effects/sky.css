@@ -117,3 +117,44 @@ aoc-sky {
 .trail u:nth-child(3) {
   animation-delay: 0.4s;
 }
+
+/* Babbo Natale saluta */
+.team .arm {
+  transform-origin: 49px 36px;
+  animation: hail 0.7s ease-in-out infinite alternate;
+}
+@keyframes hail {
+  from {
+    transform: rotate(-12deg);
+  }
+  to {
+    transform: rotate(20deg);
+  }
+}
+/* regali che cadono dalla slitta */
+.sl-in {
+  position: relative;
+}
+.drop {
+  position: absolute;
+  left: 76%;
+  top: 70%;
+  font-size: 0.45em;
+  opacity: 0;
+  animation: drop 2.4s ease-in infinite;
+}
+.drop:nth-of-type(2) {
+  animation-delay: 0.8s;
+}
+.drop:nth-of-type(3) {
+  animation-delay: 1.6s;
+}
+@keyframes drop {
+  10% {
+    opacity: 1;
+  }
+  100% {
+    transform: translate(40px, 130px) rotate(240deg);
+    opacity: 0;
+  }
+}

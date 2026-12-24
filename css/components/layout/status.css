@@ -88,3 +88,11 @@
     padding: 10px 4px;
   }
 }
+
+/* in sviluppo: etichetta piena, non solo contorno */
+.stt.dev {
+  color: #1c1400;
+  font-weight: 700;
+  border-color: #ffe29a;
+  background: #ffd166;
+}

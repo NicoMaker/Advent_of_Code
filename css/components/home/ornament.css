@@ -176,7 +176,9 @@ aoc-ornament {
   opacity: 1;
   filter: none;
   color: #fff;
-  text-shadow: 0 1px 3px #000, 0 0 3px #000;
+  text-shadow:
+    0 1px 3px #000,
+    0 0 3px #000;
   border: 2px solid #ffd166;
   background: repeating-linear-gradient(45deg, #ffd166 0 6px, #1d1700 6px 12px);
   box-shadow: 0 0 14px 2px #ffd166aa;

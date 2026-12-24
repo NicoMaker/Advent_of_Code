@@ -26,7 +26,7 @@ customElements.define(
             <select aria-label="${tr("chooseIcon", `${tr("day")} ${n}`)}">${iconOptions(icon)}</select>${iconCustomInput()}
           </label>
           ${customDay ? `<p class="note">${tr("extraDay")}</p>` : `<aoc-links n="${n}"></aoc-links>`}
-          <button class="back year-back" type="button"><svg class="ico-back" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><svg class="ico-cal" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path class="cal-rings" d="M8 3v4M16 3v4"/><path d="M3.5 10h17"/><path class="cal-dots" d="M8 14h.01M12 14h.01M16 14h.01M8 17.2h.01M12 17.2h.01"/></svg> ${tr("backToYear")}</button>
+          <button class="back year-back" type="button"><svg class="ico-back" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 8 9h2.5L6.5 14H10l-4 5h12l-4-5h3.5L13.5 9H16z"/><path d="M12 19v2.5"/></svg> ${tr("backToYear")} ${YEAR}</button>
         </section>`;
       const heading = this.querySelector(".archive-title");
       heading.textContent = `${icon} ${title}`;

@@ -39,7 +39,24 @@ aoc-nav {
   margin: 0;
 }
 
-/* riga 2: Home + giorni */
+/* riga 2: Home (scelta anno) a sinistra, Calendario dell'anno a destra */
+.gorow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-top: var(--sp-2);
+}
+.gorow .chip2.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+  font-family: var(--font);
+  line-height: 1.15;
+}
+
+/* riga 3: i giorni */
 .striprow {
   display: flex;
   align-items: center;

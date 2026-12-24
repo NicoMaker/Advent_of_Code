@@ -47,69 +47,58 @@ aoc-sky {
   }
 }
 
-/* la slitta attraversa lo schermo */
+/* la slitta attraversa lo schermo, da destra a sinistra (le renne guardano a sinistra) */
 .sleigh {
   position: absolute;
   top: 9%;
   left: 0;
-  width: 100%;
-  transform: translateX(120%);
+  width: max-content;
+  transform: translateX(100vw);
   animation: fly 26s linear infinite 4s;
 }
 @keyframes fly {
   0% {
-    transform: translateX(105%);
+    transform: translateX(100vw);
   }
-  40%,
+  60%,
   100% {
-    transform: translateX(-60%);
+    transform: translateX(-100%);
   }
 }
+/* tutta la fila sale e scende insieme, così resta sempre allineata */
 .sl-in {
-  position: relative;
-  display: inline-flex;
-  align-items: flex-end;
+  display: flex;
+  align-items: center;
   font-size: clamp(26px, 6vw, 44px);
   filter: drop-shadow(0 0 12px #ffd16688);
   animation: bobfly 2.2s ease-in-out infinite alternate;
 }
 @keyframes bobfly {
-  from {
-    transform: translateY(0) rotate(-2deg);
-  }
   to {
-    transform: translateY(-22px) rotate(2deg);
+    transform: translateY(-14px);
   }
 }
-.rd {
-  position: relative;
-  display: inline-block;
-  animation: gallop 0.5s ease-in-out infinite alternate;
+.team {
+  display: block;
+  width: clamp(250px, 46vw, 440px);
+  height: auto;
 }
-.rd.r2 {
-  animation-delay: 0.15s;
-}
-.rd.r3 {
-  animation-delay: 0.3s;
+/* galoppo: si muovono solo le zampe */
+.team .leg {
+  animation: gallop 0.35s ease-in-out infinite alternate;
 }
 @keyframes gallop {
+  from {
+    transform: rotate(22deg);
+  }
   to {
-    transform: translateY(-5px) rotate(-5deg);
+    transform: rotate(-18deg);
   }
 }
-.ru {
-  position: relative;
-}
-.sg {
-  position: relative;
-  display: inline-block;
-}
-.sg em {
-  position: absolute;
-  left: 12%;
-  top: -48%;
-  font-size: 0.75em;
-  font-style: normal;
+/* naso rosso di Rudolph, la renna in testa */
+.team .nose {
+  filter: drop-shadow(0 0 5px #ff2a2a);
+  animation: blink 0.8s ease-in-out infinite alternate;
 }
 .trail {
   display: inline-flex;

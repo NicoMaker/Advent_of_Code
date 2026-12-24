@@ -101,7 +101,7 @@
   }
 }
 
-/* Rudolph dal naso rosso (anche nella slitta, vedi effects/sky.css) */
+/* Rudolph dal naso rosso */
 .rudolph {
   position: absolute;
   right: 3%;
@@ -111,8 +111,7 @@
   line-height: 1;
   animation: hop 2.4s ease-in-out infinite 0.3s;
 }
-.rudolph b,
-.ru b {
+.rudolph b {
   position: absolute;
   left: 4%;
   top: 44%;
